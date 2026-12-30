@@ -1,0 +1,41 @@
+# Phân tích dữ liệu | du-lieu
+@1
+analyze|v=phân tích|We analyzed the sales data for last year.|k:analyze data = phân tích dữ liệu; analyze the results = phân tích kết quả|f:analysis n sự phân tích, analyst n người phân tích, analytical a thuộc phân tích|g:Anh - Anh viết analyse.
+analysis|n=sự phân tích|The analysis shows a clear pattern.|k:data analysis = phân tích dữ liệu; detailed analysis = phân tích chi tiết; carry out an analysis = tiến hành phân tích|f:analyze v phân tích|g:Số nhiều: analyses, đọc /əˈnæləsiːz/.
+chart|n=biểu đồ|The chart compares sales in three regions.|k:bar chart = biểu đồ cột; pie chart = biểu đồ tròn; line chart = biểu đồ đường|d:chat = trò chuyện; graph = biểu đồ, đồ thị
+report|n=báo cáo|v=báo cáo|The report is updated every Monday.|Users reported a problem with payments.|k:generate a report = tạo báo cáo; monthly report = báo cáo tháng; report a problem = báo sự cố
+trend|n=xu hướng|The trend is going up.|k:upward trend = xu hướng tăng; follow a trend = theo xu hướng; spot a trend = nhận ra xu hướng|f:trending a đang nổi
+value|n=giá trị|Replace each missing value with the average.|k:missing value = giá trị thiếu; default value = giá trị mặc định; maximum value = giá trị lớn nhất|f:valuable a có giá trị, evaluate v đánh giá
+spreadsheet|n=bảng tính|Export the results to a spreadsheet.|k:open a spreadsheet = mở bảng tính; spreadsheet formula = công thức bảng tính
+compare|v=so sánh|Compare this month with the same month last year.|k:compare results = so sánh kết quả; compared with = so với|f:comparison n sự so sánh, comparable a so sánh được|g:compare A with / to B
+percentage|n=tỷ lệ phần trăm|What percentage of users return the next day?|k:high percentage = tỷ lệ cao; percentage of = phần trăm của|d:percent = đi sau con số: 20 percent
+@2
+dataset|n=bộ dữ liệu|The dataset contains one million rows.|k:large dataset = bộ dữ liệu lớn; training dataset = bộ dữ liệu huấn luyện; public dataset = bộ dữ liệu công khai|g:Cũng viết data set.
+visualization|n=trực quan hóa|A good visualization tells a story.|k:data visualization = trực quan hóa dữ liệu; visualization tool = công cụ trực quan hóa|f:visualize v trực quan hóa, visual a bằng hình
+dashboard|n=bảng số liệu tổng hợp|The dashboard shows sales in real time.|k:build a dashboard = làm bảng số liệu; sales dashboard = bảng số liệu bán hàng
+metric|n=chỉ số đo|Response time is our most important metric.|k:key metric = chỉ số chính; track a metric = theo dõi chỉ số; performance metric = chỉ số hiệu năng|d:matrix = ma trận; meter = mét, đồng hồ đo
+insight|n=hiểu biết rút ra từ dữ liệu|The survey gave us useful insights.|k:gain insight into = hiểu rõ hơn về; valuable insight = hiểu biết có giá trị|f:insightful a sâu sắc|g:insight into sth
+sample|n=mẫu|v=lấy mẫu|We tested a sample of 500 users.|The tool samples the data every minute.|k:random sample = mẫu ngẫu nhiên; sample size = cỡ mẫu; sample data = dữ liệu mẫu|f:sampling n việc lấy mẫu|d:simple = đơn giản; example = ví dụ
+outlier|n=giá trị khác hẳn phần còn lại|Remove the outliers before you calculate the average.|k:detect outliers = phát hiện giá trị lạ; remove outliers = bỏ giá trị lạ
+distribution|n=phân phối; bản phân phối|The distribution of scores is not normal.|k:normal distribution = phân phối chuẩn; Linux distribution = bản phân phối Linux|f:distribute v phân phối, distributed a phân tán
+clean|v=làm sạch (dữ liệu)|a=sạch|Clean the data before you analyze it.|Clean code is easier to change.|k:clean the data = làm sạch dữ liệu; clean code = mã sạch|f:cleaning n việc làm sạch, cleanup n việc dọn dẹp
+missing|a=bị thiếu|Two columns have missing data.|k:missing value = giá trị thiếu; missing file = thiếu tệp|f:miss v bỏ lỡ
+extract|v=trích ra|The script extracts names from the text.|k:extract data = trích dữ liệu; extract text from = trích chữ từ|f:extraction n việc trích xuất|d:export = xuất ra tệp; abstract = trừu tượng|g:extract sth from sth
+convert|v=chuyển đổi|Convert the file to PDF.|k:convert to = chuyển sang; convert a file = chuyển đổi tệp|f:conversion n sự chuyển đổi, converter n bộ chuyển đổi|g:convert A to / into B
+transform|v=biến đổi|The tool transforms raw logs into tables.|k:transform data = biến đổi dữ liệu; transform into = biến thành|f:transformation n sự biến đổi
+raw data|n=dữ liệu thô|Keep a copy of the raw data.|k:process raw data = xử lý dữ liệu thô; collect raw data = thu thập dữ liệu thô
+accurate|a=chính xác|The forecast is surprisingly accurate.|k:accurate result = kết quả chính xác; highly accurate = rất chính xác|f:accuracy n độ chính xác, accurately r chính xác, inaccurate a không chính xác|d:precise = chi tiết, sát tới từng số lẻ
+significant|a=có ý nghĩa thống kê; đáng kể|The difference is not statistically significant.|k:statistically significant = có ý nghĩa thống kê; significant improvement = cải thiện đáng kể|f:significance n ý nghĩa, significantly r đáng kể
+survey|n=khảo sát|v=khảo sát|The survey has ten questions.|We surveyed 300 developers.|k:conduct a survey = làm khảo sát; survey results = kết quả khảo sát
+forecast|n=dự báo|v=dự báo|The forecast covers the next six months.|The model forecasts next month's sales.|k:sales forecast = dự báo bán hàng; accurate forecast = dự báo chính xác|f:forecasting n việc dự báo
+@3
+big data|n=dữ liệu lớn|Big data needs special tools.|k:big data processing = xử lý dữ liệu lớn; big data platform = nền tảng dữ liệu lớn|g:Không đếm được.
+data mining|n=khai phá dữ liệu|Data mining revealed which products sell together.|k:data mining technique = kỹ thuật khai phá dữ liệu
+batch processing|n=xử lý theo lô|Batch processing runs every night at two.|k:batch processing job = tác vụ xử lý theo lô|f:batch n lô|d:stream processing = xử lý ngay khi dữ liệu đến
+streaming|n=truyền, xử lý liên tục|The platform supports streaming data.|k:video streaming = phát video trực tuyến; streaming data = dữ liệu đến liên tục|f:stream v truyền liên tục
+data lake|n=kho chứa dữ liệu thô|Raw files go into the data lake first.|k:store in a data lake = lưu vào hồ dữ liệu|d:data warehouse = dữ liệu đã xếp gọn theo bảng
+ETL|n=trích, biến đổi rồi nạp dữ liệu|The ETL job failed last night.|k:ETL pipeline = chuỗi xử lý ETL; ETL job = tác vụ ETL|g:Viết tắt của extract, transform, load.
+hypothesis|n=giả thuyết|The data does not support our hypothesis.|k:test a hypothesis = kiểm định giả thuyết; null hypothesis = giả thuyết không|f:hypothesize v đặt giả thuyết|g:Số nhiều: hypotheses.
+granularity|n=mức chi tiết|The report has daily granularity.|k:level of granularity = mức chi tiết; fine granularity = rất chi tiết|f:granular a chi tiết
+anomaly|n=điểm bất thường|The system reports every anomaly in the traffic.|k:anomaly detection = phát hiện bất thường; detect an anomaly = phát hiện bất thường|f:anomalous a bất thường
+retention|n=tỷ lệ giữ chân; việc giữ lại|User retention went up after the update.|k:user retention = giữ chân người dùng; data retention policy = quy định thời gian giữ dữ liệu|f:retain v giữ lại

@@ -1,0 +1,49 @@
+# Cơ sở dữ liệu | du-lieu
+@1
+database|n=cơ sở dữ liệu|The database stores all customer orders.|k:relational database = cơ sở dữ liệu quan hệ; connect to a database = kết nối cơ sở dữ liệu; database administrator = quản trị cơ sở dữ liệu; query a database = truy vấn cơ sở dữ liệu
+data|n=dữ liệu|The data is sent to the server every minute.|k:store data = lưu dữ liệu; raw data = dữ liệu thô; personal data = dữ liệu cá nhân; collect data = thu thập dữ liệu|g:Trong CNTT thường dùng như danh từ số ít: the data is. Không nói "a data" hay "datas".
+table|n=bảng|The table has five columns.|k:create a table = tạo bảng; join two tables = nối hai bảng; table name = tên bảng
+row|n=dòng|Each row represents one customer.|k:insert a row = thêm dòng; delete a row = xóa dòng; empty row = dòng trống|d:column = cột; raw = thô; row (đọc /raʊ/) = cuộc cãi nhau
+column|n=cột|Add a column for the phone number.|k:add a column = thêm cột; column name = tên cột|d:row = dòng
+record|n=bản ghi|v=ghi lại|The search found 25 records.|The system records every change.|k:update a record = sửa bản ghi; delete a record = xóa bản ghi|d:Danh từ nhấn âm đầu, động từ nhấn âm sau
+field|n=trường|The email field cannot be empty.|k:required field = trường bắt buộc; empty field = trường trống; input field = ô nhập
+delete|v=xóa|Delete the old records first.|k:delete a file = xóa tệp; permanently delete = xóa vĩnh viễn|f:deletion n việc xóa|d:remove = bỏ khỏi chỗ đó, chưa chắc mất hẳn
+save|v=lưu|The app saves your changes automatically.|k:save a file = lưu tệp; save changes = lưu thay đổi|d:safe = an toàn
+backup|n=bản sao lưu|Restore the data from last night's backup.|k:create a backup = tạo bản sao lưu; daily backup = sao lưu hằng ngày; restore from a backup = khôi phục từ bản sao lưu|f:back up v sao lưu|g:Danh từ viết liền; động từ viết rời: back up your files.
+@2
+query|n=truy vấn|v=truy vấn|This query returns all active users.|Query the table by email address.|k:run a query = chạy truy vấn; slow query = truy vấn chậm; SQL query = truy vấn SQL; optimize a query = tối ưu truy vấn|d:inquiry = lời hỏi thăm thông tin
+primary key|n=khóa chính|The student ID is the primary key.|k:define a primary key = đặt khóa chính; composite primary key = khóa chính gồm nhiều cột|d:foreign key = khóa ngoại, trỏ sang bảng khác
+foreign key|n=khóa ngoại|The foreign key links each order to a customer.|k:foreign key constraint = ràng buộc khóa ngoại; add a foreign key = thêm khóa ngoại|d:primary key = khóa chính của bảng
+join|v=nối (bảng)|n=phép nối|Join the two tables on the customer ID.|The join returns too many rows.|k:inner join = nối trong; left join = nối trái; join two tables = nối hai bảng|g:join A with B on a column
+schema|n=lược đồ dữ liệu|The schema shows how the tables are related.|k:database schema = lược đồ cơ sở dữ liệu; change the schema = đổi lược đồ|d:scheme = kế hoạch, mưu đồ|g:Số nhiều: schemas hoặc schemata.
+relational|a=quan hệ|MySQL is a relational database.|k:relational database = cơ sở dữ liệu quan hệ; relational model = mô hình quan hệ|f:relation n quan hệ, relate v liên hệ|d:rational = hợp lý, hữu tỉ
+relationship|n=mối quan hệ|There is a one-to-many relationship between teachers and classes.|k:one-to-many relationship = quan hệ một - nhiều; many-to-many relationship = quan hệ nhiều - nhiều|f:relate v liên hệ, related a liên quan|g:a relationship between A and B
+constraint|n=ràng buộc|The constraint prevents duplicate emails.|k:unique constraint = ràng buộc duy nhất; add a constraint = thêm ràng buộc; violate a constraint = vi phạm ràng buộc|f:constrain v ràng buộc
+transaction|n=giao dịch|If one step fails, the whole transaction is cancelled.|k:commit a transaction = xác nhận giao dịch; roll back a transaction = hủy giao dịch; database transaction = giao dịch cơ sở dữ liệu|f:transact v giao dịch
+unique|a=duy nhất, không trùng|Each user must have a unique email address.|k:unique identifier = mã định danh duy nhất; unique key = khóa duy nhất|f:uniquely r một cách duy nhất, uniqueness n tính duy nhất|g:a unique (không phải "an unique")
+identifier|n=mã định danh|The identifier never changes.|k:unique identifier = mã định danh duy nhất|f:identify v nhận diện, identity n danh tính|g:Rút gọn là ID.
+migration|n=việc chuyển đổi, di chuyển dữ liệu|The migration adds a new column.|k:run a migration = chạy chuyển đổi; data migration = di chuyển dữ liệu; database migration = chuyển đổi cơ sở dữ liệu|f:migrate v chuyển sang|g:migrate from A to B
+restore|v=khôi phục|We restored the database in an hour.|k:restore a backup = khôi phục bản sao lưu; restore data = khôi phục dữ liệu|f:restoration n sự khôi phục|d:store = lưu trữ
+retrieve|v=lấy ra|The query retrieves the last ten orders.|k:retrieve data = lấy dữ liệu; retrieve from = lấy từ|f:retrieval n việc lấy ra|d:receive = nhận
+filter|v=lọc|n=bộ lọc|Filter the list by city.|Apply a filter to hide old orders.|k:apply a filter = áp dụng bộ lọc; filter by = lọc theo; filter out = lọc bỏ
+store|v=lưu trữ|n=kho lưu|Store dates in the same format.|The key-value store keeps the settings.|k:store data = lưu dữ liệu; key-value store = kho lưu theo cặp khóa - giá trị|f:storage n nơi lưu trữ
+entity|n=thực thể|Student and Course are two entities.|k:entity relationship diagram = sơ đồ quan hệ thực thể|d:identity = danh tính
+stored procedure|n=thủ tục lưu sẵn trong cơ sở dữ liệu|The stored procedure calculates the monthly total.|k:call a stored procedure = gọi thủ tục; write a stored procedure = viết thủ tục
+@3
+normalization|n=chuẩn hóa (tách bảng để bớt trùng)|Normalization removes repeated data.|k:database normalization = chuẩn hóa cơ sở dữ liệu; data normalization = chuẩn hóa dữ liệu|f:normalize v chuẩn hóa, normalized a đã chuẩn hóa, denormalize v phá chuẩn hóa
+rollback|n=việc quay về bản trước|The rollback took five minutes.|k:perform a rollback = quay về bản trước; automatic rollback = tự động quay về|f:roll back v quay về bản trước|g:Danh từ viết liền; động từ viết rời: roll back.
+replication|n=nhân bản dữ liệu ra nhiều máy|Replication keeps a copy of the data in another city.|k:database replication = nhân bản cơ sở dữ liệu; replication lag = độ trễ nhân bản|f:replicate v nhân bản, replica n bản sao|d:duplication = sự trùng lặp thừa
+sharding|n=chia dữ liệu ra nhiều máy|Sharding splits the users across four servers.|k:database sharding = chia mảnh cơ sở dữ liệu; sharding key = khóa chia mảnh|f:shard n mảnh dữ liệu|d:replication = chép cùng dữ liệu; sharding = mỗi máy giữ một phần
+data integrity|n=tính toàn vẹn dữ liệu|Constraints protect data integrity.|k:ensure data integrity = đảm bảo toàn vẹn dữ liệu; data integrity check = kiểm tra toàn vẹn dữ liệu|g:Không đếm được.
+consistency|n=tính nhất quán|The system gives up some consistency for speed.|k:data consistency = nhất quán dữ liệu; eventual consistency = nhất quán sau một thời gian; strong consistency = nhất quán mạnh|f:consistent a nhất quán, inconsistent a không nhất quán
+atomic|a=nguyên tử (làm trọn hoặc không làm)|The transfer must be atomic.|k:atomic operation = thao tác nguyên tử; atomic transaction = giao dịch nguyên tử|f:atomicity n tính nguyên tử
+data warehouse|n=kho dữ liệu để phân tích|Reports are created from the data warehouse.|k:load into a data warehouse = nạp vào kho dữ liệu; build a data warehouse = xây kho dữ liệu|d:database = phục vụ thao tác hằng ngày; data warehouse = phục vụ phân tích
+ORM|n=thư viện ánh xạ đối tượng với bảng|The ORM turns each row into an object.|k:use an ORM = dùng ORM; ORM framework = khung ORM|g:Viết tắt của object-relational mapping.
+aggregate|v=gộp để tính (tổng, đếm, trung bình)|The report aggregates sales by month.|k:aggregate function = hàm gộp; aggregate data = gộp dữ liệu|f:aggregation n phép gộp
+cardinality|n=số giá trị khác nhau; số lượng trong quan hệ|A gender column has low cardinality.|k:high cardinality = nhiều giá trị khác nhau; low cardinality = ít giá trị khác nhau
+@1
+access|v=truy cập|n=quyền truy cập|You can access your files from any device.|Only the manager has access to this table.|k:access to = quyền truy cập vào; access denied = bị từ chối truy cập; remote access = truy cập từ xa|f:accessible a truy cập được, inaccessible a không truy cập được|d:assess = đánh giá|g:access sth (động từ, không có to); have access to sth (danh từ có to)
+@2
+redundant|a=thừa, lặp|Remove the redundant column.|k:redundant data = dữ liệu thừa; redundant copy = bản sao dự phòng|f:redundancy n sự dư thừa
+view|n=khung nhìn (bảng ảo từ truy vấn)|v=xem|The view hides the salary column.|You can view the report online.|k:create a view = tạo khung nhìn; view the details = xem chi tiết|f:viewer n người xem, trình xem
+integrity|n=tính toàn vẹn|Foreign keys protect the integrity of the data.|k:data integrity = toàn vẹn dữ liệu; referential integrity = toàn vẹn tham chiếu|g:Không đếm được.

@@ -1,0 +1,56 @@
+# An toàn thông tin | ha-tang
+@1
+password|n=mật khẩu|Choose a password with at least twelve characters.|k:strong password = mật khẩu mạnh; reset a password = đặt lại mật khẩu; password manager = trình quản lý mật khẩu; change a password = đổi mật khẩu
+security|n=an toàn, bảo mật|Security is everyone's job.|k:security update = bản cập nhật bảo mật; security risk = rủi ro bảo mật; improve security = tăng bảo mật; network security = an ninh mạng|f:secure a an toàn, securely r một cách an toàn|d:safety = an toàn thân thể, tránh tai nạn|g:Không đếm được.
+secure|a=an toàn|v=bảo vệ|Use a secure connection to pay online.|Secure your account with a strong password.|k:secure connection = kết nối an toàn; keep sth secure = giữ an toàn; secure website = trang web an toàn|f:security n an toàn, insecure a không an toàn
+virus|n=vi-rút|The virus spread through email attachments.|k:antivirus software = phần mềm chống vi-rút; remove a virus = diệt vi-rút; computer virus = vi-rút máy tính|d:malware = phần mềm độc hại nói chung, virus là một loại
+hacker|n=tin tặc|A hacker broke into the system.|k:ethical hacker = hacker mũ trắng|f:hack v xâm nhập, hacking n việc xâm nhập, hacked a bị xâm nhập|d:attacker = kẻ tấn công, dùng trong văn bản chuyên môn
+attack|n=cuộc tấn công|v=tấn công|The attack lasted for three hours.|Someone attacked the website last night.|k:cyber attack = tấn công mạng; prevent an attack = ngăn tấn công; under attack = đang bị tấn công|f:attacker n kẻ tấn công
+protect|v=bảo vệ|A firewall protects the network from attacks.|k:protect data = bảo vệ dữ liệu; protect against = chống lại; password-protected = có mật khẩu|f:protection n sự bảo vệ, protective a có tính bảo vệ|g:protect sth from / against sth
+account|n=tài khoản|Your account has been locked.|k:create an account = tạo tài khoản; delete an account = xóa tài khoản; user account = tài khoản người dùng
+spam|n=thư rác|v=gửi thư rác|Most of these emails are spam.|Do not spam your customers.|k:spam filter = bộ lọc thư rác; spam folder = mục thư rác|f:spammer n kẻ gửi thư rác|g:Không đếm được: a spam email, không nói "a spam".
+privacy|n=sự riêng tư|The app respects your privacy.|k:privacy policy = chính sách riêng tư; privacy settings = cài đặt riêng tư; protect your privacy = bảo vệ sự riêng tư|f:private a riêng tư|g:Không đếm được.
+@2
+authentication|n=xác thực (kiểm tra bạn là ai)|Authentication checks who you are.|k:two-factor authentication = xác thực hai bước; authentication failed = xác thực thất bại; authentication token = mã xác thực|f:authenticate v xác thực, authentic a đích thực, authenticator n ứng dụng xác thực|d:authorization = kiểm tra bạn được làm gì
+authorization|n=phân quyền (kiểm tra bạn được làm gì)|Authorization decides which pages you can open.|k:require authorization = cần được cấp quyền; authorization header = tiêu đề cấp quyền|f:authorize v cấp quyền, authorized a được phép, unauthorized a không được phép|d:authentication = kiểm tra bạn là ai
+encryption|n=mã hóa|Encryption keeps the message private.|k:end-to-end encryption = mã hóa đầu cuối; encryption key = khóa mã hóa; strong encryption = mã hóa mạnh|f:encrypt v mã hóa, encrypted a đã mã hóa, decrypt v giải mã|d:encoding = đổi cách ghi, ai cũng đổi lại được; hashing = không giải ngược được|g:Không đếm được.
+encrypt|v=mã hóa|The app encrypts your messages.|k:encrypt data = mã hóa dữ liệu; encrypted file = tệp đã mã hóa|f:encryption n mã hóa|d:decrypt = giải mã
+decrypt|v=giải mã|Only the owner can decrypt the file.|k:decrypt a message = giải mã tin nhắn; decrypt with a key = giải mã bằng khóa|f:decryption n sự giải mã|d:encrypt = mã hóa; decode = giải mã cách ghi
+firewall|n=tường lửa|The firewall blocks unknown connections.|k:configure a firewall = cấu hình tường lửa; firewall rule = quy tắc tường lửa; behind a firewall = nằm sau tường lửa
+malware|n=phần mềm độc hại|The file contains malware.|k:remove malware = gỡ phần mềm độc hại; malware attack = tấn công bằng phần mềm độc hại; scan for malware = quét phần mềm độc hại|f:malicious a độc hại|g:Không đếm được: a piece of malware.
+vulnerability|n=lỗ hổng bảo mật|The update fixes a serious vulnerability.|k:security vulnerability = lỗ hổng bảo mật; exploit a vulnerability = khai thác lỗ hổng; patch a vulnerability = vá lỗ hổng|f:vulnerable a dễ bị tấn công|d:threat = mối đe dọa từ ngoài; vulnerability = điểm yếu bên trong
+threat|n=mối đe dọa|Phishing is a growing threat to small companies.|k:security threat = mối đe dọa bảo mật; threat model = mô hình mối đe dọa; detect a threat = phát hiện mối đe dọa|f:threaten v đe dọa|d:thread = luồng, đọc /θred/ giống threat trừ âm cuối
+phishing|n=lừa lấy thông tin bằng thư hay trang giả|Phishing emails often look like messages from a bank.|k:phishing email = thư lừa đảo; phishing attack = tấn công lừa đảo; fall for a phishing scam = mắc bẫy lừa đảo|d:fishing = câu cá, đọc giống hệt|g:Không đếm được.
+breach|n=vụ xâm phạm, rò rỉ|The breach exposed two million accounts.|k:data breach = rò rỉ dữ liệu; security breach = vụ xâm phạm bảo mật; report a breach = báo vụ rò rỉ|d:bridge = cây cầu; breech = khóa nòng súng, đọc giống hệt
+leak|n=sự rò rỉ|v=làm rò rỉ|The leak contained private emails.|Someone leaked the source code.|k:data leak = rò rỉ dữ liệu; leak information = làm lộ thông tin
+access control|n=kiểm soát truy cập|Access control limits who can see the reports.|k:access control list = danh sách kiểm soát truy cập; role-based access control = kiểm soát truy cập theo vai trò
+credential|n=thông tin đăng nhập|Never put your credentials in the source code.|k:login credentials = thông tin đăng nhập; steal credentials = đánh cắp thông tin đăng nhập; invalid credentials = thông tin đăng nhập sai|g:Thường dùng số nhiều.
+verify|v=xác minh|Verify your email address to continue.|k:verify an account = xác minh tài khoản; verify your identity = xác minh danh tính|f:verification n sự xác minh, verified a đã xác minh|d:validate = kiểm tra đúng định dạng
+certificate|n=chứng chỉ|The site's certificate has expired.|k:digital certificate = chứng chỉ số; SSL certificate = chứng chỉ SSL; expired certificate = chứng chỉ hết hạn|f:certify v chứng nhận, certification n sự chứng nhận
+block|v=chặn|n=khối|The system blocked ten login attempts.|The code block runs twice.|k:block a user = chặn người dùng; code block = khối mã; block an attack = chặn tấn công|f:blocked a bị chặn|d:lock = khóa
+scan|v=quét|n=lần quét|Scan every file before you open it.|The scan found no threats.|k:scan for viruses = quét vi-rút; full scan = quét toàn bộ; scan a QR code = quét mã QR|f:scanner n máy quét, chương trình quét
+suspicious|a=đáng ngờ|Report any suspicious email.|k:suspicious activity = hoạt động đáng ngờ; suspicious link = liên kết đáng ngờ|f:suspect v nghi ngờ, suspicion n sự nghi ngờ
+two-factor authentication|n=xác thực hai bước|Turn on two-factor authentication for your email.|k:enable two-factor authentication = bật xác thực hai bước|g:Viết tắt là 2FA.
+expire|v=hết hạn|The link expires after 24 hours.|k:expired session = phiên hết hạn; about to expire = sắp hết hạn|f:expiration n sự hết hạn, expired a đã hết hạn, expiry n ngày hết hạn
+@3
+ransomware|n=mã độc tống tiền|Ransomware locked all the hospital's files.|k:ransomware attack = tấn công mã độc tống tiền; protect against ransomware = chống mã độc tống tiền|f:ransom n tiền chuộc|g:Không đếm được.
+SQL injection|n=tấn công chèn câu lệnh SQL|Use prepared statements to prevent SQL injection.|k:prevent SQL injection = chống chèn SQL; SQL injection attack = tấn công chèn SQL|f:inject v chèn vào
+cross-site scripting|n=tấn công chèn mã vào trang|Escape user input to avoid cross-site scripting.|k:cross-site scripting attack = tấn công chèn mã vào trang|g:Viết tắt là XSS.
+sanitize|v=làm sạch dữ liệu nhập (bỏ phần nguy hiểm)|Sanitize the input before you show it on the page.|k:sanitize user input = làm sạch dữ liệu người dùng nhập|f:sanitization n việc làm sạch|d:validate = kiểm tra hợp lệ; sanitize = bỏ hoặc đổi phần nguy hiểm
+brute force|n=dò thử mọi khả năng|Long passwords are hard to break by brute force.|k:brute-force attack = tấn công dò mật khẩu; by brute force = bằng cách thử hết
+penetration testing|n=thử xâm nhập để tìm lỗ hổng|The company pays for penetration testing every year.|k:do penetration testing = thử xâm nhập|f:penetrate v xâm nhập|g:Nói gọn là pen test. Chỉ làm khi được chủ hệ thống cho phép.
+exploit|v=khai thác lỗ hổng|n=mã khai thác lỗ hổng|Attackers exploited the bug before it was fixed.|The exploit was published online.|k:exploit a vulnerability = khai thác lỗ hổng; zero-day exploit = khai thác lỗ hổng chưa ai biết|f:exploitation n sự khai thác|d:explore = khám phá; explode = nổ
+social engineering|n=lừa người để lấy thông tin|Social engineering targets people, not computers.|k:social engineering attack = tấn công đánh vào con người
+denial-of-service attack|n=tấn công làm tê liệt dịch vụ|A denial-of-service attack floods the server with requests.|k:launch a denial-of-service attack = phát động tấn công từ chối dịch vụ; distributed denial-of-service attack = tấn công từ chối dịch vụ phân tán|g:Viết tắt là DoS; dạng phân tán là DDoS.
+public key|n=khóa công khai|Share your public key, but never your private key.|k:public key encryption = mã hóa khóa công khai; add a public key = thêm khóa công khai|d:private key = khóa bí mật, chỉ mình giữ
+digital signature|n=chữ ký số|The digital signature proves who sent the file.|k:verify a digital signature = kiểm tra chữ ký số|f:sign v ký
+zero trust|n=không mặc định tin ai|Zero trust checks every request, even inside the network.|k:zero trust architecture = kiến trúc không mặc định tin
+audit|n=việc kiểm tra, rà soát|v=kiểm tra, rà soát|The audit found two weak passwords.|An outside team audits the code each year.|k:security audit = rà soát bảo mật; audit log = nhật ký kiểm tra; conduct an audit = tiến hành rà soát|f:auditor n người rà soát
+compliance|n=sự tuân thủ quy định|The compliance team checks how we store data.|k:compliance with = tuân thủ; ensure compliance = đảm bảo tuân thủ|f:comply v tuân thủ, compliant a đúng quy định|g:comply with sth; in compliance with sth
+@2
+cryptography|n=mật mã học|Cryptography protects online payments.|k:public-key cryptography = mật mã khóa công khai; modern cryptography = mật mã hiện đại|f:cryptographic a thuộc mật mã, cryptographer n nhà mật mã|g:Không đếm được.
+identity|n=danh tính|You must prove your identity before you log in.|k:identity theft = đánh cắp danh tính; identity provider = bên xác nhận danh tính; verify your identity = xác minh danh tính|f:identify v nhận diện, identification n sự nhận diện
+@3
+salt|n=chuỗi ngẫu nhiên thêm vào trước khi băm|v=thêm chuỗi ngẫu nhiên|A salt makes equal passwords look different.|Always salt passwords before hashing them.|k:random salt = chuỗi thêm ngẫu nhiên; add a salt = thêm chuỗi ngẫu nhiên|d:salt nghĩa thường là muối
+cipher|n=thuật toán mã hóa|AES is a widely used cipher.|k:block cipher = mã hóa theo khối; stream cipher = mã hóa theo luồng|f:decipher v giải mã, ciphertext n bản mã
+man-in-the-middle attack|n=tấn công xen giữa|A man-in-the-middle attack reads traffic between two people.|k:prevent a man-in-the-middle attack = chống tấn công xen giữa

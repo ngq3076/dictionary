@@ -1,0 +1,46 @@
+# Ứng dụng di động và trải nghiệm người dùng | phat-trien
+@1
+app|n=ứng dụng|The app is free to download.|k:mobile app = ứng dụng di động; launch an app = mở ứng dụng; app store = cửa hàng ứng dụng|f:application n ứng dụng
+notification|n=thông báo|You will get a notification when the order ships.|k:push notification = thông báo đẩy; turn off notifications = tắt thông báo; send a notification = gửi thông báo|f:notify v thông báo|g:notify sb of / about sth
+tap|v=chạm|Tap the screen to continue.|k:tap a button = chạm nút; double-tap = chạm hai lần; tap and hold = chạm giữ|d:tab = thẻ; click = bấm chuột
+swipe|v=vuốt|Swipe left to delete the message.|k:swipe left = vuốt trái; swipe up = vuốt lên
+settings|n=phần cài đặt|Change the language in the settings.|k:open the settings = mở cài đặt; change the settings = đổi cài đặt; default settings = cài đặt mặc định|f:set v đặt|g:Thường dùng số nhiều.
+profile|n=hồ sơ cá nhân|Add a photo to your profile.|k:user profile = hồ sơ người dùng; edit your profile = sửa hồ sơ; profile picture = ảnh đại diện
+sign up|v=đăng ký tài khoản|Sign up with your email address.|k:sign up for = đăng ký dùng; sign up with an email = đăng ký bằng email|f:signup n việc đăng ký|d:sign in = đăng nhập|g:sign up for sth
+sign out|v=đăng xuất|Sign out when you use a public computer.|k:sign out of an account = đăng xuất tài khoản|d:sign up = đăng ký; log out = cùng nghĩa|g:sign out of sth
+home screen|n=màn hình chính|Add the widget to your home screen.|k:add to the home screen = thêm vào màn hình chính|d:lock screen = màn hình khóa
+offline|a=không có mạng|r=khi không có mạng|The app has an offline mode.|You can read saved articles offline.|k:offline mode = chế độ không mạng; work offline = dùng khi không có mạng|d:online = có mạng
+@2
+user interface|n=giao diện người dùng|The user interface is clean and simple.|k:design a user interface = thiết kế giao diện; graphical user interface = giao diện đồ họa|d:user experience = trải nghiệm của người dùng|g:Viết tắt là UI.
+user experience|n=trải nghiệm người dùng|Slow pages hurt the user experience.|k:improve the user experience = cải thiện trải nghiệm; user experience designer = người thiết kế trải nghiệm|g:Viết tắt là UX.
+usability|n=tính dễ dùng|We tested the usability of the new form.|k:usability test = thử tính dễ dùng; improve usability = làm cho dễ dùng hơn|f:usable a dùng được, use v dùng|g:Không đếm được.
+accessibility|n=khả năng tiếp cận (cho cả người khuyết tật)|Good color contrast improves accessibility.|k:accessibility guidelines = hướng dẫn tiếp cận; accessibility features = tính năng hỗ trợ tiếp cận|f:accessible a dễ tiếp cận, access v truy cập|g:Viết tắt a11y.
+intuitive|a=dễ hiểu ngay, không cần chỉ|The menu is so intuitive that nobody needs help.|k:intuitive interface = giao diện dễ hiểu; intuitive design = thiết kế dễ hiểu|f:intuition n trực giác, intuitively r theo trực giác
+wireframe|n=khung sườn màn hình|Draw a wireframe before you choose the colors.|k:sketch a wireframe = phác khung sườn; low-fidelity wireframe = khung sườn sơ bộ|d:mockup = bản vẽ có màu, chữ thật; prototype = bản bấm thử được
+mockup|n=bản vẽ giao diện|The designer sent a mockup of the login screen.|k:create a mockup = làm bản vẽ; design mockup = bản vẽ thiết kế|f:mock up v dựng bản vẽ|d:wireframe = chỉ có khung sườn; prototype = bấm thử được
+prototype|n=bản mẫu bấm thử|v=làm bản mẫu|Users tried the prototype before we wrote any code.|We prototyped the idea in two days.|k:build a prototype = làm bản mẫu; interactive prototype = bản mẫu bấm được; test a prototype = thử bản mẫu
+native app|n=ứng dụng viết riêng cho hệ điều hành|A native app can use the camera directly.|k:build a native app = làm ứng dụng gốc|d:web app = chạy trong trình duyệt
+cross-platform|a=chạy trên nhiều nền tảng|Flutter is a cross-platform framework.|k:cross-platform app = ứng dụng đa nền tảng; cross-platform development = phát triển đa nền tảng
+emulator|n=trình giả lập|Test the app on an emulator first.|k:run on an emulator = chạy trên trình giả lập; Android emulator = trình giả lập Android|f:emulate v giả lập|d:simulator = mô phỏng hành vi, không mô phỏng cả phần cứng
+gesture|n=cử chỉ chạm|The app supports the pinch gesture.|k:touch gesture = cử chỉ chạm; swipe gesture = cử chỉ vuốt
+onboarding|n=phần hướng dẫn lần đầu; hội nhập nhân viên mới|The onboarding takes less than a minute.|k:onboarding screen = màn hướng dẫn đầu tiên; onboarding process = quá trình làm quen
+feedback|n=phản hồi, góp ý|We changed the design after user feedback.|k:give feedback = góp ý; user feedback = góp ý của người dùng; collect feedback = thu thập góp ý; visual feedback = phản hồi bằng hình|g:Không đếm được: some feedback, không nói "a feedback" hay "feedbacks". Góp ý về: feedback on sth.
+orientation|n=hướng màn hình|The video changes the screen orientation.|k:screen orientation = hướng màn hình; portrait orientation = màn hình dọc; landscape orientation = màn hình ngang|f:orient v định hướng
+compatible|a=tương thích|The app is not compatible with older phones.|k:compatible with = tương thích với; fully compatible = hoàn toàn tương thích|f:compatibility n tính tương thích, incompatible a không tương thích|g:compatible with sth
+crash|v=sập, dừng đột ngột|n=lần bị sập|The app crashes when I open the camera.|The report shows ten crashes today.|k:crash report = báo cáo sập; app crash = ứng dụng bị sập; crash on startup = sập khi mở|d:freeze = đứng yên; crush = nghiền nát
+freeze|v=bị đứng|The screen froze for a few seconds.|k:app freezes = ứng dụng bị đứng|d:crash = tắt hẳn|g:Bất quy tắc: freeze, froze, frozen.
+lag|n=độ trễ, giật|v=chạy giật|There is a lag between tapping and scrolling.|The game lags on older devices.|k:input lag = độ trễ thao tác; reduce lag = giảm giật
+sync|v=đồng bộ|n=sự đồng bộ|The notes sync across all your devices.|The clocks are out of sync.|k:sync data = đồng bộ dữ liệu; out of sync = lệch nhau; sync with = đồng bộ với|f:synchronize v đồng bộ, synchronization n sự đồng bộ|d:sink = chìm, bồn rửa, đọc giống hệt|g:sync sth with sth
+user-friendly|a=dễ dùng|The new version is more user-friendly.|k:user-friendly interface = giao diện dễ dùng; user-friendly design = thiết kế dễ dùng
+subscription|n=gói đăng ký trả định kỳ|The subscription renews every month.|k:cancel a subscription = hủy gói; monthly subscription = gói tháng; subscription fee = phí gói|f:subscribe v đăng ký theo dõi, subscriber n người đăng ký|g:subscribe to sth
+@3
+persona|n=chân dung người dùng tiêu biểu|Our main persona is a busy student.|k:create a persona = dựng chân dung người dùng; user persona = chân dung người dùng
+user journey|n=hành trình của người dùng|The user journey starts with a search.|k:map the user journey = vẽ hành trình người dùng
+A/B testing|n=thử hai phiên bản để so sánh|A/B testing showed that the green button works better.|k:run A/B testing = chạy thử hai bản; A/B test results = kết quả thử hai bản
+affordance|n=dấu hiệu gợi cách dùng|The shadow is an affordance that says "press me".|k:visual affordance = dấu hiệu nhìn thấy được
+deep link|n=liên kết mở thẳng một màn trong ứng dụng|The deep link opens the order page in the app.|k:handle a deep link = xử lý liên kết sâu
+sideload|v=cài ứng dụng ngoài cửa hàng|Testers sideload the app from a file.|k:sideload an app = cài ứng dụng từ tệp|f:sideloading n việc cài ngoài cửa hàng
+latency|n=độ trễ|High latency makes video calls difficult.|k:low latency = độ trễ thấp; network latency = độ trễ mạng; reduce latency = giảm độ trễ|f:latent a tiềm ẩn|d:bandwidth = lượng dữ liệu tối đa mỗi giây; throughput = lượng thực sự truyền được
+@2
+target audience|n=nhóm người dùng nhắm tới|Our target audience is university students.|k:define the target audience = xác định nhóm người dùng; reach the target audience = tiếp cận đúng nhóm
+contrast|n=độ tương phản|The text needs more contrast.|k:color contrast = độ tương phản màu; high contrast = tương phản cao|g:Danh từ nhấn âm đầu; động từ nhấn âm sau.

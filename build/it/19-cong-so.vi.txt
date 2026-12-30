@@ -1,0 +1,45 @@
+# Đi làm trong ngành CNTT | di-lam
+@1
+developer|n=lập trình viên|The company is hiring two developers.|k:web developer = lập trình viên web; senior developer = lập trình viên nhiều kinh nghiệm; mobile developer = lập trình viên di động|f:develop v phát triển, development n sự phát triển
+engineer|n=kỹ sư|v=thiết kế, chế tạo|She works as a software engineer.|The system was engineered for speed.|k:software engineer = kỹ sư phần mềm; network engineer = kỹ sư mạng; data engineer = kỹ sư dữ liệu|f:engineering n ngành kỹ thuật
+job|n=công việc; tác vụ chạy theo lịch|He found a job as a tester.|The nightly job failed.|k:apply for a job = xin việc; job offer = lời mời làm việc; job description = bản mô tả công việc|d:work = không đếm được; job = đếm được
+skill|n=kỹ năng|Problem solving is an important skill.|k:technical skills = kỹ năng chuyên môn; soft skills = kỹ năng mềm; improve your skills = nâng cao kỹ năng|f:skilled a có tay nghề, skillful a khéo léo
+experience|n=kinh nghiệm|I have two years of experience with Java.|k:work experience = kinh nghiệm làm việc; hands-on experience = kinh nghiệm thực hành; gain experience = có thêm kinh nghiệm|f:experienced a có kinh nghiệm|g:Nghĩa kinh nghiệm: không đếm được. experience in / with sth
+interview|n=buổi phỏng vấn|v=phỏng vấn|The interview includes a coding test.|They interviewed five people.|k:job interview = phỏng vấn xin việc; technical interview = phỏng vấn chuyên môn; prepare for an interview = chuẩn bị phỏng vấn|f:interviewer n người phỏng vấn, interviewee n người được phỏng vấn
+meeting|n=cuộc họp|The meeting starts at nine.|k:attend a meeting = dự họp; schedule a meeting = hẹn họp; join a meeting = vào họp; cancel a meeting = hủy họp|f:meet v gặp|g:in a meeting = đang họp
+customer|n=khách hàng|The customer wants the report in Excel.|k:customer support = hỗ trợ khách hàng; customer feedback = góp ý của khách|d:client = khách dùng dịch vụ chuyên môn; user = người dùng sản phẩm
+problem|n=vấn đề|We solved the problem in an hour.|k:solve a problem = giải quyết vấn đề; run into a problem = gặp vấn đề; problem solving = giải quyết vấn đề
+solution|n=giải pháp|This is not a perfect solution, but it works.|k:find a solution = tìm giải pháp; simple solution = giải pháp đơn giản; solution to = giải pháp cho|f:solve v giải quyết|g:a solution to a problem, không nói "solution of".
+internship|n=kỳ thực tập|She got an internship at a game company.|k:summer internship = thực tập hè; do an internship = đi thực tập; apply for an internship = xin thực tập|f:intern n thực tập sinh
+@2
+résumé|n=sơ yếu lý lịch|Keep your résumé to one page.|k:update your résumé = cập nhật sơ yếu lý lịch; send a résumé = gửi sơ yếu lý lịch|d:resume (đọc /rɪˈzjuːm/) = tiếp tục|g:Anh - Anh gọi là CV. Thường viết không dấu: resume.
+portfolio|n=tập hợp sản phẩm đã làm|Put your best three projects in your portfolio.|k:online portfolio = trang giới thiệu sản phẩm; build a portfolio = làm bộ sản phẩm
+cover letter|n=thư xin việc|Write a short cover letter for each job.|k:write a cover letter = viết thư xin việc; attach a cover letter = đính kèm thư xin việc
+candidate|n=ứng viên|The best candidate explained her code clearly.|k:job candidate = ứng viên; successful candidate = ứng viên trúng tuyển
+collaborate|v=cộng tác|The designers collaborate closely with the developers.|k:collaborate with = cộng tác với; collaborate on = cùng làm|f:collaboration n sự cộng tác, collaborative a mang tính cộng tác, collaborator n người cộng tác|g:collaborate with sb on sth
+colleague|n=đồng nghiệp|A colleague helped me fix the server.|k:work with colleagues = làm cùng đồng nghiệp; former colleague = đồng nghiệp cũ|d:college = trường cao đẳng
+supervisor|n=người hướng dẫn, cấp trên|My supervisor checks my code every week.|k:report to a supervisor = báo cáo cấp trên|f:supervise v giám sát, supervision n sự giám sát
+remote|a=từ xa|The company offers remote work.|k:work remotely = làm việc từ xa; remote team = nhóm làm từ xa; remote access = truy cập từ xa|f:remotely r từ xa
+freelance|a=tự do|r=làm tự do|He does freelance work at the weekend.|She works freelance for three companies.|k:freelance developer = lập trình viên tự do; work freelance = làm tự do|f:freelancer n người làm tự do
+full-stack|a=làm được cả giao diện lẫn máy chủ|They need a full-stack developer.|k:full-stack developer = lập trình viên toàn phần|d:frontend, backend = chỉ một phía
+demo|n=buổi trình diễn; bản dùng thử|v=trình diễn|The demo went well.|We will demo the app on Friday.|k:give a demo = trình diễn; live demo = trình diễn trực tiếp|f:demonstrate v trình diễn, demonstration n sự trình diễn
+presentation|n=bài thuyết trình|My presentation is about data security.|k:give a presentation = thuyết trình; slide presentation = bài trình chiếu; prepare a presentation = chuẩn bị bài thuyết trình|f:present v trình bày, presenter n người trình bày|g:give / make a presentation on sth
+proposal|n=bản đề xuất|The client accepted our proposal.|k:project proposal = đề xuất dự án; submit a proposal = nộp đề xuất|f:propose v đề xuất
+responsibility|n=trách nhiệm|Testing is my main responsibility.|k:take responsibility for = chịu trách nhiệm về; share the responsibility = chia sẻ trách nhiệm|f:responsible a có trách nhiệm|g:responsible for sth
+workload|n=khối lượng công việc|The workload is heavy before a release.|k:heavy workload = nhiều việc; manage your workload = sắp xếp khối lượng việc
+budget|n=ngân sách|The project is over budget.|k:over budget = vượt ngân sách; within budget = trong ngân sách; limited budget = ngân sách hạn chế
+follow up|v=theo tiếp, nhắc lại|I will follow up with an email tomorrow.|k:follow up on = theo tiếp việc; follow up with sb = liên hệ lại với ai|f:follow-up n việc theo tiếp|g:follow up with sb on sth
+attach|v=đính kèm|I have attached the report to this email.|k:attach a file = đính kèm tệp; please find attached = xin xem tệp đính kèm|f:attachment n tệp đính kèm, attached a đính kèm|g:attach sth to sth
+clarify|v=làm rõ|Could you clarify the second requirement?|k:clarify a question = làm rõ câu hỏi; ask sb to clarify = nhờ ai làm rõ|f:clarification n sự làm rõ, clear a rõ
+suggest|v=gợi ý, đề nghị|I suggest using a smaller image.|k:suggest a solution = gợi ý giải pháp; suggest that = đề nghị rằng|f:suggestion n lời gợi ý|g:suggest doing sth, không nói "suggest to do".
+@3
+blocker|n=việc cản trở, chưa gỡ thì không làm tiếp được|The missing API key is a blocker for us.|k:remove a blocker = gỡ vướng mắc; report a blocker = báo vướng mắc|f:block v chặn, blocked a bị kẹt
+handover|n=việc bàn giao|The handover took a full day.|k:handover document = tài liệu bàn giao; prepare a handover = chuẩn bị bàn giao|f:hand over v bàn giao
+on call|r=trực sự cố|I am on call this weekend.|k:be on call = trực sự cố; on-call engineer = kỹ sư trực sự cố
+minimum viable product|n=bản nhỏ nhất đủ dùng thử|We built a minimum viable product in six weeks.|k:launch a minimum viable product = ra mắt bản tối thiểu|g:Viết tắt là MVP.
+vendor|n=nhà cung cấp|We changed vendors to save money.|k:software vendor = hãng bán phần mềm; vendor lock-in = bị trói vào một nhà cung cấp
+service level agreement|n=cam kết mức dịch vụ|The service level agreement promises a reply within an hour.|k:sign a service level agreement = ký cam kết mức dịch vụ|g:Viết tắt là SLA.
+intellectual property|n=sở hữu trí tuệ|The code is the intellectual property of the company.|k:protect intellectual property = bảo vệ sở hữu trí tuệ; intellectual property rights = quyền sở hữu trí tuệ|g:Viết tắt là IP; đừng nhầm với IP address. Không đếm được.
+license|n=giấy phép|v=cấp phép|Check the license before you use the library.|The company licenses its software to schools.|k:open-source license = giấy phép nguồn mở; software license = giấy phép phần mềm; license agreement = thỏa thuận cấp phép|f:licensed a có giấy phép, licensing n việc cấp phép|g:Anh - Anh: danh từ viết licence, động từ license.
+ethics|n=đạo đức nghề nghiệp|The course includes a unit on computer ethics.|k:professional ethics = đạo đức nghề nghiệp; AI ethics = đạo đức AI; code of ethics = quy tắc đạo đức|f:ethical a có đạo đức, ethically r về mặt đạo đức
+outsource|v=thuê ngoài|They outsource the testing to another company.|k:outsource a project = thuê ngoài dự án; outsource to = thuê bên nào làm|f:outsourcing n việc thuê ngoài

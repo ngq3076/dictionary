@@ -3,7 +3,9 @@
 // Chỉ xuất phần tự soạn và nguồn mở: bỏ từ mang dấu d, và bỏ nghĩa, cụm lấy từ từ điển Anh - Việt chưa rõ giấy phép.
 //   moi-nhat.json        mục lục nhỏ, app hỏi lại mỗi lần có mạng
 //   k/<tên>.<mã>.json    gói từ, tên có mã nội dung nên giữ được mãi trên máy
-//   lap-trinh, chuc-nang, bien-doi .<mã>.json   ba tệp phụ (xem README.md)
+//   chuc-nang, bien-doi .<mã>.json   hai tệp phụ (xem README.md)
+//   it/<chủ đề>.<mã>.json, it/tra.<mã>.json   bộ chuyên ngành CNTT, đứng riêng (build-it.mjs)
+// Câu ví dụ chỉ xuất tiếng Anh (người dùng chốt 30/12/2026). Bản dịch trong tệp soạn tay giữ lại để soát nghĩa.
 //   tra.<mã>.json        mọi từ kèm nghĩa ngắn và gói chứa nó, để tìm kiếm ngay cả khi chưa mở gói
 import { createHash } from 'node:crypto'
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
@@ -31,7 +33,8 @@ const entries = all.filter((e) => !e.d).map((e) => {
     out.f = e.f.map(([w, pos, vi]) => (ready.has(w.toLowerCase()) ? [w, pos, vi] : [w, pos]))
   }
   // Câu tiếng Anh không có bản dịch: bỏ, vì từ nào cũng đã có câu ví dụ kèm dịch.
-  out.x = e.x.filter(([, vi]) => vi)
+  out.x = e.x.filter(([, vi]) => vi).map(([en]) => en)
+  if (e.y) out.y = e.y.map(([sense, en]) => [sense, en])
   if (link.c) {
     const c = link.c.map(([tip, list]) => [tip, list.filter(([w]) => !tip.startsWith('Hai từ') || ready.has(w.toLowerCase()))]).filter(([, list]) => list.length)
     if (c.length) out.c = c
@@ -39,7 +42,7 @@ const entries = all.filter((e) => !e.d).map((e) => {
   const p = (link.p ?? []).filter(([, vi, en], i) => i < (link.pn ?? 0) || (!vi && en))
   if (p.length) (out.p = p), (out.pn = Math.min(link.pn ?? 0, p.length))
   if (link.kn) out.k = link.k.slice(0, link.kn)
-  if (link.kx) out.kx = link.kx
+  if (link.kx) out.kx = Object.fromEntries(Object.entries(link.kx).map(([phrase, [en]]) => [phrase, en]))
   for (const key of ['v', 's', 'u', 'g', 'e', 'o']) if (link[key]) out[key] = link[key]
   return out
 })
@@ -70,9 +73,15 @@ for (const band of ['A', 'B', 'C']) {
 }
 const short = (e) => e.m[0][1][0].split(/[,;]/)[0].replace(/\s*\([^)]*\)/g, '').trim() || e.m[0][1][0]
 const look = save('tra', entries.map((e) => [e.w, short(e), LEVELS.indexOf(e.lv), e.t, where.get(e.w)]))
-// Lập trình web, từ chức năng, dạng biến đổi: tệp nhỏ, tải cùng mục tra.
-const more = Object.fromEntries(Object.entries(index.extras).map(([name, { file }]) => [name, save(name, read(file)).file]))
-const version = hash(packs.map((p) => p.file).join() + look.file + Object.values(more).join())
-writeFileSync(join(OUT, 'moi-nhat.json'), JSON.stringify({ v: version, words: entries.length, topics: index.topics, tra: look.file, more, packs }))
+// Từ chức năng, dạng biến đổi: tệp nhỏ, tải cùng mục tra.
+const more = Object.fromEntries(Object.entries(index.extras).map(([name, { file }]) => [name, save(name, name === 'chuc-nang' ? read(file).map((e) => ({ ...e, x: e.x.map(([en]) => en) })) : read(file)).file]))
+// Bộ CNTT: mỗi chủ đề một gói, sửa chủ đề nào chỉ tải lại chủ đề đó.
+const it = read('it.json')
+mkdirSync(join(OUT, 'it'), { recursive: true })
+const itTopics = it.topics.map((t) => ({ ...t, ...save(`it/${t.id}`, it.entries.filter((e) => e.t === t.id)) }))
+const itLook = save('it/tra', it.entries.map((e) => [e.w, short(e), e.lv, e.t]))
+const itIndex = { words: it.entries.length, groups: it.groups, topics: itTopics, tra: itLook.file }
+const version = hash(packs.map((p) => p.file).join() + look.file + Object.values(more).join() + itTopics.map((t) => t.file).join() + itLook.file)
+writeFileSync(join(OUT, 'moi-nhat.json'), JSON.stringify({ v: version, words: entries.length, topics: index.topics, tra: look.file, more, packs, it: itIndex }))
 writeFileSync(join(OUT, 'LICENSE.md'), `# Giấy phép\n\nKho từ này theo CC BY-SA 4.0. Nguồn: CEFR-J Vocabulary Profile (Tono Laboratory, TUFS), Octanove Vocabulary Profile C1/C2 (CC BY-SA 4.0), WordNet 3.1 (Princeton), MorphyNet (CC BY-SA 3.0), FrequencyWords (CC BY-SA 4.0), Britfone (MIT), ipa-dict (MIT), CMUdict. Nghĩa tiếng Việt, câu ví dụ có dịch, từ dễ nhầm, cụm từ: nhóm làm app tự soạn.\n`)
-console.log(`${entries.length} từ (bỏ ${all.length - entries.length} từ chưa soạn), ${packs.length} gói + mục tra; thô ${(sum.raw / 1024).toFixed(0)} KB, brotli ${(sum.br / 1024).toFixed(0)} KB, gói lớn nhất ${(sum.max / 1024).toFixed(1)} KB, mục tra ${(look.br / 1024).toFixed(1)} KB, phiên bản ${version}`)
+console.log(`${entries.length} từ (bỏ ${all.length - entries.length} từ chưa soạn), ${packs.length} gói + mục tra; thô ${(sum.raw / 1024).toFixed(0)} KB, brotli ${(sum.br / 1024).toFixed(0)} KB, gói lớn nhất ${(sum.max / 1024).toFixed(1)} KB, mục tra ${(look.br / 1024).toFixed(1)} KB, phiên bản ${version}; bộ CNTT ${it.entries.length} từ, ${itTopics.length} gói, brotli ${(itTopics.reduce((a, t) => a + t.br, 0) / 1024).toFixed(0)} KB`)

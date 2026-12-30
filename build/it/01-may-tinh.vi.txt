@@ -1,0 +1,57 @@
+# Máy tính và phần cứng | nen-tang
+@1
+hardware|n=phần cứng|The new hardware runs twice as fast as the old one.|k:hardware failure = hỏng phần cứng; hardware requirements = yêu cầu phần cứng; upgrade the hardware = nâng cấp phần cứng|d:software = phần mềm, chạy trên phần cứng|g:Không đếm được: a piece of hardware, không nói "a hardware".
+software|n=phần mềm|This software needs at least 8 GB of memory.|k:install software = cài phần mềm; open-source software = phần mềm nguồn mở; software update = bản cập nhật phần mềm|d:program = một chương trình cụ thể; software là nói chung|g:Không đếm được: a piece of software, không nói "softwares".
+device|n=thiết bị|Connect the device to a USB port.|k:mobile device = thiết bị di động; input device = thiết bị nhập; storage device = thiết bị lưu trữ|d:devise = động từ: nghĩ ra, đặt ra (đọc /z/)
+processor|n=bộ xử lý|The processor has eight cores.|k:multi-core processor = bộ xử lý đa nhân; graphics processor = bộ xử lý đồ họa; processor speed = tốc độ bộ xử lý|f:process v xử lý, processing n sự xử lý
+memory|n=bộ nhớ|The program ran out of memory.|k:main memory = bộ nhớ chính; run out of memory = hết bộ nhớ; memory usage = mức dùng bộ nhớ; free memory = giải phóng bộ nhớ|f:memorize v ghi nhớ|d:storage = nơi lưu lâu dài, tắt máy vẫn còn; memory thường chỉ RAM
+storage|n=nơi lưu trữ, dung lượng lưu trữ|Photos take up most of the storage on my phone.|k:cloud storage = lưu trữ đám mây; storage space = dung lượng lưu trữ; local storage = lưu trữ tại máy|f:store v lưu|g:Không đếm được khi nói dung lượng.
+keyboard|n=bàn phím|Use the keyboard to move between fields.|k:keyboard shortcut = phím tắt; mechanical keyboard = bàn phím cơ; on-screen keyboard = bàn phím ảo
+monitor|n=màn hình|v=theo dõi|She connected a second monitor to her laptop.|We monitor the server around the clock.|k:external monitor = màn hình rời; monitor performance = theo dõi hiệu năng; dual monitors = hai màn hình|f:monitoring n việc theo dõi|d:screen = bề mặt hiển thị; monitor là cả thiết bị rời
+screen|n=màn hình (bề mặt hiển thị)|An error message appeared on the screen.|k:touch screen = màn hình cảm ứng; screen size = cỡ màn hình; share your screen = chia sẻ màn hình; lock screen = màn hình khóa
+port|n=cổng cắm; cổng mạng|Plug the cable into the HDMI port.|The web server listens on port 443.|k:USB port = cổng USB; open port = cổng đang mở; listen on a port = lắng nghe ở một cổng|g:on port 80, không nói "in port 80".
+cable|n=dây cáp|The network cable is unplugged.|k:network cable = cáp mạng; charging cable = dây sạc; plug in a cable = cắm cáp|d:wireless = không dây
+laptop|n=máy tính xách tay|Bring your laptop to the lab session.|k:laptop battery = pin máy tính; charge a laptop = sạc máy tính
+printer|n=máy in|The printer is out of paper.|k:network printer = máy in mạng; printer driver = trình điều khiển máy in|f:print v in, printout n bản in ra
+chip|n=vi mạch, con chip|The chip contains billions of transistors.|k:memory chip = chip nhớ; chip manufacturer = hãng sản xuất chip
+@2
+CPU|n=bộ xử lý trung tâm|High CPU usage is slowing the machine down.|k:CPU usage = mức dùng CPU; CPU core = nhân CPU; CPU time = thời gian CPU|d:GPU = bộ xử lý đồ họa, mạnh khi tính song song|g:Viết tắt của central processing unit.
+GPU|n=bộ xử lý đồ họa|Training the model on a GPU took only two hours.|k:GPU memory = bộ nhớ GPU; GPU acceleration = tăng tốc bằng GPU|g:Viết tắt của graphics processing unit.
+RAM|n=bộ nhớ truy cập ngẫu nhiên|Closing unused tabs frees up RAM.|k:add more RAM = lắp thêm RAM; RAM usage = mức dùng RAM|d:ROM = bộ nhớ chỉ đọc|g:Viết tắt của random access memory; đọc thành một từ.
+ROM|n=bộ nhớ chỉ đọc|The boot code is stored in ROM.|k:stored in ROM = lưu trong ROM|g:Viết tắt của read-only memory; đọc thành một từ.
+motherboard|n=bo mạch chủ|The motherboard connects all the components.|k:motherboard slot = khe cắm trên bo mạch chủ; replace the motherboard = thay bo mạch chủ
+hard drive|n=ổ cứng|Back up your hard drive before you upgrade.|k:external hard drive = ổ cứng rời; hard drive space = dung lượng ổ cứng; hard drive failure = hỏng ổ cứng
+solid-state drive|n=ổ thể rắn (SSD)|A solid-state drive has no moving parts.|k:install a solid-state drive = lắp ổ SSD|g:Viết tắt là SSD.
+peripheral|n=thiết bị ngoại vi|Unplug all peripherals before you reinstall the driver.|k:peripheral device = thiết bị ngoại vi; USB peripheral = thiết bị ngoại vi USB
+core|n=nhân (của bộ xử lý); phần cốt lõi|Each core can run one task at a time.|The core of the system has not changed.|k:quad-core processor = bộ xử lý bốn nhân; core feature = chức năng cốt lõi; core module = mô-đun lõi
+clock speed|n=xung nhịp|A higher clock speed does not always mean better performance.|k:clock speed of 3 GHz = xung nhịp 3 GHz; increase the clock speed = tăng xung nhịp
+bit|n=bit, đơn vị thông tin nhỏ nhất|A bit is either 0 or 1.|k:64-bit system = hệ thống 64 bit; least significant bit = bit thấp nhất; flip a bit = đảo bit|d:byte = 8 bit; Mb là megabit, MB là megabyte
+byte|n=byte, bằng 8 bit|An integer usually takes four bytes.|k:bytes of memory = byte bộ nhớ; byte array = mảng byte|d:bit = một phần tám byte; bite = cắn, đọc giống hệt
+binary|a=nhị phân|n=tệp nhị phân|Computers store numbers in binary form.|Download the binary for your operating system.|k:binary number = số nhị phân; binary code = mã nhị phân; binary file = tệp nhị phân|d:decimal = thập phân; hexadecimal = thập lục phân
+firmware|n=phần mềm cơ sở (nằm trong thiết bị)|Update the firmware on your router.|k:firmware update = cập nhật firmware; flash the firmware = nạp firmware|g:Không đếm được.
+battery|n=pin|The app drains the battery quickly.|k:battery life = thời lượng pin; drain the battery = làm hao pin; low battery = sắp hết pin
+sensor|n=cảm biến|The sensor sends its reading every second.|k:motion sensor = cảm biến chuyển động; sensor data = dữ liệu cảm biến; temperature sensor = cảm biến nhiệt độ|f:sense v cảm nhận
+circuit|n=mạch điện|The circuit board overheated.|k:circuit board = bảng mạch; integrated circuit = vi mạch tích hợp; logic circuit = mạch logic
+capacity|n=dung lượng, sức chứa|This drive has a capacity of two terabytes.|k:storage capacity = dung lượng lưu trữ; at full capacity = hết công suất; exceed the capacity = vượt sức chứa|d:capability = khả năng làm được việc gì|g:a capacity of + số lượng
+boot|v=khởi động (máy)|n=quá trình khởi động|The laptop takes ten seconds to boot.|Hold this key during boot.|k:boot up = khởi động máy; boot from a USB drive = khởi động từ USB; boot loader = trình nạp khởi động|f:reboot v khởi động lại, bootable a khởi động được
+overheat|v=quá nóng|The processor slows down when it starts to overheat.|k:prevent overheating = chống quá nóng|f:overheating n hiện tượng quá nóng, heat n nhiệt
+plug in|v=cắm vào|Plug in the charger and wait a few minutes.|k:plug in a device = cắm thiết bị|f:plug n phích cắm, unplug v rút ra|d:plugin = phần mở rộng (danh từ, viết liền)
+@3
+register|n=thanh ghi|v=đăng ký|The value is loaded into a register.|You must register the device first.|k:CPU register = thanh ghi CPU; register an account = đăng ký tài khoản; register for = đăng ký tham gia|f:registration n sự đăng ký|g:register sth with sth; register for an event
+bus|n=đường truyền dữ liệu trong máy|Data travels along the bus between the CPU and memory.|k:data bus = bus dữ liệu; address bus = bus địa chỉ; bus width = độ rộng bus
+instruction set|n=tập lệnh|ARM and x86 use different instruction sets.|k:instruction set architecture = kiến trúc tập lệnh; reduced instruction set = tập lệnh rút gọn
+pipeline|n=đường ống xử lý, chuỗi bước xử lý|The build pipeline runs on every commit.|k:build pipeline = chuỗi bước dựng; data pipeline = luồng xử lý dữ liệu; instruction pipeline = đường ống lệnh
+throughput|n=lưu lượng xử lý trong một khoảng thời gian|The new design doubled the throughput.|k:high throughput = lưu lượng xử lý cao; measure throughput = đo lưu lượng xử lý; network throughput = lưu lượng mạng|d:latency = độ trễ của một lần; bandwidth = mức tối đa trên lý thuyết|g:Thường không đếm được.
+embedded system|n=hệ thống nhúng|A washing machine contains an embedded system.|k:design an embedded system = thiết kế hệ thống nhúng|f:embed v nhúng
+microcontroller|n=vi điều khiển|The microcontroller reads the sensor and turns on the light.|k:program a microcontroller = lập trình vi điều khiển|d:microprocessor = vi xử lý, không kèm bộ nhớ và cổng
+volatile|a=mất dữ liệu khi tắt điện; dễ thay đổi|RAM is volatile, so save your work often.|k:volatile memory = bộ nhớ khả biến; non-volatile storage = lưu trữ không mất khi tắt điện|f:volatility n tính dễ thay đổi
+hexadecimal|a=thập lục phân, hệ 16|Colors are often written as hexadecimal values.|k:hexadecimal digit = chữ số hệ 16; hexadecimal notation = cách ghi hệ 16|d:decimal = hệ 10; binary = hệ 2|g:Viết tắt là hex.
+benchmark|n=phép đo chuẩn để so sánh|v=đo để so sánh|The benchmark shows a 20% improvement.|We benchmarked both databases.|k:run a benchmark = chạy phép đo; benchmark results = kết quả đo; benchmark against = so với|f:benchmarking n việc đo so sánh
+interrupt|n=ngắt (tín hiệu báo CPU)|v=ngắt|The keyboard sends an interrupt to the CPU.|Do not interrupt the update.|k:interrupt handler = trình xử lý ngắt; hardware interrupt = ngắt phần cứng|f:interruption n sự gián đoạn
+redundancy|n=sự dự phòng; sự thừa|Redundancy keeps the system running when a disk fails.|k:data redundancy = dư thừa dữ liệu; build in redundancy = thiết kế sẵn dự phòng|f:redundant a dự phòng, thừa
+@1
+computer|n=máy tính|The computer starts in ten seconds.|k:personal computer = máy tính cá nhân; computer science = khoa học máy tính; computer lab = phòng máy|f:compute v tính toán, computing n ngành máy tính, computation n sự tính toán
+speed|n=tốc độ|The speed depends on your connection.|k:processing speed = tốc độ xử lý; at high speed = ở tốc độ cao; speed up = tăng tốc
+@2
+architecture|n=kiến trúc|The two processors have the same architecture.|k:computer architecture = kiến trúc máy tính; software architecture = kiến trúc phần mềm; system architecture = kiến trúc hệ thống|f:architect n người thiết kế kiến trúc, architectural a thuộc kiến trúc
+bare metal|n=máy vật lý, không qua ảo hóa|The database runs on bare metal.|k:bare metal server = máy chủ vật lý|g:run on bare metal

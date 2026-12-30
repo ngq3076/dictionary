@@ -1,0 +1,48 @@
+# Mạng máy tính | ha-tang
+@1
+network|n=mạng|All the computers are on the same network.|k:computer network = mạng máy tính; network connection = kết nối mạng; wireless network = mạng không dây; network cable = cáp mạng|f:networking n ngành mạng, việc nối mạng
+internet|n=mạng Internet|I cannot access the internet at home.|k:internet connection = kết nối Internet; surf the internet = lướt mạng; internet speed = tốc độ mạng|d:intranet = mạng nội bộ của một tổ chức|g:the internet, on the internet
+connect|v=kết nối|Connect your phone to the Wi-Fi network.|k:connect to a server = kết nối tới máy chủ; connect a device = kết nối thiết bị|f:connection n kết nối, connected a đã kết nối, disconnect v ngắt kết nối, connectivity n khả năng kết nối|g:connect A to B
+connection|n=kết nối|The connection was lost during the call.|k:lose the connection = mất kết nối; slow connection = kết nối chậm; establish a connection = thiết lập kết nối
+wireless|a=không dây|The office has a wireless network.|k:wireless network = mạng không dây; wireless mouse = chuột không dây|d:wired = có dây
+router|n=bộ định tuyến|Restart the router if the internet stops working.|k:wireless router = bộ phát không dây; configure a router = cấu hình bộ định tuyến|f:route v định tuyến, routing n việc định tuyến|d:switch = nối các máy trong cùng mạng; router = nối các mạng với nhau
+signal|n=tín hiệu|The signal is weak in this room.|k:weak signal = tín hiệu yếu; receive a signal = nhận tín hiệu; digital signal = tín hiệu số|d:single = đơn, duy nhất
+email|n=thư điện tử|v=gửi thư điện tử|Please check your email for the code.|I will email you the file.|k:send an email = gửi thư; email address = địa chỉ thư; email attachment = tệp đính kèm
+transfer|v=truyền, chuyển|n=sự truyền|Transfer the photos to your computer.|The file transfer took an hour.|k:data transfer = truyền dữ liệu; transfer a file = chuyển tệp; transfer rate = tốc độ truyền|g:transfer sth from A to B
+online|a=trực tuyến|r=trên mạng|The online version is free.|The course is available online.|k:go online = lên mạng; online service = dịch vụ trực tuyến|d:offline = không có mạng
+@2
+bandwidth|n=băng thông|Video calls use a lot of bandwidth.|k:high bandwidth = băng thông lớn; limited bandwidth = băng thông hạn chế; bandwidth usage = mức dùng băng thông|d:latency = độ trễ; bandwidth = lượng tối đa truyền mỗi giây|g:Không đếm được.
+protocol|n=giao thức|HTTP is the protocol of the web.|k:network protocol = giao thức mạng; communication protocol = giao thức liên lạc; follow a protocol = tuân theo giao thức
+IP address|n=địa chỉ IP|Every device on the network has an IP address.|k:static IP address = địa chỉ IP cố định; assign an IP address = cấp địa chỉ IP|g:Nói an IP address.
+domain|n=tên miền; lĩnh vực|The domain expires next month.|k:domain name = tên miền; register a domain = đăng ký tên miền; domain knowledge = kiến thức chuyên ngành|f:subdomain n tên miền con|d:URL = địa chỉ đầy đủ của trang; domain = phần tên
+packet|n=gói tin|Some packets were lost on the way.|k:data packet = gói dữ liệu; packet loss = mất gói tin; send a packet = gửi gói tin|d:package = gói phần mềm
+host|n=máy chủ chứa; máy trên mạng|v=chứa, đặt (trang web)|The host does not respond.|We host the site in Singapore.|k:web host = nơi đặt trang web; host a website = đặt trang web; unknown host = không tìm thấy máy chủ|f:hosting n dịch vụ đặt trang web
+hosting|n=dịch vụ đặt trang web|Free hosting is enough for a small site.|k:web hosting = dịch vụ đặt trang web; hosting provider = nhà cung cấp hosting; cloud hosting = đặt trang trên đám mây|g:Không đếm được.
+traffic|n=lưu lượng truy cập|The site gets a lot of traffic in the evening.|k:network traffic = lưu lượng mạng; heavy traffic = lưu lượng lớn; web traffic = lượt truy cập web|g:Không đếm được.
+gigabit|n=một tỷ bit|The office has a one-gigabit connection.|k:gigabits per second = gigabit mỗi giây|d:gigabyte = tỷ byte, gấp 8 lần gigabit
+switch|n=bộ chuyển mạch|v=chuyển sang|The switch connects twenty computers.|Switch to the test server.|k:network switch = bộ chuyển mạch; switch to = chuyển sang; switch between = chuyển qua lại
+local network|n=mạng nội bộ|The printer is on the local network.|k:join a local network = vào mạng nội bộ|d:LAN = mạng cục bộ (local area network); WAN = mạng diện rộng
+transmit|v=truyền đi|The device transmits data over Bluetooth.|k:transmit data = truyền dữ liệu; transmit a signal = truyền tín hiệu|f:transmission n sự truyền, transmitter n bộ phát
+receive|v=nhận|The server receives about 100 requests per second.|k:receive a message = nhận tin nhắn; receive data = nhận dữ liệu|f:receiver n bên nhận, receipt n biên nhận|d:retrieve = lấy ra|g:Viết e trước i: receive.
+ping|v=gửi gói thử để xem máy có trả lời|n=độ trễ mạng; lần thử|Ping the server to see if it is online.|A low ping is important in online games.|k:ping a server = thử kết nối máy chủ; high ping = độ trễ cao
+VPN|n=mạng riêng ảo|Connect to the VPN before you open the company site.|k:use a VPN = dùng VPN; VPN connection = kết nối VPN|g:Viết tắt của virtual private network. Nói a VPN.
+download speed|n=tốc độ tải xuống|The download speed drops in the evening.|k:test the download speed = đo tốc độ tải; average download speed = tốc độ tải trung bình
+unreachable|a=không tới được|The server is unreachable from this network.|k:host unreachable = không tới được máy chủ|f:reach v tới được, reachable a tới được
+@3
+DNS|n=hệ thống phân giải tên miền|DNS translates domain names into IP addresses.|k:DNS server = máy chủ DNS; DNS record = bản ghi DNS; DNS lookup = tra DNS|g:Viết tắt của Domain Name System.
+subnet|n=mạng con|The two servers are in different subnets.|k:subnet mask = mặt nạ mạng con; private subnet = mạng con riêng|f:subnetting n việc chia mạng con
+handshake|n=bước bắt tay (hai máy thiết lập kết nối)|The handshake happens before any data is sent.|k:three-way handshake = bắt tay ba bước; TLS handshake = bắt tay TLS
+TCP|n=giao thức truyền có kiểm soát|TCP resends any packet that is lost.|k:TCP connection = kết nối TCP; over TCP = qua TCP|d:UDP = nhanh hơn nhưng không đảm bảo tới nơi|g:Viết tắt của Transmission Control Protocol.
+UDP|n=giao thức truyền không kiểm soát|Online games often use UDP because it is fast.|k:UDP packet = gói UDP; over UDP = qua UDP|d:TCP = đảm bảo đủ và đúng thứ tự|g:Viết tắt của User Datagram Protocol.
+topology|n=cấu trúc nối mạng|The network uses a star topology.|k:network topology = cấu trúc mạng; star topology = cấu trúc hình sao
+peer-to-peer|a=ngang hàng|Files are shared over a peer-to-peer network.|k:peer-to-peer network = mạng ngang hàng|f:peer n máy ngang hàng|g:Viết tắt là P2P.
+load balancer|n=bộ cân bằng tải|The load balancer spreads requests across five servers.|k:configure a load balancer = cấu hình cân bằng tải; behind a load balancer = nằm sau bộ cân bằng tải|f:load balancing n cân bằng tải
+congestion|n=tắc nghẽn|Network congestion causes slow downloads.|k:network congestion = tắc nghẽn mạng; reduce congestion = giảm tắc nghẽn|f:congested a tắc nghẽn|g:Không đếm được.
+port forwarding|n=chuyển tiếp cổng|Port forwarding makes the camera reachable from outside.|k:set up port forwarding = cài chuyển tiếp cổng
+content delivery network|n=mạng phân phối nội dung|A content delivery network serves images from the nearest city.|k:use a content delivery network = dùng mạng phân phối nội dung|g:Viết tắt là CDN.
+@2
+address|n=địa chỉ|v=xử lý (vấn đề)|The device has a new address.|This update addresses three security issues.|k:IP address = địa chỉ IP; memory address = địa chỉ bộ nhớ; address an issue = xử lý vấn đề|g:address a problem, không nói "address to a problem".
+noise|n=nhiễu|There is a lot of noise in the signal.|k:reduce noise = giảm nhiễu; background noise = tiếng ồn nền|f:noisy a nhiều nhiễu
+availability|n=mức sẵn sàng phục vụ|The provider guarantees an availability of 99.9%.|k:high availability = sẵn sàng cao; check availability = kiểm tra còn dùng được không|f:available a sẵn có
+reliable|a=đáng tin cậy, ổn định|We need a reliable connection.|k:reliable connection = kết nối ổn định; reliable source = nguồn đáng tin|f:reliability n độ tin cậy, rely v dựa vào, reliably r một cách ổn định|g:Động từ: rely on sth.
+data center|n=trung tâm dữ liệu|The data center uses a lot of electricity.|k:build a data center = xây trung tâm dữ liệu; data center region = khu vực trung tâm dữ liệu|g:Anh - Anh: data centre.

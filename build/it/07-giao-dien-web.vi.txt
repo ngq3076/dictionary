@@ -1,0 +1,58 @@
+# Giao diện web | phat-trien
+@1
+website|n=trang web|The website loads quickly on mobile.|k:build a website = làm trang web; visit a website = vào trang web; responsive website = trang web co giãn theo màn hình|d:web page = một trang; website gồm nhiều trang
+web page|n=một trang web|The web page contains a form and two images.|k:load a web page = tải trang; static web page = trang tĩnh
+browser|n=trình duyệt|The feature does not work in older browsers.|k:web browser = trình duyệt web; browser tab = thẻ trình duyệt; browser support = mức hỗ trợ của trình duyệt|f:browse v duyệt web, browsing n việc duyệt web
+link|n=liên kết|v=liên kết tới|Click the link to reset your password.|The button links to the home page.|k:broken link = liên kết hỏng; follow a link = mở liên kết; share a link = chia sẻ liên kết|g:a link to sth
+button|n=nút bấm|The button is disabled until you fill in the form.|k:click a button = bấm nút; submit button = nút gửi; disable a button = khóa nút
+form|n=biểu mẫu|Fill in the form and press Submit.|k:fill in a form = điền biểu mẫu; submit a form = gửi biểu mẫu; form validation = kiểm tra biểu mẫu|d:from = từ (giới từ), hay gõ nhầm
+frontend|n=phần giao diện (người dùng thấy)|The frontend is written in React.|k:frontend developer = lập trình viên giao diện; frontend framework = khung làm giao diện|d:backend = phần xử lý phía máy chủ|g:Cũng viết front end (danh từ), front-end (tính từ).
+menu|n=trình đơn|Open the menu and choose Settings.|k:drop-down menu = trình đơn thả xuống; menu item = mục trong trình đơn; context menu = trình đơn chuột phải
+icon|n=biểu tượng|Tap the bell icon to see your messages.|k:app icon = biểu tượng ứng dụng; click an icon = bấm biểu tượng
+header|n=phần đầu trang; dòng tiêu đề của yêu cầu|The logo is in the page header.|Send the token in the request header.|k:page header = đầu trang; request header = tiêu đề yêu cầu; table header = dòng đầu bảng|d:footer = phần chân trang
+footer|n=chân trang|The contact details are in the footer.|k:page footer = chân trang|d:header = đầu trang
+scroll|v=cuộn trang|Scroll down to see more results.|k:scroll down = cuộn xuống; scroll bar = thanh cuộn; infinite scroll = cuộn vô tận
+tab|n=thẻ|Open the link in a new tab.|k:open a new tab = mở thẻ mới; switch tabs = chuyển thẻ|d:tap = chạm vào màn hình
+@2
+layout|n=bố cục|The layout breaks on small screens.|k:page layout = bố cục trang; grid layout = bố cục lưới; responsive layout = bố cục co giãn|f:lay out v sắp đặt
+responsive|a=co giãn theo màn hình; phản hồi nhanh|A responsive page works well on any screen size.|k:responsive design = thiết kế co giãn; fully responsive = co giãn hoàn toàn|f:respond v phản hồi, responsiveness n độ nhạy|d:responsible = có trách nhiệm
+component|n=thành phần|The page is built from small components.|k:reusable component = thành phần dùng lại; component library = thư viện thành phần; UI component = thành phần giao diện
+render|v=dựng hiển thị|The browser renders the page in under a second.|k:render a page = dựng trang; server-side rendering = dựng trang ở máy chủ; re-render = dựng lại|f:rendering n việc dựng hiển thị
+event|n=sự kiện|A click event fires when the user presses the button.|k:handle an event = xử lý sự kiện; event listener = hàm lắng nghe sự kiện; trigger an event = kích hoạt sự kiện
+state|n=trạng thái|The component keeps its state in memory.|k:application state = trạng thái ứng dụng; state management = quản lý trạng thái; update the state = cập nhật trạng thái|f:stateful a có trạng thái, stateless a không giữ trạng thái|d:status = tình trạng đang ở bước nào; state = dữ liệu hiện tại
+style sheet|n=tệp định kiểu|Link the style sheet in the head of the page.|k:external style sheet = tệp định kiểu riêng|f:style v định kiểu, styling n việc định kiểu
+selector|n=bộ chọn|This selector matches every link in the menu.|k:CSS selector = bộ chọn CSS; class selector = bộ chọn theo lớp|f:select v chọn, selection n sự chọn
+tag|n=thẻ|v=gắn thẻ|Close every tag that you open.|Tag the release before you deploy it.|k:HTML tag = thẻ HTML; opening tag = thẻ mở; closing tag = thẻ đóng|d:element = gồm thẻ mở, nội dung và thẻ đóng
+margin|n=lề ngoài|Add a margin below the heading.|k:top margin = lề trên; set the margin = đặt lề|d:padding = khoảng đệm bên trong viền
+padding|n=khoảng đệm bên trong|The button needs more padding.|k:add padding = thêm khoảng đệm; inner padding = đệm trong|d:margin = khoảng cách bên ngoài viền|g:Không đếm được.
+placeholder|n=chữ gợi ý trong ô; phần giữ chỗ|The placeholder shows an example email address.|k:placeholder text = chữ gợi ý; placeholder image = ảnh giữ chỗ|d:label = nhãn, luôn hiện; placeholder biến mất khi gõ
+navigation|n=điều hướng|The navigation is hard to use on a phone.|k:navigation bar = thanh điều hướng; navigation menu = trình đơn điều hướng|f:navigate v di chuyển tới, navigable a dễ di chuyển
+dropdown|n=danh sách thả xuống|Choose your country from the dropdown.|k:dropdown menu = trình đơn thả xuống; dropdown list = danh sách thả xuống
+modal|n=hộp thoại nổi (phải xử lý trước khi làm tiếp)|A modal asks the user to confirm.|k:open a modal = mở hộp thoại; close the modal = đóng hộp thoại|d:model = mô hình; module = mô-đun
+sidebar|n=thanh bên|The sidebar shows a list of projects.|k:collapse the sidebar = thu gọn thanh bên; left sidebar = thanh bên trái
+toggle|v=bật tắt|n=nút bật tắt|Click here to toggle dark mode.|The toggle turns notifications on or off.|k:toggle switch = nút gạt; toggle dark mode = bật tắt chế độ tối
+validate|v=kiểm tra hợp lệ|Validate the form before you send it.|k:validate input = kiểm tra dữ liệu nhập; validate a form = kiểm tra biểu mẫu|f:validation n việc kiểm tra hợp lệ, valid a hợp lệ, invalid a không hợp lệ|d:verify = xác minh là đúng thật
+animation|n=hiệu ứng chuyển động|The animation makes the page feel slow.|k:smooth animation = chuyển động mượt; loading animation = hiệu ứng đang tải|f:animate v tạo chuyển động, animated a có chuyển động
+pagination|n=phân trang|Pagination splits the results into pages of twenty.|k:add pagination = thêm phân trang; pagination controls = nút chuyển trang|f:paginate v phân trang|d:paging = phân trang bộ nhớ của hệ điều hành
+font|n=phông chữ|The font is too small to read.|k:font size = cỡ chữ; load a font = nạp phông chữ; custom font = phông riêng
+pixel|n=điểm ảnh|The image is 800 pixels wide.|k:pixel density = mật độ điểm ảnh; in pixels = tính bằng điểm ảnh
+interactive|a=tương tác được|The chart is interactive, so you can zoom in.|k:interactive element = phần tử tương tác; interactive demo = bản thử tương tác|f:interact v tương tác, interaction n sự tương tác
+@3
+asynchronous|a=bất đồng bộ|The request is asynchronous, so the page stays responsive.|k:asynchronous call = lời gọi bất đồng bộ; asynchronous function = hàm bất đồng bộ|f:asynchronously r một cách bất đồng bộ, synchronous a đồng bộ|d:synchronous = đồng bộ, phải chờ xong mới chạy tiếp|g:Rút gọn là async.
+promise|n=lời hứa (đối tượng giữ kết quả sẽ có sau)|The function returns a promise.|k:resolve a promise = hoàn thành promise; reject a promise = từ chối promise; pending promise = promise đang chờ
+viewport|n=vùng nhìn thấy của trang|The image is wider than the viewport.|k:mobile viewport = vùng nhìn trên điện thoại; viewport width = chiều rộng vùng nhìn
+lazy loading|n=chỉ tải khi cần|Lazy loading delays images until the user scrolls to them.|k:enable lazy loading = bật tải khi cần|f:lazy-load v tải khi cần
+minify|v=rút gọn mã (bỏ khoảng trắng, chú thích)|Minify the scripts before you deploy.|k:minify the code = rút gọn mã; minified file = tệp đã rút gọn|f:minification n việc rút gọn
+bundle|n=gói mã gộp|v=gộp|The bundle is too large.|The tool bundles all scripts into one file.|k:bundle size = dung lượng gói; bundle the code = gộp mã|f:bundler n công cụ gộp mã
+polyfill|n=mã bù cho trình duyệt cũ|Add a polyfill for older browsers.|k:load a polyfill = nạp mã bù
+hydration|n=gắn mã tương tác vào trang đã dựng sẵn|The page flickers during hydration.|k:hydration error = lỗi khi gắn mã|f:hydrate v gắn mã vào trang
+fallback|n=phương án dự phòng|Show a plain image as a fallback.|k:fallback font = phông dự phòng; provide a fallback = có phương án dự phòng|f:fall back v dùng tạm phương án khác|g:Danh từ viết liền; động từ: fall back to sth.
+cross-browser|a=chạy trên nhiều trình duyệt|Cross-browser testing found two layout bugs.|k:cross-browser compatibility = tương thích nhiều trình duyệt; cross-browser testing = thử trên nhiều trình duyệt
+@2
+border|n=viền|The box has a thin gray border.|k:border radius = độ bo góc; add a border = thêm viền|d:margin = ngoài viền; padding = trong viền; boarder = người ở trọ
+fetch|v=lấy về (dữ liệu)|The page fetches new messages every minute.|k:fetch data = lấy dữ liệu về; fetch from the server = lấy từ máy chủ
+tooltip|n=chữ hiện khi đưa chuột vào|The tooltip explains what the icon does.|k:show a tooltip = hiện chú giải; hover to see the tooltip = đưa chuột vào để xem
+hover|v=đưa chuột lên trên|Hover over the icon to see its name.|k:hover over = đưa chuột lên; hover effect = hiệu ứng khi đưa chuột lên|g:hover over sth
+search engine|n=công cụ tìm kiếm|Most visitors come from a search engine.|k:search engine optimization = tối ưu cho công cụ tìm kiếm; search engine results = kết quả tìm kiếm|g:Search engine optimization viết tắt là SEO.
+@3
+WebAssembly|n=mã chạy gần tốc độ máy trong trình duyệt|WebAssembly lets the browser run code written in C++.|k:compile to WebAssembly = biên dịch sang WebAssembly

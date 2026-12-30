@@ -1,0 +1,29 @@
+# Đồ họa, game và đa phương tiện | phat-trien
+@1
+image file|n=tệp ảnh|The image file is too large to send.|k:compress an image file = nén tệp ảnh; image file format = định dạng tệp ảnh
+video|n=phim, đoạn phim|The video does not play on my phone.|k:upload a video = tải phim lên; video quality = chất lượng phim; video editor = phần mềm dựng phim
+game|n=trò chơi|The game runs at 60 frames per second.|k:video game = trò chơi điện tử; game engine = bộ công cụ làm game; game developer = người làm game|f:gamer n người chơi, gaming n việc chơi game
+player|n=người chơi; trình phát|Two players can join the same room.|Open the file in a media player.|k:media player = trình phát nhạc, phim; multiplayer game = game nhiều người chơi|f:play v chơi, phát, playback n việc phát lại
+graphics|n=đồ họa|The game has amazing graphics.|k:computer graphics = đồ họa máy tính; graphics card = cạc đồ họa; vector graphics = đồ họa véc-tơ|f:graphic a đồ họa, graphical a dạng đồ họa|d:graph = đồ thị|g:Thường dùng số nhiều.
+zoom in|v=phóng to|Zoom in to see the details.|k:zoom in on = phóng to vào; zoom level = mức phóng|d:zoom out = thu nhỏ|g:zoom in on sth
+crop|v=cắt bớt ảnh|Crop the photo to a square.|k:crop an image = cắt ảnh|d:resize = đổi kích thước, không cắt
+@2
+resolution|n=độ phân giải|The screen has a high resolution.|k:screen resolution = độ phân giải màn hình; high-resolution image = ảnh phân giải cao; low resolution = độ phân giải thấp|d:solution = giải pháp; resolution cũng là sự giải quyết xung đột
+frame rate|n=số khung hình mỗi giây|A low frame rate makes the game feel slow.|k:high frame rate = tốc độ khung hình cao; frame rate drops = tụt khung hình|g:Đơn vị fps: frames per second.
+compress|v=nén|Compress the images before you upload them.|k:compress a file = nén tệp; compressed file = tệp nén|f:compression n sự nén, decompress v giải nén|d:compact = gọn; zip = nén vào một tệp
+compression|n=sự nén|Lossless compression keeps every detail.|k:image compression = nén ảnh; lossy compression = nén có mất dữ liệu; lossless compression = nén không mất dữ liệu|g:Không đếm được.
+format|n=định dạng|v=định dạng|Save the image in PNG format.|Format the code before you commit it.|k:file format = định dạng tệp; format a disk = định dạng ổ đĩa; date format = định dạng ngày|f:formatting n việc định dạng, formatter n công cụ định dạng
+codec|n=bộ mã hóa và giải mã âm thanh, hình ảnh|Your player does not support this codec.|k:video codec = bộ mã hóa phim; missing codec = thiếu bộ giải mã
+texture|n=ảnh phủ bề mặt vật thể|The texture makes the wall look like stone.|k:load a texture = nạp ảnh phủ; high-resolution texture = ảnh phủ chi tiết cao
+sprite|n=hình 2D di chuyển trong game|Each character is a sprite.|k:draw a sprite = vẽ hình nhân vật; sprite sheet = tấm gom nhiều hình
+three-dimensional|a=ba chiều|The app shows a three-dimensional model of the house.|k:three-dimensional model = mô hình ba chiều|f:dimension n chiều|g:Viết tắt là 3D.
+virtual reality|n=thực tế ảo|Doctors use virtual reality to practise operations.|k:virtual reality headset = kính thực tế ảo; virtual reality game = game thực tế ảo|d:augmented reality = thực tế tăng cường, thêm hình ảo vào cảnh thật|g:Viết tắt là VR.
+augmented reality|n=thực tế tăng cường|Augmented reality shows how the sofa looks in your room.|k:augmented reality app = ứng dụng thực tế tăng cường|d:virtual reality = thay cả cảnh thật bằng cảnh ảo|g:Viết tắt là AR.
+transparent|a=trong suốt|Use a transparent background for the logo.|k:transparent background = nền trong suốt|f:transparency n độ trong suốt|d:opaque = không nhìn xuyên qua được
+@3
+rasterize|v=đổi hình véc-tơ thành điểm ảnh|The program rasterizes the logo before printing.|k:rasterize an image = đổi ảnh sang điểm ảnh|f:raster a dạng điểm ảnh, rasterization n việc đổi sang điểm ảnh
+shader|n=chương trình tính màu chạy trên GPU|The shader adds light and shadow.|k:write a shader = viết shader; pixel shader = shader tính từng điểm ảnh|f:shade v tô bóng, shading n việc tô bóng
+polygon|n=đa giác|The model has ten thousand polygons.|k:polygon count = số đa giác; low-polygon model = mô hình ít đa giác
+ray tracing|n=dò tia sáng|Ray tracing makes reflections look real.|k:real-time ray tracing = dò tia thời gian thực; enable ray tracing = bật dò tia
+anti-aliasing|n=khử răng cưa|Anti-aliasing makes the edges smoother.|k:turn on anti-aliasing = bật khử răng cưa|g:Không đếm được.
+physics engine|n=bộ mô phỏng vật lý|The physics engine makes the ball bounce.|k:game physics engine = bộ vật lý của game

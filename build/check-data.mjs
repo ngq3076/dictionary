@@ -118,12 +118,16 @@ for (const e of byWord.values()) {
 }
 // Nguyên âm nhấn ở cuối từ phải dài: see /siː/, không phải /si/. Lỗi này từng lọt vì phép đối chiếu bỏ qua độ dài.
 for (const e of byWord.values()) for (const ipa of [e.ipa, e.us]) if (ipa && !/[ -]/.test(e.w) && (/ˈ[^ɑɒɔəɜɪiʊuæʌaoeɛ]*[iʊu]$/.test(ipa) || /^[^ɑɒɔəɜɪiʊuæʌaoeɛˈ]*[iʊu]$/.test(ipa))) fail(`"${e.w}": phiên âm "${ipa}" thiếu dấu dài`)
-// Từ chức năng, Lập trình web, dạng biến đổi.
-const small = new Map(extra['chuc-nang'].map((e) => [e.w, e])), web = new Map(extra['lap-trinh'].map((e) => [e.w, e]))
-for (const e of [...small.values(), ...web.values()]) if (!isText(e.ipa) || !e.m.length || !e.x.every((pair) => pair.length === 2 && pair.every(isText))) fail(`"${e.w}": mục phụ thiếu phần`)
+// Từ kết thúc bằng -er, -or phải còn âm cuối; từ hai âm tiết trở lên phải có dấu nhấn. user /juːz/, winter /wɪnt/ từng lọt lên mạng.
+const VOWEL = /[eaɔ]ɪ|[aəo]ʊ|ɪə|eə|ʊə|[ɑɒɔəɜɪiʊuæʌaoeɛ]ː?/g
+for (const e of byWord.values()) if (!e.d && e.ipa && !/[ -]/.test(e.w)) {
+  if (/(er|or)$/.test(e.w) && !/(ə|ɜː|ɔː|eə|ɪə|eɪ|r)$/.test(e.ipa)) fail(`"${e.w}": phiên âm "${e.ipa}" mất âm cuối`)
+  if (!e.ipa.includes('ˈ') && e.ipa.match(VOWEL)?.length > 1) fail(`"${e.w}": phiên âm "${e.ipa}" thiếu dấu nhấn`)
+}
+// Từ chức năng, dạng biến đổi.
+const small = new Map(extra['chuc-nang'].map((e) => [e.w, e]))
+for (const e of small.values()) if (!isText(e.ipa) || !e.m.length || !e.x.every((pair) => pair.length === 2 && pair.every(isText))) fail(`"${e.w}": mục phụ thiếu phần`)
 for (const w of ['because', 'should', 'must', 'something', 'if', 'would']) expect(small.has(w), `thiếu từ chức năng "${w}"`)
-for (const w of ['variable', 'array', 'class', 'object', 'constructor', 'token', 'commit']) expect(web.has(w), `thiếu từ lập trình "${w}"`)
-for (const w of web.keys()) expect([...byWord.values()].some((e) => e.w.toLowerCase() === w.toLowerCase() && e.it), `"${w}" chưa có dấu "it" trong gói từ`)
 const inData = (w) => byWord.has(w) || small.has(w)
 const mainPos = new Map()
 for (const e of byWord.values()) mainPos.set(e.w.toLowerCase(), new Set([...(mainPos.get(e.w.toLowerCase()) ?? []), ...e.m.map(([pos]) => pos)]))

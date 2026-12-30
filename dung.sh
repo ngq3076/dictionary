@@ -8,5 +8,6 @@ export NODE_NO_WARNINGS=1
 node build/build.mjs --src nguon
 node build/build-links.mjs --src nguon
 node build/check-data.mjs
+node build/build-it.mjs
 node build/xuat-kho.mjs
 node build/kiem-nguon-goc.mjs

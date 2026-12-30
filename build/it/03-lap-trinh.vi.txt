@@ -1,0 +1,84 @@
+# Lập trình căn bản | nen-tang
+@1
+code|n=mã nguồn|v=viết mã|This code is easy to read.|She learned to code in high school.|k:write code = viết mã; line of code = dòng mã; source code = mã nguồn; clean code = mã sạch|f:coder n người viết mã, coding n việc viết mã, encode v mã hóa|g:Không đếm được khi nói mã nguồn: some code, a piece of code; không nói "codes".
+program|n=chương trình|v=lập trình|The program reads two numbers and prints the sum.|Robots are programmed to repeat the task.|k:run a program = chạy chương trình; computer program = chương trình máy tính; program crashes = chương trình bị sập|f:programmer n lập trình viên, programming n việc lập trình, programmable a lập trình được|g:Danh từ máy tính luôn viết program, kể cả Anh - Anh.
+programming language|n=ngôn ngữ lập trình|Java is an object-oriented programming language.|k:learn a programming language = học ngôn ngữ lập trình; high-level programming language = ngôn ngữ bậc cao; popular programming language = ngôn ngữ phổ biến
+variable|n=biến|Declare a variable before you use it.|k:declare a variable = khai báo biến; global variable = biến toàn cục; local variable = biến cục bộ; assign a variable = gán biến|f:vary v thay đổi, variability n tính biến thiên|d:constant = hằng, không đổi giá trị
+constant|n=hằng số|Store the tax rate in a constant.|k:define a constant = khai báo hằng; constant value = giá trị không đổi|d:variable = biến, đổi được giá trị
+function|n=hàm|This function returns the total price.|k:call a function = gọi hàm; define a function = viết hàm; function name = tên hàm; built-in function = hàm có sẵn|f:functional a thuộc về hàm, chạy được, functionality n chức năng|d:method = hàm nằm trong một lớp
+parameter|n=tham số (tên ghi trong khai báo hàm)|The function takes two parameters.|k:pass a parameter = truyền tham số; default parameter = tham số mặc định; optional parameter = tham số tùy chọn|f:parameterize v tham số hóa|d:argument = giá trị thật truyền vào lúc gọi hàm; perimeter = chu vi
+argument|n=đối số (giá trị truyền vào hàm)|You passed the wrong argument to the function.|k:pass an argument = truyền đối số; missing argument = thiếu đối số; command-line argument = đối số dòng lệnh|d:parameter = tên trong khai báo hàm|g:pass an argument to a function
+return|v=trả về (giá trị)|The method returns true if the user is logged in.|k:return value = giá trị trả về; return type = kiểu trả về; return an error = trả về lỗi
+string|n=chuỗi ký tự|Convert the number to a string first.|k:empty string = chuỗi rỗng; string length = độ dài chuỗi; connection string = chuỗi kết nối|d:character = một ký tự; string là nhiều ký tự
+integer|n=số nguyên|The age field must be an integer.|k:positive integer = số nguyên dương; random integer = số nguyên ngẫu nhiên; integer division = chia lấy phần nguyên|d:float = số có phần thập phân
+boolean|n=kiểu đúng/sai|a=thuộc kiểu đúng/sai|The function returns a boolean.|The field holds a boolean value.|k:boolean value = giá trị đúng/sai; boolean expression = biểu thức đúng/sai
+loop|n=vòng lặp|v=lặp|The loop runs ten times.|Loop through the list and print each name.|k:infinite loop = vòng lặp vô tận; for loop = vòng lặp for; nested loop = vòng lặp lồng nhau; exit a loop = thoát vòng lặp|d:iteration = một lượt của vòng lặp|g:loop through / over a list
+condition|n=điều kiện|The loop stops when the condition is false.|k:check a condition = kiểm tra điều kiện; meet a condition = thỏa điều kiện; stopping condition = điều kiện dừng|f:conditional a có điều kiện
+statement|n=câu lệnh|Every statement in Java ends with a semicolon.|k:if statement = câu lệnh if; print statement = câu lệnh in; import statement = câu lệnh import|f:state v phát biểu|d:expression = biểu thức, cho ra một giá trị
+operator|n=toán tử|The plus operator also joins strings.|k:comparison operator = toán tử so sánh; logical operator = toán tử logic; assignment operator = toán tử gán|f:operate v vận hành, operation n phép toán, operand n toán hạng
+error|n=lỗi|The compiler shows an error on line 12.|k:error message = thông báo lỗi; syntax error = lỗi cú pháp; fix an error = sửa lỗi; throw an error = ném lỗi|d:bug = lỗi do viết mã sai; exception = lỗi phát sinh lúc chạy, bắt được
+comment|n=chú thích|v=viết chú thích|Add a comment to explain this formula.|Comment out the last line and run it again.|k:add a comment = thêm chú thích; comment out = biến dòng mã thành chú thích; code comment = chú thích trong mã|d:command = lệnh; commit = lưu thay đổi
+semicolon|n=dấu chấm phẩy|You forgot a semicolon at the end of the line.|k:missing semicolon = thiếu dấu chấm phẩy|d:colon = dấu hai chấm
+bracket|n=dấu ngoặc|Every opening bracket needs a closing one.|k:curly brackets = ngoặc nhọn; square brackets = ngoặc vuông; closing bracket = ngoặc đóng|d:parenthesis = ngoặc tròn (số nhiều: parentheses)
+@2
+syntax|n=cú pháp|Python has a simple syntax.|k:syntax error = lỗi cú pháp; syntax highlighting = tô màu cú pháp; valid syntax = cú pháp hợp lệ|f:syntactic a thuộc cú pháp|d:semantics = ý nghĩa của mã, không phải cách viết|g:Không đếm được.
+compile|v=biên dịch|The project no longer compiles after the change.|k:compile the code = biên dịch mã; compile time = lúc biên dịch; fail to compile = không biên dịch được|f:compiler n trình biên dịch, compilation n sự biên dịch
+compiler|n=trình biên dịch|The compiler turns source code into machine code.|k:compiler error = lỗi biên dịch; compiler warning = cảnh báo của trình biên dịch|f:compile v biên dịch|d:interpreter = trình thông dịch, chạy từng dòng
+interpreter|n=trình thông dịch|The Python interpreter runs the code line by line.|k:Python interpreter = trình thông dịch Python|f:interpret v diễn giải, interpreted a thông dịch|d:compiler = dịch cả chương trình trước khi chạy
+runtime|n=lúc chạy; môi trường chạy|The error only appears at runtime.|k:runtime error = lỗi lúc chạy; at runtime = trong lúc chạy; runtime environment = môi trường chạy|d:compile time = lúc biên dịch|g:at runtime, không nói "in runtime".
+data type|n=kiểu dữ liệu|Choose the right data type for each column.|k:primitive data type = kiểu dữ liệu nguyên thủy; convert a data type = đổi kiểu dữ liệu
+float|n=số thực dấu chấm động|Use a float for the average score.|k:floating-point number = số dấu chấm động; round a float = làm tròn số thực|d:double = chính xác gấp đôi float
+initialize|v=khởi tạo|Always initialize the counter to zero.|k:initialize a variable = khởi tạo biến; not initialized = chưa khởi tạo|f:initialization n sự khởi tạo, initial a ban đầu|d:declare = khai báo tên; initialize = gán giá trị đầu tiên|g:initialize sth to / with a value
+declare|v=khai báo|Declare the array with a fixed size.|k:declare a variable = khai báo biến; declare a class = khai báo lớp|f:declaration n sự khai báo, declarative a kiểu khai báo|d:define = viết đầy đủ nội dung; declare = mới báo tên và kiểu
+assign|v=gán|The code assigns the result to a new variable.|k:assign a value = gán giá trị; assign a task = giao việc|f:assignment n phép gán, bài tập|g:assign sth to sth
+scope|n=phạm vi|The variable is out of scope here.|k:out of scope = ngoài phạm vi; global scope = phạm vi toàn cục; block scope = phạm vi khối; scope of the project = phạm vi dự án|g:in scope, out of scope
+null|a=rỗng, không có giá trị|n=giá trị null|The user name must not be null.|The method returns null when nothing is found.|k:null value = giá trị null; null pointer = con trỏ null; check for null = kiểm tra null|d:undefined = chưa được gán gì; zero = số 0, vẫn là một giá trị
+undefined|a=chưa xác định, chưa gán|The variable is undefined at this point.|k:undefined variable = biến chưa khai báo; undefined behavior = hành vi không xác định|f:define v định nghĩa, definition n định nghĩa
+expression|n=biểu thức|The expression evaluates to true.|k:regular expression = biểu thức chính quy; evaluate an expression = tính biểu thức; lambda expression = biểu thức lambda|f:express v biểu đạt|d:statement = câu lệnh, không nhất thiết cho ra giá trị
+exception|n=ngoại lệ|The method throws an exception if the file is missing.|k:throw an exception = ném ngoại lệ; catch an exception = bắt ngoại lệ; handle an exception = xử lý ngoại lệ; unhandled exception = ngoại lệ chưa xử lý|f:exceptional a ngoại lệ, except p ngoại trừ
+throw|v=ném (ngoại lệ)|The parser throws an error on invalid input.|k:throw an exception = ném ngoại lệ|d:through = xuyên qua, đọc /θruː/|g:Bất quy tắc: throw, threw, thrown.
+handle|v=xử lý|The function handles empty input correctly.|k:handle errors = xử lý lỗi; handle a request = xử lý yêu cầu; handle edge cases = xử lý trường hợp biên|f:handler n hàm xử lý, handling n việc xử lý
+library|n=thư viện mã|We use a library to draw the charts.|k:standard library = thư viện chuẩn; third-party library = thư viện bên thứ ba; import a library = nhập thư viện|d:framework = khung gọi mã của bạn; library = bạn gọi mã của nó
+import|v=nhập (thư viện, dữ liệu)|n=lệnh nhập|Import the class at the top of the file.|Remove any unused imports.|k:import a module = nhập mô-đun; import data = nhập dữ liệu|d:export = xuất ra
+module|n=mô-đun|Split the program into small modules.|k:load a module = nạp mô-đun; module system = hệ thống mô-đun|f:modular a chia mô-đun, modularity n tính mô-đun|d:model = mô hình
+package|n=gói|v=đóng gói|Install the package with one command.|Package the app before you release it.|k:package manager = trình quản lý gói; package name = tên gói; install a package = cài gói|f:packaging n việc đóng gói
+indent|v=thụt dòng|Indent the code inside the loop.|k:indent a line = thụt dòng; indent with spaces = thụt bằng dấu cách|f:indentation n sự thụt dòng
+nested|a=lồng nhau|Nested loops can be slow.|k:nested loop = vòng lặp lồng nhau; nested object = đối tượng lồng nhau; deeply nested = lồng nhiều lớp|f:nest v lồng
+input|n=dữ liệu vào|v=nhập|The program asks the user for input.|Input your date of birth.|k:user input = dữ liệu người dùng nhập; input field = ô nhập; invalid input = dữ liệu nhập không hợp lệ|d:output = dữ liệu ra
+output|n=dữ liệu ra|v=xuất ra|The output is different on each run.|The script outputs a list of names.|k:expected output = kết quả mong đợi; standard output = đầu ra chuẩn; output file = tệp kết quả|d:input = dữ liệu vào
+@3
+callback|n=hàm gọi lại|Pass a callback to run after the file loads.|k:callback function = hàm gọi lại; register a callback = đăng ký hàm gọi lại|d:promise = đối tượng đại diện cho kết quả sẽ có sau
+closure|n=hàm giữ được biến bên ngoài|A closure remembers the variables around it.|k:create a closure = tạo hàm giữ biến|f:close v đóng
+immutable|a=không thay đổi được|Strings in Java are immutable.|k:immutable object = đối tượng bất biến; immutable data = dữ liệu bất biến|f:immutability n tính bất biến, mutable a thay đổi được, mutate v làm thay đổi
+pointer|n=con trỏ|The pointer holds a memory address.|k:null pointer = con trỏ null; dangling pointer = con trỏ treo; pointer arithmetic = phép toán con trỏ|f:point v trỏ|g:a pointer to sth
+reference|n=tham chiếu|v=tham chiếu tới|Two variables hold a reference to the same object.|This column references the users table.|k:pass by reference = truyền tham chiếu; object reference = tham chiếu đối tượng; circular reference = tham chiếu vòng|f:refer v đề cập|d:value = giá trị; truyền giá trị là chép một bản|g:a reference to sth
+garbage collection|n=thu gom bộ nhớ rác|Garbage collection frees memory that is no longer used.|k:automatic garbage collection = tự động thu gom rác; trigger garbage collection = kích hoạt thu gom rác|f:garbage collector n bộ thu gom rác
+type casting|n=ép kiểu|Type casting turns the float into an integer.|k:explicit type casting = ép kiểu tường minh|f:cast v ép kiểu|d:casting ở phim ảnh = tuyển vai
+regular expression|n=biểu thức chính quy|The regular expression matches any email address.|k:match a regular expression = khớp biểu thức chính quy; write a regular expression = viết biểu thức chính quy|g:Viết tắt là regex.
+overflow|n=tràn (số, bộ nhớ)|v=tràn|Adding one more causes an integer overflow.|The text overflows its box.|k:integer overflow = tràn số nguyên; stack overflow = tràn ngăn xếp; buffer overflow = tràn vùng đệm|d:underflow = số quá nhỏ, không biểu diễn được
+side effect|n=tác dụng phụ (hàm làm đổi thứ bên ngoài)|A pure function has no side effects.|k:have side effects = có tác dụng phụ; avoid side effects = tránh tác dụng phụ
+snippet|n=đoạn mã ngắn|Copy this snippet into your project.|k:code snippet = đoạn mã; share a snippet = chia sẻ đoạn mã
+boilerplate|n=mã khuôn lặp đi lặp lại|The framework removes a lot of boilerplate.|k:boilerplate code = mã khuôn; reduce boilerplate = giảm mã khuôn|g:Không đếm được.
+@1
+console|n=bảng điều khiển, nơi in kết quả|Print the value to the console.|k:browser console = bảng điều khiển của trình duyệt; print to the console = in ra bảng điều khiển|d:console trong trò chơi = máy chơi game
+character|n=ký tự|The password must have at least eight characters.|k:special character = ký tự đặc biệt; character encoding = cách mã hóa ký tự; escape character = ký tự thoát|d:string = chuỗi gồm nhiều ký tự
+editor|n=trình soạn thảo|Open the file in your editor.|k:code editor = trình soạn mã; text editor = trình soạn văn bản|f:edit v sửa
+load|v=nạp, tải|n=tải, mức tải|The page loads in two seconds.|The server is under heavy load.|k:load a file = nạp tệp; loading time = thời gian tải; under heavy load = đang chịu tải nặng|f:loading n việc tải, reload v tải lại, overload v làm quá tải
+export|v=xuất ra|n=việc xuất, tệp xuất|Export the report as a PDF.|The export contains all your notes.|k:export data = xuất dữ liệu; export to = xuất sang|d:import = nhập vào; extract = trích ra
+@2
+increment|v=tăng thêm (thường 1 đơn vị)|n=lượng tăng thêm|Increment the counter after each visit.|The value goes up in increments of five.|k:increment a counter = tăng bộ đếm; increment by one = tăng thêm một|f:incremental a từng bước, tăng dần|d:decrement = giảm đi
+decrement|v=giảm đi (thường 1 đơn vị)|Decrement the index until it reaches zero.|k:decrement by one = giảm một|d:increment = tăng thêm
+plugin|n=phần bổ sung chức năng|Install the plugin from the settings page.|k:install a plugin = cài phần bổ sung; browser plugin = phần bổ sung của trình duyệt|d:plug in = động từ: cắm vào; extension = phần mở rộng, gần nghĩa
+template|n=mẫu có sẵn|Start with a template instead of an empty page.|k:page template = mẫu trang; use a template = dùng mẫu; email template = mẫu thư
+optimize|v=tối ưu|Optimize the loop only if it is slow.|k:optimize for speed = tối ưu tốc độ; optimize performance = tối ưu hiệu năng|f:optimization n sự tối ưu, optimal a tối ưu, optimizer n bộ tối ưu
+dynamic|a=động, thay đổi lúc chạy|The list has a dynamic size.|k:dynamic content = nội dung động; dynamic typing = kiểu động; dynamic page = trang động|f:dynamically r một cách động|d:static = tĩnh, cố định
+data model|n=mô hình dữ liệu|The data model has four main entities.|k:design a data model = thiết kế mô hình dữ liệu
+procedure|n=thủ tục|The procedure does not return a value.|k:call a procedure = gọi thủ tục; stored procedure = thủ tục lưu sẵn|f:procedural a theo thủ tục|d:function = có trả về giá trị; process = tiến trình
+pseudocode|n=mã giả|Write the pseudocode before the real code.|k:write pseudocode = viết mã giả|g:Không đếm được. Chữ p đầu không đọc.
+control flow|n=luồng điều khiển|If statements and loops change the control flow.|k:control flow statement = câu lệnh điều khiển luồng
+hook|n=điểm móc (chỗ chèn mã của mình vào)|The hook runs before each commit.|k:commit hook = mã chạy khi commit; React hook = hook của React|d:book = cuốn sách; hook nghĩa thường là cái móc
+@3
+concatenate|v=nối (chuỗi, tệp)|Concatenate the first name and the last name.|k:concatenate two strings = nối hai chuỗi|f:concatenation n phép nối|d:join = cùng nghĩa, thông dụng hơn
+paradigm|n=lối lập trình|Functional programming is a different paradigm.|k:programming paradigm = lối lập trình|g:Chữ g không đọc: /ˈpærədaɪm/.
+functional programming|n=lập trình hàm|Functional programming avoids changing data.|k:functional programming language = ngôn ngữ lập trình hàm|d:object-oriented programming = lập trình hướng đối tượng
+type coercion|n=tự đổi kiểu ngầm|Type coercion can turn a string into a number.|k:implicit type coercion = đổi kiểu ngầm|f:coerce v ép|d:type casting = ép kiểu có chủ ý

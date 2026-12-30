@@ -1,0 +1,46 @@
+# Đọc tài liệu kỹ thuật | di-lam
+@1
+example|n=ví dụ|Run the example to see how it works.|k:for example = ví dụ; code example = ví dụ mã; follow the example = làm theo ví dụ|d:sample = mẫu lấy ra
+follow|v=làm theo|Follow the steps below to install the tool.|k:follow the instructions = làm theo hướng dẫn; as follows = như sau|f:following a sau đây
+instruction|n=hướng dẫn; lệnh máy|Read the instructions before you start.|k:follow the instructions = làm theo hướng dẫn; installation instructions = hướng dẫn cài đặt|f:instruct v hướng dẫn, instructor n người hướng dẫn|g:Thường dùng số nhiều khi nghĩa là hướng dẫn.
+step|n=bước|The next step is to create an account.|k:step by step = từng bước; next step = bước tiếp theo; skip a step = bỏ qua bước
+tutorial|n=bài hướng dẫn|This tutorial teaches you the basics of Git.|k:follow a tutorial = học theo bài hướng dẫn; video tutorial = bài hướng dẫn bằng video; step-by-step tutorial = hướng dẫn từng bước
+note|n=ghi chú|v=lưu ý|See the note at the end of the page.|Note that the order matters.|k:note that = lưu ý rằng; take notes = ghi chép; release notes = ghi chú phát hành
+click|v=bấm|n=cú bấm|Click Save to keep your changes.|One click starts the download.|k:click on = bấm vào; right-click = bấm chuột phải; double-click = bấm đúp
+enter|v=nhập; vào|Enter your name in the first box.|k:enter a value = nhập giá trị; press Enter = nhấn phím Enter|f:entry n mục nhập|g:enter a value, không nói "enter to a value".
+select|v=chọn|Select all the files in the folder.|k:select an option = chọn một mục; select all = chọn tất cả|f:selection n sự chọn, selected a đã chọn
+option|n=lựa chọn; tham số tùy chọn|The command has many options.|k:choose an option = chọn một mục; advanced options = tùy chọn nâng cao|f:optional a không bắt buộc, opt v chọn
+support|v=hỗ trợ|n=sự hỗ trợ|The library supports three languages.|Contact support if the problem continues.|k:technical support = hỗ trợ kỹ thuật; no longer supported = không còn hỗ trợ; browser support = mức hỗ trợ trình duyệt|f:supported a được hỗ trợ, unsupported a không được hỗ trợ
+@2
+default|a=mặc định|n=giá trị mặc định|The default port is 3000.|The setting is off by default.|k:default value = giá trị mặc định; by default = theo mặc định; default settings = cài đặt mặc định|g:by default
+optional|a=không bắt buộc|The second parameter is optional.|k:optional parameter = tham số tùy chọn; optional field = trường không bắt buộc|f:option n lựa chọn, optionally r tùy ý|d:required = bắt buộc
+required|a=bắt buộc|All required fields are marked with a star.|k:required field = trường bắt buộc; required permission = quyền cần có|f:require v cần, requirement n yêu cầu|d:optional = không bắt buộc
+prerequisite|n=thứ phải có trước|Node 22 is a prerequisite for this project.|k:prerequisites for = điều kiện cần cho; check the prerequisites = kiểm tra điều kiện cần|g:a prerequisite for sth
+specify|v=chỉ rõ|Specify the file name after the command.|k:specify a path = chỉ rõ đường dẫn; unless otherwise specified = trừ khi có ghi khác|f:specific a cụ thể, specification n bản đặc tả, specifically r cụ thể là
+specification|n=bản đặc tả|The specification describes every message format.|k:technical specification = đặc tả kỹ thuật; follow the specification = theo đúng đặc tả|g:Rút gọn là spec.
+omit|v=bỏ qua, không ghi|If you omit the second argument, the function uses zero.|k:can be omitted = có thể bỏ qua|f:omission n sự bỏ sót|d:admit = thừa nhận; emit = phát ra
+replace|v=thay thế|Replace "name" with your own user name.|k:replace A with B = thay A bằng B; find and replace = tìm và thay|f:replacement n thứ thay thế|g:replace A with B
+enable|v=bật|Enable dark mode in the settings.|k:enable a feature = bật chức năng; enabled by default = bật sẵn|f:enabled a đang bật|d:disable = tắt|g:enable sb to do sth = giúp ai làm được gì
+disable|v=tắt|Disable the plugin and try again.|k:disable a feature = tắt chức năng; temporarily disable = tạm tắt|f:disabled a đang tắt|d:enable = bật; unable = không thể
+ensure|v=đảm bảo|Ensure that the server is running.|k:ensure that = đảm bảo rằng; ensure quality = đảm bảo chất lượng|d:insure = mua bảo hiểm; assure = cam đoan với ai|g:ensure (that) + mệnh đề
+refer to|v=xem, tham khảo; chỉ tới|Refer to the user guide for more details.|k:refer to the documentation = xem tài liệu|f:reference n tham chiếu|d:prefer to = thích hơn
+overview|n=phần tổng quan|The first page gives an overview of the system.|k:brief overview = tổng quan ngắn; give an overview = trình bày tổng quan|d:review = xem xét lại; preview = xem trước|g:an overview of sth
+guideline|n=chỉ dẫn nên theo|Follow the coding guidelines of the team.|k:style guidelines = chỉ dẫn về cách viết; follow the guidelines = theo chỉ dẫn|g:Thường dùng số nhiều.
+limitation|n=giới hạn, hạn chế|The free version has some limitations.|k:known limitation = hạn chế đã biết; overcome a limitation = vượt qua hạn chế|f:limit v giới hạn, limited a có hạn
+behavior|n=cách hoạt động|This flag changes the default behavior.|k:default behavior = cách hoạt động mặc định; expected behavior = cách hoạt động mong đợi; strange behavior = hoạt động lạ|f:behave v hoạt động, cư xử|g:Anh - Anh viết behaviour.
+respectively|r=lần lượt theo thứ tự đã nêu|A and B return 1 and 2 respectively.|k:A and B respectively = A và B theo thứ tự|d:respectfully = một cách kính trọng
+corresponding|a=tương ứng|Each key has a corresponding value.|k:corresponding value = giá trị tương ứng|f:correspond v tương ứng|g:correspond to sth
+explicit|a=ghi rõ ra|The function needs an explicit return type.|k:explicit type = kiểu ghi rõ; make it explicit = nói rõ ra|f:explicitly r một cách rõ ràng|d:implicit = ngầm hiểu
+implicit|a=ngầm, không ghi rõ|JavaScript makes an implicit conversion here.|k:implicit conversion = chuyển kiểu ngầm|f:implicitly r một cách ngầm, imply v ngụ ý|d:explicit = ghi rõ
+obsolete|a=lỗi thời, không dùng nữa|This plugin is obsolete.|k:become obsolete = trở nên lỗi thời; obsolete technology = công nghệ lỗi thời|d:deprecated = còn dùng được nhưng sắp bỏ; absolute = tuyệt đối
+@3
+hence|r=vì vậy, do đó|The key is unique; hence, no row can repeat it.|k:hence the name = vì vậy có tên này|d:therefore = cùng nghĩa, thông dụng hơn|g:Trang trọng, hay gặp trong bài viết kỹ thuật.
+whereas|p=trong khi, ngược lại|A list keeps the order, whereas a set does not.|k:A is ..., whereas B is ... = A thì ..., còn B thì ...|g:Dùng để so sánh hai vế, trước whereas có dấu phẩy.
+prior to|p=trước khi|Back up your data prior to the upgrade.|k:prior to installation = trước khi cài đặt; prior to version 3 = trước bản 3|f:prior a trước đó|g:prior to + danh từ hoặc V-ing
+arbitrary|a=tùy ý, bất kỳ|The function accepts an arbitrary number of arguments.|k:arbitrary value = giá trị tùy ý; arbitrary code = mã bất kỳ|f:arbitrarily r một cách tùy ý
+verbose|a=dài dòng, nhiều chi tiết|Use verbose mode to see every step.|k:verbose mode = chế độ in chi tiết; verbose output = đầu ra chi tiết|f:verbosity n mức chi tiết
+caveat|n=điều cần lưu ý|There is one caveat: the tool needs root access.|k:with one caveat = với một lưu ý; important caveat = lưu ý quan trọng
+yield|v=cho ra (kết quả)|The query yields no results.|k:yield a result = cho ra kết quả; yield better performance = cho hiệu năng tốt hơn
+invoke|v=gọi (hàm, lệnh)|The framework invokes this method at startup.|k:invoke a function = gọi hàm; automatically invoked = được gọi tự động|f:invocation n lời gọi|d:call = cùng nghĩa, thông dụng hơn; evoke = gợi lên
+concise|a=ngắn gọn|Keep the commit message concise.|k:clear and concise = rõ ràng, ngắn gọn|f:concisely r một cách ngắn gọn|d:precise = chính xác
+robust|a=chạy vững, khó hỏng|The new parser is more robust.|k:robust system = hệ thống vững; robust solution = giải pháp chắc chắn|f:robustness n độ vững

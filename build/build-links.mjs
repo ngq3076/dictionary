@@ -88,8 +88,7 @@ for (const line of [...lines('phrasal.vi.txt'), ...lines('phrasal-them.vi.txt')]
 const LIGHT = new Set('be not all more most other same such own very too just now then here there up down out off on in over away back'.split(' '))
 const cross = [], own = new Set()
 // Cụm nằm ở ba tệp collocations*.vi.txt và ở ô "k:" cuối dòng của các tệp soạn nghĩa.
-const newWeb = lines('lap-trinh.vi.txt').filter((line) => line[0] === '+').map((line) => line.slice(1))
-const inline = [...lines('core-b1.vi.txt'), ...newWeb].flatMap((line) => {
+const inline = lines('core-b1.vi.txt').flatMap((line) => {
   const cells = line.split('|'), k = cells.find((c) => c.startsWith('k:'))
   return k ? [`${cells[0]}: ${k.slice(2)}`] : []
 })
@@ -318,7 +317,6 @@ const addSentence = ([en, vi]) => {
   for (const t of new Set(tokens)) (bySlot.get(t) ?? bySlot.set(t, []).get(t)).push(at)
 }
 for (const e of entries) if (!e.d) (e.x ?? []).forEach(addSentence), (e.y ?? []).forEach(([, en, vi]) => addSentence([en, vi]))
-for (const item of JSON.parse(readFileSync(join(DATA, 'lap-trinh.json'), 'utf8'))) item.x.forEach(addSentence)
 for (const line of lines('cau-cum.vi.txt')) addSentence(line.split('|').map((s) => s.trim()))
 // Đã đọc lại và thấy câu không đúng nghĩa của cụm: cau-cum-sai.txt, mỗi dòng cụm|câu.
 const WRONG = new Set(lines('cau-cum-sai.txt'))

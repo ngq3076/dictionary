@@ -1,0 +1,51 @@
+# Máy chủ và API | phat-trien
+@1
+server|n=máy chủ|The server is down for maintenance.|k:web server = máy chủ web; server error = lỗi máy chủ; run on a server = chạy trên máy chủ; server is down = máy chủ ngừng hoạt động|f:serve v phục vụ|d:client = bên gửi yêu cầu
+client|n=máy khách (bên gửi yêu cầu); khách hàng|The client sends a request to the server.|k:client side = phía máy khách; email client = chương trình đọc thư|d:server = bên trả lời yêu cầu
+request|n=yêu cầu|v=yêu cầu|The request failed with error 404.|The app requests the list of courses.|k:send a request = gửi yêu cầu; handle a request = xử lý yêu cầu; bad request = yêu cầu không hợp lệ|d:response = phản hồi; require = bắt buộc phải có|g:request sth from sb; danh từ: a request for sth
+response|n=phản hồi|The response contains a list of users.|k:response time = thời gian phản hồi; return a response = trả về phản hồi; response body = nội dung phản hồi|f:respond v phản hồi, responsive a phản hồi nhanh|g:in response to sth
+API|n=giao diện lập trình ứng dụng|The app gets the weather from a public API.|k:call an API = gọi API; API key = khóa API; REST API = API kiểu REST; API documentation = tài liệu API|g:Viết tắt của application programming interface. Nói an API.
+URL|n=địa chỉ web|Copy the URL from the address bar.|k:enter a URL = nhập địa chỉ; URL parameter = tham số trên địa chỉ|g:Nói a URL, không nói "an URL".
+backend|n=phần xử lý phía máy chủ|The backend checks the password.|k:backend developer = lập trình viên phía máy chủ; backend service = dịch vụ phía máy chủ|d:frontend = phần giao diện
+login|n=việc đăng nhập|The login page has two fields.|k:login page = trang đăng nhập; login attempt = lần thử đăng nhập; failed login = đăng nhập thất bại|f:log in v đăng nhập|d:login = danh từ, tính từ; log in = động từ, viết rời
+send|v=gửi|The app sends the data as JSON.|k:send a message = gửi tin nhắn; send data = gửi dữ liệu|f:sender n người gửi|d:receive = nhận
+@2
+endpoint|n=điểm cuối (địa chỉ để gọi API)|This endpoint returns all orders.|k:API endpoint = điểm cuối API; call an endpoint = gọi điểm cuối; public endpoint = điểm cuối công khai
+route|n=tuyến; đường dẫn xử lý|v=chuyển hướng tới|The route handles all requests to /users.|The gateway routes traffic to the right service.|k:define a route = khai báo tuyến; route parameter = tham số trên tuyến|f:router n bộ định tuyến, routing n việc định tuyến|d:root = gốc; Anh - Mỹ thường đọc route là /raʊt/
+payload|n=dữ liệu chính được gửi đi|The payload must be valid JSON.|k:request payload = dữ liệu của yêu cầu; payload size = kích thước dữ liệu gửi
+status code|n=mã trạng thái|A status code of 200 means success.|k:HTTP status code = mã trạng thái HTTP; return a status code = trả về mã trạng thái|g:404 đọc là "four oh four".
+session|n=phiên làm việc|Your session expires after 30 minutes.|k:session expired = phiên hết hạn; start a session = bắt đầu phiên; user session = phiên người dùng|d:cookie = mẩu dữ liệu ở trình duyệt, hay dùng để giữ mã phiên
+cookie|n=mẩu dữ liệu trình duyệt lưu lại|The site stores your language in a cookie.|k:accept cookies = chấp nhận cookie; session cookie = cookie của phiên; delete cookies = xóa cookie
+cache|n=bộ nhớ đệm|v=lưu đệm|Clear the cache and reload the page.|The server caches the results for an hour.|k:clear the cache = xóa bộ nhớ đệm; browser cache = bộ nhớ đệm trình duyệt; cache miss = không có sẵn trong bộ đệm|f:caching n việc lưu đệm|d:cash = tiền mặt, đọc giống hệt; catch = bắt|g:Đọc /kæʃ/, không đọc "cát-chê".
+timeout|n=quá thời gian chờ|The request ended with a timeout.|k:connection timeout = quá thời gian kết nối; set a timeout = đặt thời gian chờ|f:time out v hết thời gian chờ
+middleware|n=phần mềm trung gian|The middleware checks the token before each request.|k:authentication middleware = lớp trung gian xác thực; add middleware = thêm lớp trung gian|g:Không đếm được.
+proxy|n=máy chủ trung gian|All traffic goes through a proxy.|k:proxy server = máy chủ trung gian; reverse proxy = máy chủ trung gian ngược|d:VPN = mạng riêng ảo, mã hóa cả kết nối
+webhook|n=lời gọi tự động khi có sự kiện|The payment service calls our webhook after each sale.|k:set up a webhook = cài webhook; receive a webhook = nhận webhook|d:API = bạn chủ động gọi; webhook = bên kia gọi bạn
+parse|v=phân tích cú pháp|The server could not parse the JSON.|k:parse a file = phân tích tệp; parse the response = phân tích phản hồi|f:parser n bộ phân tích, parsing n việc phân tích|d:pass = truyền; past = quá khứ
+log|n=nhật ký hoạt động|v=ghi nhật ký|Check the log for error messages.|The server logs every request.|k:log file = tệp nhật ký; error log = nhật ký lỗi; check the logs = xem nhật ký|f:logging n việc ghi nhật ký, logger n bộ ghi nhật ký|d:log in = đăng nhập
+upload|v=tải lên|n=việc tải lên|Users can upload photos up to 5 MB.|The upload failed.|k:upload a file = tải tệp lên; file upload = việc tải tệp lên|d:download = tải xuống
+download|v=tải xuống|n=tệp tải xuống|Download the file and open it.|The download takes a few minutes.|k:download a file = tải tệp xuống; download speed = tốc độ tải|d:upload = tải lên
+real-time|a=theo thời gian thực|The map shows real-time traffic.|k:real-time updates = cập nhật tức thời; real-time data = dữ liệu thời gian thực|g:Tính từ có gạch nối; trạng ngữ: in real time.
+third-party|a=của bên thứ ba|The app uses a third-party payment service.|k:third-party library = thư viện bên thứ ba; third-party service = dịch vụ bên thứ ba|f:third party n bên thứ ba
+retry|v=thử lại|n=lần thử lại|The client retries the request after two seconds.|The third retry worked.|k:retry a request = thử lại yêu cầu; automatic retry = tự động thử lại
+query string|n=phần tham số sau dấu hỏi trên địa chỉ|The page number is in the query string.|k:query string parameter = tham số trên địa chỉ
+integrate|v=tích hợp|We integrated the map into our app.|k:integrate with = tích hợp với; integrate a service = tích hợp dịch vụ|f:integration n sự tích hợp, integrated a tích hợp sẵn|g:integrate A with / into B
+backward compatible|a=tương thích ngược|The new API is backward compatible.|k:backward compatible change = thay đổi tương thích ngược; remain backward compatible = vẫn tương thích ngược|f:backward compatibility n tính tương thích ngược|d:breaking change = thay đổi làm hỏng bản cũ
+@3
+microservice|n=dịch vụ nhỏ, chạy riêng|Each microservice has its own database.|k:microservice architecture = kiến trúc nhiều dịch vụ nhỏ; split into microservices = tách thành dịch vụ nhỏ|d:monolith = khối nguyên, mọi phần chung một chương trình
+monolith|n=ứng dụng nguyên khối|The team split the monolith into smaller services.|k:break up a monolith = chia nhỏ khối nguyên|f:monolithic a nguyên khối|d:microservice = dịch vụ nhỏ tách riêng
+rate limit|n=giới hạn số lượt gọi|You have reached the rate limit.|k:exceed the rate limit = vượt giới hạn lượt gọi; set a rate limit = đặt giới hạn|f:rate limiting n việc giới hạn lượt gọi
+idempotent|a=gọi nhiều lần kết quả vẫn như một lần|A PUT request should be idempotent.|k:idempotent operation = thao tác gọi lại không đổi kết quả|f:idempotence n tính chất gọi lại không đổi kết quả
+stateless|a=không giữ trạng thái|A stateless server is easier to scale.|k:stateless service = dịch vụ không giữ trạng thái; stateless protocol = giao thức không trạng thái|f:state n trạng thái|d:stateful = có giữ trạng thái
+gateway|n=cổng trung chuyển|All calls go through the API gateway.|k:API gateway = cổng API; payment gateway = cổng thanh toán; default gateway = cổng mặc định
+deprecated|a=không còn khuyên dùng|This method is deprecated, so use the new one.|k:deprecated method = phương thức cũ, sắp bỏ; mark as deprecated = đánh dấu sắp bỏ|f:deprecate v ngừng khuyên dùng, deprecation n việc ngừng khuyên dùng|d:removed = đã bỏ hẳn; obsolete = lỗi thời|g:Vẫn chạy được nhưng sẽ bị bỏ ở bản sau.
+message broker|n=bộ trung chuyển tin nhắn|The message broker passes events between services.|k:set up a message broker = dựng bộ trung chuyển|d:break = làm vỡ; broker = bên trung gian
+scalability|n=khả năng mở rộng|Scalability matters when traffic grows quickly.|k:improve scalability = tăng khả năng mở rộng; scalability issue = vấn đề mở rộng|f:scale v mở rộng, scalable a mở rộng được
+bottleneck|n=điểm nghẽn|The database is the main bottleneck.|k:performance bottleneck = điểm nghẽn hiệu năng; remove a bottleneck = gỡ điểm nghẽn; become a bottleneck = trở thành điểm nghẽn
+@2
+scalable|a=mở rộng được khi tải tăng|We need a scalable solution.|k:scalable system = hệ thống mở rộng được; highly scalable = rất dễ mở rộng|f:scale v mở rộng, scalability n khả năng mở rộng
+message|n=tin nhắn, thông điệp|The service sends a message to the queue.|k:error message = thông báo lỗi; message queue = hàng đợi tin nhắn; send a message = gửi tin nhắn|d:massage = xoa bóp
+stream|n=luồng dữ liệu|v=truyền liên tục|Read the file as a stream.|The server streams the answer word by word.|k:data stream = luồng dữ liệu; input stream = luồng vào; stream a video = xem, phát trực tuyến|f:streaming n việc truyền liên tục
+client-server|a=khách - chủ|Most websites use a client-server architecture.|k:client-server architecture = kiến trúc khách - chủ; client-server model = mô hình khách - chủ
+@3
+event-driven|a=chạy theo sự kiện|The system has an event-driven design.|k:event-driven architecture = kiến trúc theo sự kiện; event-driven programming = lập trình theo sự kiện

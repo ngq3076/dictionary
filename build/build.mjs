@@ -48,7 +48,6 @@ const TOPICS = {
   quality: 'Tính chất & miêu tả',
   manner: 'Cách thức & mức độ',
   time: 'Thời gian & số lượng',
-  web: 'Lập trình web',
 }
 const BAND = { A1: 'A', A2: 'A', B1: 'B', B2: 'B', C1: 'C', C2: 'C' }
 const LEVELS = Object.keys(BAND)
@@ -185,9 +184,6 @@ const overrides = new Map()
 const extraTopic = new Map()
 const rows = (file) => readFileSync(join(HERE, file), 'utf8').split('\n').filter((line) => line.trim() && !line.startsWith('#')).map((line) => line.trim())
 const curatedLines = ['core.vi.txt', 'core-b.vi.txt', 'core-b1.vi.txt', 'extra.vi.txt'].flatMap((file) => rows(file).map((line) => [file, line]))
-// Chủ đề Lập trình web: từ mới (dấu +) đi vào kho như từ bổ sung; mọi từ đều có mặt trong lap-trinh.json.
-const webLines = rows('lap-trinh.vi.txt')
-for (const line of webLines) if (line[0] === '+') curatedLines.push(['extra.vi.txt', line.slice(1).replace('|', '|B2|web|')])
 for (const [file, line] of curatedLines) {
   if (!line.trim() || line.startsWith('#')) continue
   const [word, ...fields] = line.split('|').map((field) => field.trim())
@@ -543,7 +539,6 @@ const plainSenses = (list) => {
 }
 
 // ---------- Ghép ----------
-const webWords = new Set(webLines.map((line) => line.replace(/^\+/, '').split('|')[0].toLowerCase()))
 const entries = []
 const skipped = { function: 0, form: 0, missing: 0 }
 const seenWords = new Map()
@@ -618,7 +613,6 @@ for (const [key, item] of words) {
     record.i = left[0] // nghĩa của câu chính
     record.y = more
   }
-  if (webWords.has(word.toLowerCase())) record.it = 1
   const note = [word, key, ...item.variants].map((v) => notes.get(v)).find(Boolean)
   if (note) record.n = note
   // d = nghĩa và ví dụ còn lấy từ từ điển cũ, chưa soạn lại: xếp sau trong cùng cấp.
@@ -642,7 +636,6 @@ for (const entry of entries) {
   const deep = ['A1', 'A2', 'B1'].includes(entry.lv), seen = new Set()
   entry.f = entry.f.flatMap((member) => {
     const [w] = member, own = handMade.get(w.toLowerCase())
-    if (own?.t === 'web' && entry.t !== 'web') return []
     // sunset và sunny, bedside và beside: chỉ chung một mảnh ghép, không phải họ từ.
     if (PIECES.some((piece) => [entry.w, w].every((x) => x.length > piece.length && x.toLowerCase().includes(piece)))) return []
     if (own) return [member]
@@ -688,7 +681,7 @@ const starter = Object.keys(TOPICS).flatMap((topic) => entries
   .slice(0, 8))
 const starterSize = save('starter.json', starter)
 
-// ---------- Tệp phụ: Lập trình web, từ chức năng, dạng biến đổi ----------
+// ---------- Tệp phụ: từ chức năng, dạng biến đổi ----------
 const byKey = new Map(entries.map((e) => [e.w.toLowerCase(), e]))
 const readLine = (line, kinds, from) => {
   const cells = line.split('|').map((c) => c.trim()), m = [], texts = [], out = { w: cells[0] }
@@ -707,11 +700,6 @@ const speak = (word, ready) => {
   const ipa = uk || ready?.ipa || ipaExtra[word.toLowerCase()] || pronounce(word, lookup(word)?.ipa ?? '')
   return { ipa, ...(us && us !== ipa ? { us } : {}) }
 }
-const web = webLines.map((line) => {
-  const item = readLine(line.replace(/^\+/, ''), 'vnar', 1), entry = byKey.get(item.w.toLowerCase())
-  if (!entry) throw new Error(`lap-trinh.vi.txt: "${item.w}" không có trong kho, thêm dấu + ở đầu dòng`)
-  return { ...item, ...speak(entry.w, entry), t: entry.t }
-})
 const small = rows('chuc-nang.vi.txt').map((line) => {
   const item = readLine(line, 'pcodxmi', 2)
   if (byKey.has(item.w.toLowerCase()) && item.w !== 'I') throw new Error(`chuc-nang.vi.txt: "${item.w}" đã có trong kho`)
@@ -731,7 +719,7 @@ for (const line of rows('bien-doi.vi.txt')) {
   const [base, list] = line.split(':').map((s) => s.trim())
   point(list, base)
 }
-const extras = Object.fromEntries([['lap-trinh', web], ['chuc-nang', small], ['bien-doi', forms]].map(([name, data]) => {
+const extras = Object.fromEntries([['chuc-nang', small], ['bien-doi', forms]].map(([name, data]) => {
   const { h, gzip } = save(`${name}.json`, data)
   return [name, { file: `${name}.json`, count: Object.keys(data).length, h, gzip }]
 }))

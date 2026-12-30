@@ -8,7 +8,9 @@ import argparse, collections, glob, json, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 args = argparse.ArgumentParser()
 args.add_argument('--src', required=True)
-SRC = args.parse_args().src
+args.add_argument('--it', action='store_true', help='chỉ phiên âm bộ CNTT, ra it/ipa.json')
+ARGS = args.parse_args()
+SRC = ARGS.src
 WORDS = [e for f in sorted(glob.glob(HERE + '/../data/packs/*.json')) for e in json.load(open(f, encoding='utf-8'))]
 # Từ chức năng nằm ở tệp riêng, cũng cần phiên âm.
 WORDS += [e for e in json.load(open(HERE + '/../data/chuc-nang.json', encoding='utf-8'))]
@@ -99,6 +101,14 @@ def us_clean(s):
         s = re.sub(r'i$', 'iː', s).replace('ʌr', 'ɜːr')
     return s
 
+if ARGS.it:
+    # Bộ CNTT: chỉ đối chiếu những từ đơn mà bộ thường chưa có; ghép cụm và ghi it/ipa.json ở cuối tệp.
+    import subprocess, sys
+    IT = json.loads(subprocess.run(['node', HERE + '/build-it.mjs', '--tu'], capture_output=True, text=True, check=True).stdout)
+    DONE = {k.lower(): v for k, v in json.load(open(HERE + '/ipa-uk-us.json', encoding='utf-8')).items()}
+    IT_TAY = {k.lower(): v for k, v in json.load(open(HERE + '/it/ipa-tay.json', encoding='utf-8')).items()}
+    need = {p for w in IT for p in [w.lower(), *re.split(r'[ -]', w.lower())]} - set(DONE) - set(IT_TAY)
+    WORDS = [{'w': w, 'lv': '', 'ipa': ''} for w in sorted(need) if not re.search(r'[ -]', w)]
 hand = json.load(open(HERE + '/homographs.json', encoding='utf-8'))
 extra = json.load(open(HERE + '/ipa-extra.json', encoding='utf-8'))
 chosen, stat, rows = {}, collections.Counter(), []
@@ -112,7 +122,7 @@ for e in WORDS:
     elif not b and not u: pick, why = ours, 'chỉ một nguồn'
     elif any(key(ours) == key(x) for x in b + u) and not re.search(r'oʊ|ɜr|ər\b|ɝ', e.get('ipa', '')): pick, why = ours, 'khớp từ hai nguồn'
     else:
-        mine = bool(re.search(r'oʊ|ɜr|ər|ɝ|ɑ(?!ː)|(?<!ɪ)ɔr', e.get('ipa', '')))  # đang mang giọng Mỹ
+        mine = not ours or bool(re.search(r'oʊ|ɜr|ər|ɝ|ɑ(?!ː)|(?<!ɪ)ɔr', e.get('ipa', '')))  # đang mang giọng Mỹ
         abroad = [us_clean(x) for x in us.get(w, [])]
         # Britfone do người soạn; ipa-dict (Anh) sinh theo quy tắc nên yếu hơn bản cũ khi giọng Mỹ ủng hộ bản cũ.
         options = [(x, 'Britfone', 1.2) for x in b] + [(x, 'ipa-dict', 0.8) for x in u] + ([] if mine else [(ours, 'bản cũ', 0.9)])
@@ -170,6 +180,21 @@ for w, (u_, a_) in list(chosen.items()):
     if w.endswith('brush'): u_ = u_.replace('brəʃ', 'brʌʃ')
     a_ = re.sub(r'(ˌ[^%sˈ]*)ər(?=[^ˌˈ%s]|$)' % (V, V), r'\1ɜːr', a_); a_ = re.sub(r'(ˌ[^%sˈ]*)ə(?!r)' % V, r'\1ʌ', a_)
     chosen[w] = [u_, a_]
+if ARGS.it:
+    ready = {**{w: v for w, v in chosen.items() if v[0] or v[1]}, **DONE, **IT_TAY}
+    for w, v in ready.items():
+        if not v[0]: ready[w] = [british(v[1]), v[1]]
+    out, lack = {}, set()
+    for w in IT:
+        parts = [w.lower()] if w.lower() in ready else re.split(r'[ -]', w.lower())
+        lack |= {x for x in parts if x not in ready}
+        if all(x in ready for x in parts):
+            uk_, us_ = ' '.join(ready[x][0] for x in parts), ' '.join((ready[x] + [''])[1] or ready[x][0] for x in parts)
+            out[w] = [uk_] if uk_ == us_ else [uk_, us_]
+    json.dump(out, open(HERE + '/it/ipa.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    print(f'{len(out)}/{len(IT)} từ có phiên âm; thiếu: {sorted(lack)}')
+    print('Mới, cần đọc lại:', ' · '.join(f'{w} {ready[w][0]} | {ready[w][1]}' for w in sorted(chosen) if w in ready and w not in DONE and w not in IT_TAY))
+    sys.exit(0)
 # Soạn tay thắng mọi nguồn: từ ngắn một âm tiết, dạng mạnh của từ chức năng, thuật ngữ lập trình.
 for w, pair in json.load(open(HERE + '/ipa-tay.json', encoding='utf-8')).items():
     if w in chosen: chosen[w] = pair

@@ -1,0 +1,47 @@
+# Hệ điều hành | nen-tang
+@1
+operating system|n=hệ điều hành|Which operating system do you use?|k:install an operating system = cài hệ điều hành; mobile operating system = hệ điều hành di động; operating system update = bản cập nhật hệ điều hành|g:Viết tắt là OS.
+file|n=tệp|v=gửi, nộp (báo lỗi, yêu cầu)|Save the file before you close the editor.|Please file a bug report.|k:open a file = mở tệp; file name = tên tệp; config file = tệp cấu hình; file a bug = báo lỗi|d:folder = thư mục chứa tệp
+folder|n=thư mục|Create a new folder for each project.|k:shared folder = thư mục dùng chung; root folder = thư mục gốc; move to a folder = chuyển vào thư mục|d:directory = cùng nghĩa, hay dùng trong dòng lệnh
+directory|n=thư mục|Run the command from the project directory.|k:current directory = thư mục hiện tại; home directory = thư mục cá nhân; root directory = thư mục gốc; change directory = chuyển thư mục|d:folder = cùng nghĩa, hay dùng trong cửa sổ
+path|n=đường dẫn|The path to the file is incorrect.|k:file path = đường dẫn tệp; absolute path = đường dẫn tuyệt đối; relative path = đường dẫn tương đối|g:the path to sth
+extension|n=đuôi tệp; phần mở rộng|Java files have the extension .java.|This browser extension blocks ads.|k:file extension = đuôi tệp; browser extension = tiện ích trình duyệt|f:extend v mở rộng, extensible a mở rộng được
+command|n=lệnh|Type this command and press Enter.|k:run a command = chạy lệnh; command line = dòng lệnh; command prompt = dấu nhắc lệnh|d:comment = chú thích; commit = lưu thay đổi
+terminal|n=cửa sổ dòng lệnh|Open a terminal and run the script.|k:open a terminal = mở cửa sổ lệnh; terminal window = cửa sổ lệnh
+install|v=cài đặt|You need to install Java before running the program.|k:install a package = cài gói; clean install = cài mới hoàn toàn; fail to install = cài không được|f:installation n việc cài đặt, installer n trình cài đặt, uninstall v gỡ cài đặt
+update|v=cập nhật|n=bản cập nhật|Update the app to the latest version.|The update fixes several bugs.|k:security update = bản cập nhật bảo mật; automatic update = tự động cập nhật; check for updates = kiểm tra cập nhật|f:updated a đã cập nhật|d:upgrade = lên bản cao hơn hẳn; update = sửa, bổ sung trong bản đang dùng
+restart|v=khởi động lại|Restart the server for the changes to take effect.|k:restart a service = khởi động lại dịch vụ; restart required = cần khởi động lại|d:reset = đưa về trạng thái ban đầu, có thể mất dữ liệu
+shut down|v=tắt máy|Save your work before the system shuts down.|k:shut down the computer = tắt máy; shut down safely = tắt an toàn|f:shutdown n việc tắt máy|d:shutdown = danh từ viết liền; shut down = động từ viết rời
+user|n=người dùng|Each user has a separate home directory.|k:user account = tài khoản người dùng; user name = tên người dùng; end user = người dùng cuối|f:use v dùng, usage n mức dùng, usable a dùng được
+@2
+process|n=tiến trình|v=xử lý|Each process has its own memory.|The server processes a thousand requests per second.|k:background process = tiến trình nền; kill a process = tắt tiến trình; parent process = tiến trình cha|f:processor n bộ xử lý, processing n sự xử lý|d:thread = luồng nằm trong một tiến trình, dùng chung bộ nhớ
+thread|n=luồng xử lý|The task runs on a separate thread.|k:main thread = luồng chính; thread pool = nhóm luồng; thread safety = an toàn đa luồng|f:multithreaded a đa luồng, multithreading n đa luồng|d:process = tiến trình, có bộ nhớ riêng; threat = mối đe dọa
+kernel|n=nhân hệ điều hành|The kernel controls access to the hardware.|k:Linux kernel = nhân Linux; kernel module = mô-đun nhân; kernel panic = lỗi nặng ở nhân|d:colonel = đại tá, đọc giống hệt
+shell|n=chương trình nhận lệnh|Bash is a popular shell on Linux.|k:shell script = tập lệnh shell; shell command = lệnh shell
+script|n=tập lệnh, kịch bản|v=viết tập lệnh|The script renames all the images.|You can script this task in Python.|k:run a script = chạy tập lệnh; build script = tập lệnh dựng; startup script = tập lệnh khởi động|f:scripting n việc viết tập lệnh
+driver|n=trình điều khiển thiết bị|The printer needs a new driver.|k:device driver = trình điều khiển thiết bị; install a driver = cài trình điều khiển; graphics driver = trình điều khiển đồ họa
+permission|n=quyền|You do not have permission to open this file.|k:permission denied = bị từ chối quyền; grant permission = cấp quyền; file permissions = quyền trên tệp|f:permit v cho phép|g:permission to do sth
+environment variable|n=biến môi trường|Store the password in an environment variable.|k:set an environment variable = đặt biến môi trường; read an environment variable = đọc biến môi trường
+background|n=nền|The app syncs your data in the background.|k:run in the background = chạy nền; background task = tác vụ nền; background color = màu nền|d:foreground = phần đang hiện phía trước|g:in the background
+scheduler|n=bộ lập lịch|The scheduler decides which process runs next.|k:task scheduler = bộ lập lịch tác vụ; job scheduler = bộ lập lịch công việc|f:schedule v lên lịch, scheduling n việc lập lịch
+file system|n=hệ thống tệp|The file system is almost full.|k:mount a file system = gắn hệ thống tệp; distributed file system = hệ thống tệp phân tán
+virtual memory|n=bộ nhớ ảo|Virtual memory lets programs use more space than the physical RAM.|k:virtual memory address = địa chỉ bộ nhớ ảo
+buffer|n=vùng đệm|v=đưa vào vùng đệm|The data waits in a buffer until the disk is ready.|The player buffers the video first.|k:buffer size = kích thước vùng đệm; clear the buffer = xóa vùng đệm; buffer overflow = tràn vùng đệm|f:buffering n việc nạp đệm|d:cache = giữ lại để dùng nhiều lần; buffer = giữ tạm trong lúc chờ chuyển
+execute|v=thực thi, chạy|The system executes the commands in order.|k:execute a command = chạy lệnh; execute a query = chạy truy vấn|f:execution n sự thực thi, executable a chạy được|d:run = cùng nghĩa, thông dụng hơn; implement = viết mã cho chức năng
+terminate|v=kết thúc|Terminate the process if it stops responding.|k:terminate a process = kết thúc tiến trình; terminate unexpectedly = kết thúc đột ngột|f:termination n sự kết thúc
+allocate|v=cấp phát|The system allocates memory to each process.|k:allocate memory = cấp phát bộ nhớ; allocate resources = phân bổ tài nguyên; dynamically allocated = cấp phát động|f:allocation n sự cấp phát, deallocate v thu hồi|g:allocate sth to sth
+priority|n=mức ưu tiên|This task has a high priority.|k:high priority = ưu tiên cao; priority queue = hàng đợi ưu tiên; set the priority = đặt mức ưu tiên|f:prioritize v xếp ưu tiên
+daemon|n=chương trình chạy ngầm|The logging daemon starts at boot.|k:start a daemon = khởi động chương trình chạy ngầm; daemon process = tiến trình chạy ngầm|g:Thuật ngữ của Unix, Linux; Windows gọi là service.
+@3
+concurrency|n=tính đồng thời|Concurrency makes bugs harder to reproduce.|k:concurrency control = kiểm soát đồng thời; handle concurrency = xử lý đồng thời|f:concurrent a đồng thời, concurrently r một cách đồng thời|d:parallelism = thật sự chạy cùng lúc trên nhiều nhân; concurrency = xen kẽ nhiều việc|g:Không đếm được.
+parallelism|n=tính song song|Parallelism requires more than one core.|k:data parallelism = song song dữ liệu; degree of parallelism = mức song song|f:parallel a song song, parallelize v làm cho chạy song song|d:concurrency = nhiều việc xen kẽ, một nhân cũng được
+deadlock|n=bế tắc (các luồng chờ nhau mãi)|Two threads waiting for each other caused a deadlock.|k:cause a deadlock = gây bế tắc; avoid deadlock = tránh bế tắc; detect a deadlock = phát hiện bế tắc
+race condition|n=lỗi tranh chấp (kết quả tùy luồng nào chạy trước)|A race condition made the total wrong.|k:prevent a race condition = ngăn lỗi tranh chấp; subtle race condition = lỗi tranh chấp khó thấy
+semaphore|n=cờ báo hiệu (giới hạn số luồng dùng tài nguyên)|A semaphore limits access to three threads at a time.|k:acquire a semaphore = lấy cờ báo hiệu; counting semaphore = cờ báo hiệu đếm|d:mutex = khóa chỉ cho một luồng
+mutex|n=khóa loại trừ (chỉ một luồng được vào)|Lock the mutex before you change the counter.|k:lock a mutex = khóa mutex; release a mutex = nhả mutex|g:Rút gọn của mutual exclusion.
+lock|n=khóa|v=khóa|Only one thread can hold the lock.|The database locks the row during the update.|k:acquire a lock = lấy khóa; release a lock = nhả khóa; lock a table = khóa bảng|f:unlock v mở khóa, locked a bị khóa
+paging|n=phân trang bộ nhớ|Paging divides memory into blocks of equal size.|k:paging file = tệp phân trang; demand paging = phân trang theo yêu cầu|f:page n trang|d:pagination = chia kết quả thành nhiều trang trên giao diện
+context switch|n=chuyển ngữ cảnh|Each context switch costs a little time.|k:reduce context switches = giảm số lần chuyển ngữ cảnh; expensive context switch = lần chuyển tốn kém
+system call|n=lời gọi hệ thống|Reading a file requires a system call.|k:make a system call = thực hiện lời gọi hệ thống; blocking system call = lời gọi hệ thống gây chặn
+starvation|n=tình trạng bị bỏ đói (chờ mãi không được cấp tài nguyên)|Low-priority processes may suffer from starvation.|k:thread starvation = luồng bị bỏ đói; prevent starvation = ngăn tình trạng bỏ đói|f:starve v bị bỏ đói
+privilege|n=đặc quyền|Run the installer with administrator privileges.|k:administrator privileges = quyền quản trị; least privilege = quyền tối thiểu; privilege escalation = leo thang đặc quyền|f:privileged a có đặc quyền|g:with administrator privileges

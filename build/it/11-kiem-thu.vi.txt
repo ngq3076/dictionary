@@ -1,0 +1,44 @@
+# Kiểm thử và gỡ lỗi | phat-trien
+@1
+test|n=bài kiểm thử|v=kiểm thử|All the tests passed.|Test the form with an empty name.|k:run the tests = chạy kiểm thử; test case = ca kiểm thử; write a test = viết kiểm thử; test data = dữ liệu thử|f:tester n người kiểm thử, testing n việc kiểm thử, testable a kiểm thử được
+pass|v=đạt; truyền (giá trị)|The build passes on every platform.|Pass the user ID to the function.|k:pass a test = đạt kiểm thử; pass a value = truyền giá trị|d:fail = không đạt; past = quá khứ|g:pass sth to sth
+fail|v=không đạt, thất bại|Three tests failed after the update.|k:fail a test = không đạt kiểm thử; fail to load = không tải được; fail silently = lỗi mà không báo|f:failure n sự thất bại, failed a bị lỗi|g:fail to do sth
+fix|v=sửa|n=cách sửa|She fixed the bug in ten minutes.|The fix will be in the next release.|k:fix a bug = sửa lỗi; quick fix = sửa nhanh; bug fix = bản sửa lỗi
+check|v=kiểm tra|n=sự kiểm tra|Check the console for errors.|Add a check for empty input.|k:check for errors = kiểm tra lỗi; double-check = kiểm tra lại|g:check for sth
+result|n=kết quả|The result is different from what we expected.|k:test result = kết quả kiểm thử; expected result = kết quả mong đợi; search results = kết quả tìm kiếm|g:result in = dẫn tới; result from = do
+expected|a=mong đợi|The actual value does not match the expected value.|k:expected value = giá trị mong đợi; work as expected = chạy đúng như mong đợi|f:expect v mong đợi, unexpected a bất ngờ, expectation n kỳ vọng|d:actual = thực tế
+warning|n=cảnh báo|Do not ignore compiler warnings.|k:warning message = thông báo cảnh báo; ignore a warning = bỏ qua cảnh báo|f:warn v cảnh báo|d:error = lỗi, chương trình không chạy tiếp
+@2
+debug|v=gỡ lỗi|It took all day to debug this function.|k:debug a program = gỡ lỗi chương trình; debug mode = chế độ gỡ lỗi|f:debugger n công cụ gỡ lỗi, debugging n việc gỡ lỗi|d:test = tìm xem có lỗi không; debug = tìm nguyên nhân và sửa
+breakpoint|n=điểm dừng (để xem từng bước)|Set a breakpoint on line 20.|k:set a breakpoint = đặt điểm dừng; hit a breakpoint = chạy tới điểm dừng
+stack trace|n=dấu vết lời gọi (các hàm đang chạy khi lỗi)|The stack trace shows where the error started.|k:read a stack trace = đọc dấu vết lời gọi; print the stack trace = in dấu vết lời gọi
+unit test|n=kiểm thử đơn vị|Write a unit test for each function.|k:write unit tests = viết kiểm thử đơn vị; unit test coverage = độ phủ kiểm thử đơn vị|f:unit testing n việc kiểm thử đơn vị|d:integration test = thử nhiều phần chạy cùng nhau
+integration test|n=kiểm thử tích hợp|The integration test uses a real database.|k:run integration tests = chạy kiểm thử tích hợp|d:unit test = thử riêng từng phần nhỏ
+test case|n=ca kiểm thử|Add a test case for negative numbers.|k:write a test case = viết ca kiểm thử; failing test case = ca không đạt
+edge case|n=trường hợp biên, hiếm gặp|An empty list is a common edge case.|k:handle an edge case = xử lý trường hợp biên; cover edge cases = thử đủ trường hợp biên
+reproduce|v=làm lại cho lỗi xuất hiện|I cannot reproduce the bug on my machine.|k:reproduce a bug = làm lại lỗi; steps to reproduce = các bước làm lại lỗi|f:reproducible a làm lại được|d:produce = tạo ra
+root cause|n=nguyên nhân gốc|The root cause was a missing index.|k:find the root cause = tìm nguyên nhân gốc; root cause analysis = phân tích nguyên nhân gốc
+trigger|v=kích hoạt, gây ra|n=thứ kích hoạt|A long name triggers the bug.|The trigger runs after each insert.|k:trigger an error = gây ra lỗi; trigger an event = kích hoạt sự kiện; database trigger = trigger của cơ sở dữ liệu
+assertion|n=khẳng định kiểm tra trong bài thử|The assertion failed because the list was empty.|k:assertion failed = khẳng định sai; write an assertion = viết khẳng định|f:assert v khẳng định
+coverage|n=độ phủ|Our tests reach 80% coverage.|k:code coverage = độ phủ mã; test coverage = độ phủ kiểm thử; increase coverage = tăng độ phủ|f:cover v bao phủ|g:Không đếm được.
+manual|a=làm bằng tay|n=sách hướng dẫn|Manual testing takes too long.|The manual explains every option.|k:manual testing = kiểm thử bằng tay; user manual = sách hướng dẫn sử dụng|f:manually r bằng tay|d:automated = tự động
+automated|a=tự động|Automated tests run on every commit.|k:automated test = kiểm thử tự động; fully automated = hoàn toàn tự động|f:automate v tự động hóa, automation n sự tự động hóa, automatic a tự động
+performance|n=hiệu năng|The new index improved the performance of the query.|k:performance test = kiểm thử hiệu năng; improve performance = tăng hiệu năng; poor performance = hiệu năng kém|f:perform v thực hiện
+memory leak|n=rò rỉ bộ nhớ|A memory leak makes the app slower over time.|k:cause a memory leak = gây rò rỉ bộ nhớ; detect a memory leak = phát hiện rò rỉ bộ nhớ|f:leak v rò rỉ
+invalid|a=không hợp lệ|The server rejects invalid input.|k:invalid input = dữ liệu không hợp lệ; invalid password = mật khẩu không đúng|f:valid a hợp lệ, validity n tính hợp lệ|d:invalid (danh từ, nhấn âm đầu) = người tàn tật, từ cũ, nên tránh
+unexpected|a=bất ngờ, ngoài dự tính|The parser found an unexpected token.|k:unexpected error = lỗi ngoài dự tính; unexpected behavior = hành vi ngoài dự tính|f:unexpectedly r bất ngờ
+troubleshoot|v=tìm và xử lý sự cố|This page helps you troubleshoot connection problems.|k:troubleshoot a problem = xử lý sự cố|f:troubleshooting n việc xử lý sự cố
+quality|n=chất lượng|Code reviews improve the quality of the code.|k:code quality = chất lượng mã; quality assurance = đảm bảo chất lượng|d:quantity = số lượng
+severity|n=mức nghiêm trọng|Bugs with high severity are fixed first.|k:high severity = mức nghiêm trọng cao; severity level = cấp nghiêm trọng|f:severe a nghiêm trọng|d:priority = nên làm trước hay sau; severity = hại tới đâu
+@3
+regression|n=lỗi ở chức năng trước đây vẫn chạy; hồi quy|The update caused a regression in the search page.|k:regression test = kiểm thử hồi quy; cause a regression = làm hỏng chức năng cũ; linear regression = hồi quy tuyến tính|f:regress v thụt lùi|g:Trong thống kê, học máy: regression là hồi quy.
+mock|n=đối tượng giả để thử|v=giả lập|Use a mock instead of the real payment service.|We mocked the database in this test.|k:mock object = đối tượng giả; mock data = dữ liệu giả; mock a service = giả lập dịch vụ|d:stub = bản giả chỉ trả về giá trị cố định
+stub|n=bản giả trả về giá trị cố định|The stub always returns the same user.|k:write a stub = viết bản giả|d:mock = còn kiểm tra được cách nó bị gọi
+flaky|a=lúc đạt lúc không|This flaky test fails about once a week.|k:flaky test = bài thử lúc đạt lúc không|f:flakiness n tính thất thường
+smoke test|n=thử nhanh phần chính có chạy không|Run a smoke test after every deployment.|k:run a smoke test = chạy thử nhanh; pass the smoke test = qua thử nhanh
+load testing|n=thử tải|Load testing showed that the site can handle 5,000 users.|k:perform load testing = thử tải; load testing tool = công cụ thử tải
+end-to-end test|n=kiểm thử từ đầu tới cuối như người dùng thật|The end-to-end test signs in and places an order.|k:run end-to-end tests = chạy kiểm thử đầu cuối|g:Viết tắt là E2E.
+test-driven development|n=viết bài thử trước rồi mới viết mã|In test-driven development, you write the test first.|k:follow test-driven development = làm theo cách viết thử trước|g:Viết tắt là TDD.
+acceptance criteria|n=tiêu chí nghiệm thu|The feature meets all the acceptance criteria.|k:define acceptance criteria = đặt tiêu chí nghiệm thu; meet the acceptance criteria = đạt tiêu chí nghiệm thu|g:criteria là số nhiều; số ít là criterion.
+post-mortem|n=bản phân tích sau sự cố|The post-mortem lists three causes of the outage.|k:write a post-mortem = viết phân tích sau sự cố; hold a post-mortem = họp phân tích sự cố
+profiling|n=đo xem mã tốn thời gian ở đâu|Profiling showed that sorting took most of the time.|k:performance profiling = đo hiệu năng chi tiết; profiling tool = công cụ đo|f:profiler n công cụ đo, profile v đo

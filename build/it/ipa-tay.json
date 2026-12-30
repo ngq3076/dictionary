@@ -1,0 +1,423 @@
+{
+"a/b": [
+"ˌeɪ ˈbiː"
+],
+"affordance": [
+"əˈfɔːdəns",
+"əˈfɔːrdəns"
+],
+"aliasing": [
+"ˈeɪliəsɪŋ"
+],
+"autoscaling": [
+"ˈɔːtəʊˌskeɪlɪŋ",
+"ˈɔːtoʊˌskeɪlɪŋ"
+],
+"cardinality": [
+"ˌkɑːdɪˈnælɪti",
+"ˌkɑːrdɪˈnæləti"
+],
+"changelog": [
+"ˈtʃeɪndʒlɒg",
+"ˈtʃeɪndʒlɔːg"
+],
+"chatbot": [
+"ˈtʃætbɒt",
+"ˈtʃætbɑːt"
+],
+"codec": [
+"ˈkəʊdek",
+"ˈkoʊdek"
+],
+"concurrency": [
+"kənˈkʌrənsi",
+"kənˈkɜːrənsi"
+],
+"devops": [
+"ˈdevɒps",
+"ˈdevɑːps"
+],
+"etl": [
+"ˌiː tiː ˈel"
+],
+"failover": [
+"ˈfeɪləʊvə",
+"ˈfeɪloʊvər"
+],
+"gpu": [
+"ˌdʒiː piː ˈjuː"
+],
+"hyperparameter": [
+"ˌhaɪpəpəˈræmɪtə",
+"ˌhaɪpərpəˈræmətər"
+],
+"hypervisor": [
+"ˈhaɪpəvaɪzə",
+"ˈhaɪpərvaɪzər"
+],
+"idempotent": [
+"ˌaɪdəmˈpəʊtənt",
+"ˌaɪdəmˈpoʊtənt"
+],
+"memoization": [
+"ˌmeməʊaɪˈzeɪʃən",
+"ˌmemoʊəˈzeɪʃən"
+],
+"microcontroller": [
+"ˌmaɪkrəʊkənˈtrəʊlə",
+"ˌmaɪkroʊkənˈtroʊlər"
+],
+"microservice": [
+"ˈmaɪkrəʊˌsɜːvɪs",
+"ˈmaɪkroʊˌsɜːrvɪs"
+],
+"minify": [
+"ˈmɪnɪfaɪ"
+],
+"mutex": [
+"ˈmjuːteks"
+],
+"observability": [
+"əbˌzɜːvəˈbɪlɪti",
+"əbˌzɜːrvəˈbɪləti"
+],
+"onboarding": [
+"ˈɒnbɔːdɪŋ",
+"ˈɑːnbɔːrdɪŋ"
+],
+"operand": [
+"ˈɒpərænd",
+"ˈɑːpərænd"
+],
+"orm": [
+"ˌəʊ ɑːr ˈem",
+"ˌoʊ ɑːr ˈem"
+],
+"overfitting": [
+"ˌəʊvəˈfɪtɪŋ",
+"ˌoʊvərˈfɪtɪŋ"
+],
+"polyfill": [
+"ˈpɒlifɪl",
+"ˈpɑːlifɪl"
+],
+"pseudocode": [
+"ˈsjuːdəʊkəʊd",
+"ˈsuːdoʊkoʊd"
+],
+"ransomware": [
+"ˈrænsəmweə",
+"ˈrænsəmwer"
+],
+"rasterize": [
+"ˈræstəraɪz"
+],
+"rebase": [
+"ˌriːˈbeɪs"
+],
+"résumé": [
+"ˈrezjʊmeɪ",
+"ˈrezəmeɪ"
+],
+"serialization": [
+"ˌsɪəriəlaɪˈzeɪʃən",
+"ˌsɪriələˈzeɪʃən"
+],
+"serverless": [
+"ˈsɜːvələs",
+"ˈsɜːrvərləs"
+],
+"sharding": [
+"ˈʃɑːdɪŋ",
+"ˈʃɑːrdɪŋ"
+],
+"sideload": [
+"ˈsaɪdləʊd",
+"ˈsaɪdloʊd"
+],
+"subclass": [
+"ˈsʌbklɑːs",
+"ˈsʌbklæs"
+],
+"subnet": [
+"ˈsʌbnet"
+],
+"superclass": [
+"ˈsuːpəklɑːs",
+"ˈsuːpərklæs"
+],
+"tcp": [
+"ˌtiː siː ˈpiː"
+],
+"udp": [
+"ˌjuː diː ˈpiː"
+],
+"vpn": [
+"ˌviː piː ˈen"
+],
+"tooltip": [
+"ˈtuːltɪp"
+],
+"uptime": [
+"ˈʌptaɪm"
+],
+"viewport": [
+"ˈvjuːpɔːt",
+"ˈvjuːpɔːrt"
+],
+"webassembly": [
+"ˈwebəˌsembli"
+],
+"wireframe": [
+"ˈwaɪəfreɪm",
+"ˈwaɪərfreɪm"
+],
+"ip": [
+"ˌaɪ ˈpiː"
+],
+"url": [
+"ˌjuː ɑːr ˈel"
+],
+"sql": [
+"ˌes kjuː ˈel"
+],
+"api": [
+"ˌeɪ piː ˈaɪ"
+],
+"cpu": [
+"ˌsiː piː ˈjuː"
+],
+"dns": [
+"ˌdiː en ˈes"
+],
+"modulo": [
+"ˈmɒdjʊləʊ",
+"ˈmɑːdʒəloʊ"
+],
+"modifier": [
+"ˈmɒdɪfaɪə",
+"ˈmɑːdɪfaɪər"
+],
+"parallelism": [
+"ˈpærəlelɪzəm"
+],
+"rollout": [
+"ˈrəʊlaʊt",
+"ˈroʊlaʊt"
+],
+"daemon": [
+"ˈdiːmən"
+],
+"derivative": [
+"dɪˈrɪvətɪv",
+"dəˈrɪvətɪv"
+],
+"anti": [
+"ˈænti"
+],
+"login": [
+"ˈlɒgɪn",
+"ˈlɔːgɪn"
+],
+"hexadecimal": [
+"ˌheksəˈdesɪməl"
+],
+"concatenate": [
+"kənˈkætəneɪt"
+],
+"neural": [
+"ˈnjʊərəl",
+"ˈnʊrəl"
+],
+"coercion": [
+"kəʊˈɜːʃən",
+"koʊˈɜːrʒən"
+],
+"topological": [
+"ˌtɒpəˈlɒdʒɪkəl",
+"ˌtɑːpəˈlɑːdʒɪkəl"
+],
+"topology": [
+"təˈpɒlədʒi",
+"təˈpɑːlədʒi"
+],
+"workload": [
+"ˈwɜːkləʊd",
+"ˈwɜːrkloʊd"
+],
+"subscription": [
+"səbˈskrɪpʃən"
+],
+"explicit": [
+"ɪkˈsplɪsɪt"
+],
+"implicit": [
+"ɪmˈplɪsɪt"
+],
+"immutable": [
+"ɪˈmjuːtəbəl"
+],
+"insert": [
+"ɪnˈsɜːt",
+"ɪnˈsɜːrt"
+],
+"integrity": [
+"ɪnˈtegrɪti",
+"ɪnˈtegrəti"
+],
+"invalid": [
+"ɪnˈvælɪd"
+],
+"variance": [
+"ˈveəriəns",
+"ˈveriəns"
+],
+"firewall": [
+"ˈfaɪəwɔːl",
+"ˈfaɪərwɔːl"
+],
+"verbose": [
+"vɜːˈbəʊs",
+"vɜːrˈboʊs"
+],
+"overview": [
+"ˈəʊvəvjuː",
+"ˈoʊvərvjuː"
+],
+"peripheral": [
+"pəˈrɪfərəl"
+],
+"augmented": [
+"ɔːgˈmentɪd"
+],
+"backlog": [
+"ˈbæklɒg",
+"ˈbæklɔːg"
+],
+"caveat": [
+"ˈkæviæt"
+],
+"dataset": [
+"ˈdeɪtəset"
+],
+"malware": [
+"ˈmælweə",
+"ˈmælwer"
+],
+"processing": [
+"ˈprəʊsesɪŋ",
+"ˈprɑːsesɪŋ"
+],
+"semaphore": [
+"ˈseməfɔː",
+"ˈseməfɔːr"
+],
+"cryptography": [
+"krɪpˈtɒgrəfi",
+"krɪpˈtɑːgrəfi"
+],
+"enumeration": [
+"ɪˌnjuːməˈreɪʃən",
+"ɪˌnuːməˈreɪʃən"
+],
+"partition": [
+"pɑːˈtɪʃən",
+"pɑːrˈtɪʃən"
+],
+"mockup": [
+"ˈmɒkʌp",
+"ˈmɑːkʌp"
+],
+"outsource": [
+"ˈaʊtsɔːs",
+"ˈaʊtsɔːrs"
+],
+"operating": [
+"ˈɒpəreɪtɪŋ",
+"ˈɑːpəreɪtɪŋ"
+],
+"concise": [
+"kənˈsaɪs"
+],
+"overheat": [
+"ˌəʊvəˈhiːt",
+"ˌoʊvərˈhiːt"
+],
+"overload": [
+"ˌəʊvəˈləʊd",
+"ˌoʊvərˈloʊd"
+],
+"router": [
+"ˈruːtə",
+"ˈraʊtər"
+],
+"distributed": [
+"dɪˈstrɪbjʊtɪd"
+],
+"retry": [
+"ˌriːˈtraɪ"
+],
+"restart": [
+"ˌriːˈstɑːt",
+"ˌriːˈstɑːrt"
+],
+"export": [
+"ɪkˈspɔːt",
+"ɪkˈspɔːrt"
+],
+"override": [
+"ˌəʊvəˈraɪd",
+"ˌoʊvərˈraɪd"
+],
+"backend": [
+"ˌbækˈend"
+],
+"frontend": [
+"ˌfrʌntˈend"
+],
+"traverse": [
+"trəˈvɜːs",
+"trəˈvɜːrs"
+],
+"duplicate": [
+"ˈdjuːplɪkət",
+"ˈduːplɪkət"
+],
+"supervisor": [
+"ˈsuːpəvaɪzə",
+"ˈsuːpərvaɪzər"
+],
+"exploit": [
+"ɪkˈsplɔɪt"
+],
+"console": [
+"ˈkɒnsəʊl",
+"ˈkɑːnsoʊl"
+],
+"format": [
+"ˈfɔːmæt",
+"ˈfɔːrmæt"
+],
+"whereas": [
+"weərˈæz",
+"werˈæz"
+],
+"modal": [
+"ˈməʊdl",
+"ˈmoʊdl"
+],
+"interrupt": [
+"ˌɪntəˈrʌpt"
+],
+"upload": [
+"ˌʌpˈləʊd",
+"ˈʌploʊd"
+],
+"download": [
+"ˌdaʊnˈləʊd",
+"ˈdaʊnloʊd"
+],
+"email": [
+"ˈiːmeɪl"
+]
+}

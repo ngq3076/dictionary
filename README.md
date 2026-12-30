@@ -1,5 +1,12 @@
 # Kho từ điển Anh - Việt
-6.100 từ tiếng Anh cấp A1 đến C2, từ nào cũng có nghĩa tiếng Việt đang dùng, phiên âm Anh và Mỹ, câu ví dụ kèm dịch. Nhiều từ có thêm họ từ, từ dễ nhầm, collocation, phrasal verb, mẫu câu.
+Hai bộ đứng riêng, cùng một repo:
+
+| Bộ | Có gì | Tệp soạn tay | Xuất ra |
+|---|---|---|---|
+| **Tiếng Anh** | 6.024 từ cấp A1 đến C2, 20 chủ đề đời sống | `build/*.vi.txt` | `kho/k/`, `kho/tra`, hai tệp phụ |
+| **Tiếng Anh chuyên ngành CNTT** | 917 từ, 20 chủ đề, 5 nhóm | `build/it/*.vi.txt` | `kho/it/` |
+
+Từ nào cũng có nghĩa tiếng Việt, phiên âm Anh và Mỹ, câu ví dụ. **Câu ví dụ chỉ xuất tiếng Anh**, không kèm bản dịch (chốt 30/12/2026).
 
 Đây là **bản chính** của kho: sửa từ thì sửa ở repo này. App kế hoạch cá nhân chỉ tải về đọc.
 
@@ -26,7 +33,8 @@
 | Họ từ | `families.json`, `ho-tu.vi.txt` |
 | Phiên âm | `ipa-tay.json` (thắng mọi nguồn), `homographs.json` |
 | Ngữ pháp, dạng bất quy tắc | `grammar.vi.txt`, `bien-doi.vi.txt` |
-| Lập trình web, từ chức năng | `lap-trinh.vi.txt`, `chuc-nang.vi.txt` |
+| Từ chức năng | `chuc-nang.vi.txt` |
+| Từ chuyên ngành CNTT | `it/<số>-<chủ đề>.vi.txt`, phiên âm: `it/ipa-tay.json` |
 
 ## App lấy kho ở đâu
 - Mục lục: `https://cdn.jsdelivr.net/gh/ngq3076/dictionary@main/kho/moi-nhat.json`. App đọc tệp này trước, rồi tải các gói ghi trong đó.
@@ -40,16 +48,45 @@
 - `build/kiem-nguon-goc.mjs` so mọi nghĩa, câu, cụm trong `kho/` với tệp soạn tay; có chữ lạ thì báo lỗi.
 - Không ghi tên người, trường, lịch học, khóa hay mật khẩu vào đây.
 
+## Bộ chuyên ngành CNTT
+Mỗi tệp trong `build/it/` là một chủ đề. Dòng đầu: `# Tên chủ đề | nhóm` (nhóm ghi ở `nhom.json`). Dòng `@1`, `@2`, `@3` đặt mức cho các từ bên dưới: 1 cơ bản, 2 thường gặp trong nghề, 3 chuyên sâu.
+
+Một dòng một từ, các ô cách nhau bằng dấu `|`:
+
+`deploy|v=triển khai, đưa lên máy chủ|We deploy the site every Monday.|k:deploy an app = triển khai ứng dụng|f:deployment n việc triển khai|d:develop = phát triển|g:deploy sth to sth`
+
+| Ô | Là gì | Bắt buộc |
+|---|---|---|
+| `n= v= a= r= p=` | nghĩa theo từ loại, nhiều nghĩa cách bằng `;` | có |
+| câu tiếng Anh | mỗi từ loại một câu, hoặc mỗi nghĩa một câu, đúng thứ tự | có |
+| `k:` | cụm từ hay đi kèm | có |
+| `f:` | họ từ: `từ loại nghĩa`, cách bằng dấu phẩy | khi có |
+| `d:` | từ dễ nhầm và cách phân biệt | khi có |
+| `g:` | ngữ pháp: đếm được không, đi với giới từ nào, viết tắt | khi có |
+
+| Nhóm | Chủ đề (số từ) |
+|---|---|
+| Nền tảng | Máy tính và phần cứng (51), Hệ điều hành (43), Lập trình căn bản (77), Hướng đối tượng và thiết kế mã (43), Cấu trúc dữ liệu và giải thuật (56), Toán cho CNTT (35) |
+| Phát triển phần mềm | Giao diện web (52), Máy chủ và API (45), Ứng dụng di động và trải nghiệm người dùng (41), Quy trình làm phần mềm và Git (52), Kiểm thử và gỡ lỗi (40), Đồ họa, game và đa phương tiện (25) |
+| Dữ liệu và AI | Cơ sở dữ liệu (43), Phân tích dữ liệu (37), Trí tuệ nhân tạo và học máy (45) |
+| Hạ tầng và an toàn | Mạng máy tính (43), Đám mây và vận hành (56), An toàn thông tin (50) |
+| Đọc tài liệu và đi làm | Đọc tài liệu kỹ thuật (42), Đi làm trong ngành CNTT (41) |
+
+Thêm từ mới: ghi dòng, chạy `bash dung.sh`. Báo thiếu phiên âm thì chạy `bash build/fetch-doi-chieu.sh nguon2` rồi `python3 build/doi-chieu.py --src nguon2 --it`; từ nào không nguồn nào có thì soạn ở `it/ipa-tay.json`.
+
+Cách chọn từ: chia theo các mảng kiến thức của khung chương trình CS2023 (ACM, IEEE, AAAI), rồi dò chỗ thiếu bằng bảng thuật ngữ của CNCF, MDN, Google ML, Wikipedia và danh sách từ học thuật CSAVL. Chỉ dùng các nguồn đó để biết nên có từ nào; nghĩa, câu, cụm đều tự soạn, **chưa có người thứ hai soát**. Bảng của CNCF và MDN có nhiều mục là tên sản phẩm hay chuẩn riêng, không đưa vào.
+
+Trong `kho/it/`: `x` là danh sách `[câu]` hoặc `[câu, nghĩa]` (`"v0"` là nghĩa đầu của động từ), `k` là `[cụm, nghĩa]` hoặc `[cụm, nghĩa, câu]`, `c` từ dễ nhầm, `ct` lời giải thích thêm, `g` ngữ pháp, `lv` mức 1 đến 3. `moi-nhat.json` có mục `it` ghi nhóm, chủ đề và tên gói.
+
 ## Định dạng
-**Bản dựng đủ** (`data/`, chỉ có trên máy, không đưa lên repo) là các tệp JSON: 8.306 từ, 21 chủ đề, 3 nhóm cấp (A, B, C). Trường `d` đánh dấu từ còn lấy nghĩa từ từ điển cũ.
+**Bản dựng đủ** (`data/`, chỉ có trên máy, không đưa lên repo) là các tệp JSON: 8.230 từ, 20 chủ đề, 3 nhóm cấp (A, B, C). Trường `d` đánh dấu từ còn lấy nghĩa từ từ điển cũ.
 
 Mỗi nghĩa có câu riêng (cấp A, B1): `i` là nghĩa của câu chính trong `x`, `y` là câu của các nghĩa còn lại. `"v1"` là nghĩa thứ hai của động từ, đếm từ 0. Từ chỉ có một nghĩa thì không có `i`, `y`.
 
-Ba tệp phụ:
+Hai tệp phụ:
 
 | Tệp | Là gì |
 |---|---|
-| `lap-trinh.json` | 208 từ chủ đề Lập trình web, nghĩa và câu trong ngữ cảnh lập trình. Từ nào trong gói có `it` thì màn chi tiết thêm mục "Trong lập trình" lấy từ đây. Chủ đề này học theo tệp, không theo cấp |
 | `chuc-nang.json` | 155 từ chức năng (because, should, something, số đếm): chỉ để tra, không đưa vào từ mỗi ngày |
 | `bien-doi.json` | dạng bất quy tắc trỏ về từ gốc (went, children, better) |
 
@@ -85,11 +122,11 @@ App truyền thêm từ loại (tham số `loai`) để luật đuôi không đo
 `da-xet.json` lập bằng cách xem lướt danh sách từ còn trống, chưa tra từng từ trong từ điển collocation.
 
 ## Chất lượng kho từ
-- Đã soạn tay 6.100 từ, từ nào cũng có câu ví dụ trọn vẹn kèm dịch: toàn bộ cấp A và B1, 1.150 từ B2, 735 từ C.
+- Đã soạn tay 6.024 từ, từ nào cũng có câu ví dụ trọn vẹn kèm dịch: toàn bộ cấp A và B1, 1.074 từ B2, 735 từ C.
 - Còn 2.206 từ (dấu `d`) dùng nghĩa từ điển cũ: ví dụ thường là mảnh câu, văn phong cổ. Nếu soạn tiếp thì làm B2 trước, theo mẫu `build/core-b1.vi.txt`.
 - 1.988 câu theo nghĩa (`cau-a1`, `cau-a2`, `cau-b1`) do AI soạn, máy kiểm đủ nghĩa và mẫu câu, chưa có người thứ hai soát.
 - Câu của cụm (`kx`) máy ghép từ các câu đã soạn; các câu khớp không nguyên văn và thành ngữ đã đọc lại, 47 câu sai nghĩa bị loại (`cau-cum-sai.txt`). Cấp A, B1 còn 5.085 cụm chưa có câu.
-- Từ nào cũng có ví dụ; 89% có kèm câu dịch tiếng Việt.
+- Từ nào cũng có ví dụ. Bản dịch câu vẫn giữ trong tệp soạn tay để soát nghĩa, không xuất ra `kho/`.
 - Nghĩa còn cũ, lệch hoặc khó đọc (lấy mẫu ngẫu nhiên): cấp B khoảng 3 đến 5 trên 100 từ, cấp C khoảng 1 trên 20.
 - Họ từ: đã chặn hơn 180 cặp trông giống nhưng khác nghĩa (let/letter, take/mistake) ở `families.json`; 57% số từ có. Cấp A, B1 chỉ giữ thành viên có nghĩa soạn tay (`ho-tu.vi.txt`), đã bỏ cặp sai như mug/mugger, mistake/taker. Lưu ý riêng: 366 từ, phần lớn là cặp dễ nhầm.
 - Từ đọc khác nhau theo từ loại (desert, record, close...): 48 từ có phiên âm soạn tay trong `build/homographs.json`; trường `ip` giữ cách đọc từng từ loại.
@@ -116,4 +153,5 @@ App truyền thêm từ loại (tham số `loai`) để luật đuôi không đo
 - 30/12/2026: đối chiếu phần tra dạng biến đổi với MorphyNet và SCOWL: sửa khóa hỏng do ghi chú trong ngoặc (tra lay, lain không ra lie); thêm 20 động từ, 8 số nhiều bất quy tắc và 19 dạng chỉ để tra; chặn khoảng 630 gợi ý sai của luật đuôi; thêm `doi-chieu-dang.mjs` và ca mẫu trong `check-data.mjs`.
 - 30/12/2026: câu cho cụm hay dùng: sửa lỗi một câu bị đánh dấu sai làm cả cụm mất câu; khớp dạng bất quy tắc (had, came) khi tìm câu; soạn 333 câu mới cho các cụm hay gặp nhất. 5 cụm đầu của mỗi từ có câu: 3.317 trên 10.565 (trước là 2.766); cấp A, B1 còn 5.085 cụm chưa có câu.
 - 30/12/2026: chuyển từ `src/modules/vocab/` sang đây, thành phần riêng `kho-tu`.
+- 30/12/2026: tách bộ chuyên ngành CNTT thành bộ riêng (917 từ, 20 chủ đề), thay chủ đề "Lập trình web"; câu ví dụ chỉ xuất tiếng Anh; sửa 58 phiên âm sai hoặc thiếu dấu nhấn (user, server, winter...) và thêm bước chặn.
 - 30/12/2026: chuyển sang repo `dictionary`, thành bản chính; thêm `dung.sh` và `kiem-nguon-goc.mjs`.

@@ -17,6 +17,8 @@ Kho từ trong `../data/` được dựng từ các nguồn dưới đây bằng
 | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) `en_50k` | Xếp từ hay gặp lên trước | CC BY-SA 4.0 |
 | [nmt-en-vi](https://github.com/stefan-it/nmt-en-vi) (IWSLT'15, bài nói TED) | **Chỉ đếm** để xếp nghĩa hay dùng lên trước; không chép câu nào vào kho | README không ghi; nội dung TED thường là CC BY-NC-ND |
 
+Bộ CNTT (`it/`): chỉ dùng làm danh sách dò từ còn thiếu, không chép định nghĩa: [CNCF Glossary](https://github.com/cncf/glossary), [MDN Glossary](https://github.com/mdn/content), Google Machine Learning Glossary, Wikipedia Glossary of computer science, danh sách từ học thuật CSAVL (Roesler, 2021), khung chương trình CS2023.
+
 Phần liên kết (`../data/links/`, dựng bằng `build-links.mjs`) dùng lại từ điển Anh - Việt, WordNet, CMUdict, FrequencyWords. Phụ đề TED vẫn chỉ để đếm: cụm từ điển nào không ai dùng thì bỏ.
 
 Tệp soạn tay (của dự án): `confusables.vi.txt` (từ dễ nhầm), `phrasal.vi.txt` (phrasal verb), `collocations.vi.txt` (collocation), `grammar.vi.txt` (mẫu câu, bất quy tắc, lỗi hay mắc), `core-b.vi.txt`, `core-b1.vi.txt` (từ cấp B soạn lại), `collocations-a.vi.txt`, `collocations-b1.vi.txt`, `ipa-extra.json` (phiên âm), `da-xet.json` (từ đã xét), `extra.vi.txt` (từ thêm ngoài danh sách nguồn), `homographs.json` (phiên âm theo từ loại), `core.vi.txt` (nghĩa và ví dụ), `notes.vi.json` (lưu ý), `families.json` (họ từ), `topics.seed.json` (chủ đề).

@@ -1,0 +1,63 @@
+# Cấu trúc dữ liệu và giải thuật | nen-tang
+@1
+algorithm|n=thuật toán|This algorithm finds the shortest route.|k:sorting algorithm = thuật toán sắp xếp; search algorithm = thuật toán tìm kiếm; design an algorithm = thiết kế thuật toán; efficient algorithm = thuật toán hiệu quả|f:algorithmic a thuộc thuật toán|d:logarithm = lô-ga-rít
+data structure|n=cấu trúc dữ liệu|Choose the data structure that fits the problem.|k:common data structure = cấu trúc dữ liệu hay dùng; implement a data structure = cài đặt cấu trúc dữ liệu
+array|n=mảng|Loop through the array and print each item.|k:empty array = mảng rỗng; array index = chỉ số mảng; sort an array = sắp xếp mảng; two-dimensional array = mảng hai chiều|d:list = độ dài thay đổi được; mảng thường cố định độ dài|g:an element in / of an array
+list|n=danh sách|v=liệt kê|Add the new item to the end of the list.|The page lists all open tasks.|k:linked list = danh sách liên kết; empty list = danh sách rỗng; drop-down list = danh sách thả xuống
+element|n=phần tử|The first element has index zero.|k:array element = phần tử của mảng; remove an element = xóa phần tử; middle element = phần tử giữa|f:elementary a cơ bản
+index|n=chỉ số; chỉ mục|v=đánh chỉ mục|The index is out of range.|Search engines index new pages every day.|k:array index = chỉ số mảng; index out of bounds = chỉ số vượt giới hạn; create an index = tạo chỉ mục|f:indexing n việc đánh chỉ mục|g:Số nhiều: indexes hoặc indices.
+sort|v=sắp xếp|Sort the list by date.|k:sort in ascending order = sắp xếp tăng dần; sort in descending order = sắp xếp giảm dần; quick sort = sắp xếp nhanh|f:sorting n việc sắp xếp, sorted a đã sắp xếp|d:short = ngắn; filter = lọc bớt|g:sort sth by sth
+search|v=tìm kiếm|n=việc tìm kiếm|The function searches the array for a value.|A binary search only works on sorted data.|k:binary search = tìm kiếm nhị phân; linear search = tìm kiếm tuần tự; search for = tìm|f:searchable a tìm được|g:search a list for sth
+stack|n=ngăn xếp (vào sau ra trước)|Push the value onto the stack.|k:call stack = ngăn xếp lời gọi; stack trace = dấu vết ngăn xếp; push onto the stack = đẩy vào ngăn xếp|d:queue = vào trước ra trước; heap = đống
+queue|n=hàng đợi (vào trước ra trước)|v=xếp hàng đợi|Messages wait in the queue until they are processed.|The jobs are queued for the night.|k:message queue = hàng đợi tin nhắn; priority queue = hàng đợi ưu tiên; add to the queue = thêm vào hàng đợi|f:enqueue v thêm vào hàng đợi, dequeue v lấy ra khỏi hàng đợi|d:stack = vào sau ra trước; cue = tín hiệu, đọc giống hệt
+tree|n=cây|A file system is organized as a tree.|k:binary tree = cây nhị phân; tree structure = cấu trúc cây; traverse a tree = duyệt cây
+graph|n=đồ thị; biểu đồ|A graph consists of nodes and edges.|k:directed graph = đồ thị có hướng; weighted graph = đồ thị có trọng số; draw a graph = vẽ biểu đồ|f:graphical a dạng đồ họa|d:chart = biểu đồ số liệu; graph trong giải thuật là đồ thị
+node|n=nút|Each node points to the next one.|k:root node = nút gốc; leaf node = nút lá; child node = nút con; parent node = nút cha
+swap|v=hoán đổi|Swap the two elements if they are in the wrong order.|k:swap two values = đổi chỗ hai giá trị; swap with = đổi với
+@2
+linked list|n=danh sách liên kết|Inserting at the start of a linked list is fast.|k:singly linked list = danh sách liên kết đơn; doubly linked list = danh sách liên kết đôi; reverse a linked list = đảo danh sách liên kết
+hash table|n=bảng băm|A hash table finds a value in constant time.|k:hash table lookup = tra bảng băm; implement a hash table = cài đặt bảng băm|d:HashMap = lớp cài đặt bảng băm trong Java
+hash|v=băm|n=mã băm|Always hash passwords before you store them.|The two files have the same hash.|k:hash function = hàm băm; hash value = giá trị băm; hash a password = băm mật khẩu|f:hashing n việc băm|d:encrypt = mã hóa, giải ngược được; hash = không giải ngược được
+binary search|n=tìm kiếm nhị phân|Binary search cuts the range in half at each step.|k:perform a binary search = thực hiện tìm nhị phân; binary search tree = cây tìm kiếm nhị phân
+recursion|n=đệ quy|Recursion is useful for working with trees.|k:infinite recursion = đệ quy vô hạn; tail recursion = đệ quy đuôi; use recursion = dùng đệ quy|f:recursive a đệ quy, recursively r một cách đệ quy|d:iteration = lặp bằng vòng lặp|g:Không đếm được.
+base case|n=trường hợp cơ sở (chỗ đệ quy dừng)|Without a base case, the recursion never ends.|k:reach the base case = tới trường hợp cơ sở; define the base case = đặt trường hợp cơ sở
+iterate|v=lặp qua từng phần tử|Iterate over the list and add up the prices.|k:iterate over an array = duyệt qua mảng; iterate through = lặp qua|f:iteration n lượt lặp, iterator n bộ lặp, iterative a lặp|g:iterate over / through sth
+traverse|v=duyệt qua (cây, đồ thị)|The algorithm traverses the tree from left to right.|k:traverse a graph = duyệt đồ thị; traverse in order = duyệt theo thứ tự|f:traversal n phép duyệt|d:iterate = hay dùng cho danh sách; traverse = hay dùng cho cây, đồ thị
+complexity|n=độ phức tạp|The algorithm has a time complexity of O(n log n).|k:time complexity = độ phức tạp thời gian; space complexity = độ phức tạp bộ nhớ; reduce complexity = giảm độ phức tạp|f:complex a phức tạp|g:O(n) đọc là "O of n" hoặc "big O of n".
+efficient|a=hiệu quả, ít tốn tài nguyên|This version is more efficient for large inputs.|k:efficient algorithm = thuật toán hiệu quả; highly efficient = rất hiệu quả|f:efficiency n hiệu suất, efficiently r một cách hiệu quả|d:effective = đạt kết quả mong muốn; efficient = ít tốn thời gian, công sức
+insert|v=chèn|Insert the new node at the front of the list.|k:insert an element = chèn phần tử; insert into a table = chèn vào bảng|f:insertion n phép chèn|g:insert sth into sth
+edge|n=cạnh (của đồ thị); biên|The edge connects two nodes.|k:edge case = trường hợp biên; weighted edge = cạnh có trọng số|d:vertex = đỉnh
+heap|n=đống (cây ưu tiên); vùng nhớ cấp phát động|A heap gives quick access to the largest element.|Objects in Java live on the heap.|k:binary heap = đống nhị phân; heap memory = bộ nhớ heap; heap sort = sắp xếp vun đống|d:stack = vùng nhớ cho lời gọi hàm
+depth|n=độ sâu|The depth of the tree is four.|k:depth-first search = tìm theo chiều sâu; maximum depth = độ sâu tối đa|f:deep a sâu|d:height = chiều cao, đo từ lá lên
+breadth|n=chiều rộng|Breadth-first search visits the nearest nodes first.|k:breadth-first search = tìm theo chiều rộng|f:broad a rộng|d:breath = hơi thở
+optimal|a=tối ưu|The greedy method does not always give the optimal solution.|k:optimal solution = lời giải tối ưu; optimal path = đường đi tối ưu|f:optimize v tối ưu hóa, optimization n sự tối ưu hóa
+duplicate|n=bản trùng|a=trùng lặp|v=nhân đôi|The set removes all duplicates.|Delete the duplicate rows.|Do not duplicate the same code.|k:duplicate entry = mục trùng; remove duplicates = bỏ mục trùng; duplicate key = khóa trùng|f:duplication n sự trùng lặp
+sequence|n=dãy, trình tự|The program prints the first ten numbers in the sequence.|k:sequence of numbers = dãy số; in sequence = theo thứ tự; sequence diagram = sơ đồ tuần tự|f:sequential a tuần tự, sequentially r lần lượt
+@3
+dynamic programming|n=quy hoạch động|Dynamic programming stores the results of smaller problems.|k:solve with dynamic programming = giải bằng quy hoạch động|d:"dynamic" ở đây không liên quan tới ngôn ngữ kiểu động
+greedy algorithm|n=thuật toán tham lam|A greedy algorithm picks the best choice at each step.|k:use a greedy algorithm = dùng thuật toán tham lam|f:greedily r một cách tham lam
+divide and conquer|n=chia để trị|Merge sort uses divide and conquer.|k:divide-and-conquer algorithm = thuật toán chia để trị
+backtracking|n=quay lui|Backtracking tries every option and undoes wrong moves.|k:backtracking algorithm = thuật toán quay lui; solve by backtracking = giải bằng quay lui|f:backtrack v quay lui
+shortest path|n=đường đi ngắn nhất|Dijkstra's algorithm finds the shortest path.|k:find the shortest path = tìm đường đi ngắn nhất; shortest path problem = bài toán đường đi ngắn nhất
+collision|n=xung đột (hai khóa cùng mã băm); va chạm|A collision happens when two keys have the same hash.|k:hash collision = xung đột băm; handle collisions = xử lý xung đột; collision detection = phát hiện va chạm|f:collide v va chạm|d:conflict = xung đột khi gộp mã hoặc trùng lịch
+worst case|n=trường hợp xấu nhất|In the worst case, the search checks every item.|k:worst-case complexity = độ phức tạp xấu nhất; in the worst case = trong trường hợp xấu nhất|d:average case = trường hợp trung bình; best case = trường hợp tốt nhất
+trade-off|n=sự đánh đổi|There is a trade-off between speed and memory.|k:make a trade-off = chấp nhận đánh đổi; trade-off between A and B = đánh đổi giữa A và B|f:trade off v đánh đổi|g:a trade-off between A and B
+heuristic|n=cách ước lượng nhanh, không chắc tối ưu|A simple heuristic often gives a good answer.|k:use a heuristic = dùng cách ước lượng; heuristic search = tìm kiếm dựa trên ước lượng
+constant time|n=thời gian hằng số|Reading an array element takes constant time.|k:in constant time = trong thời gian hằng số; constant-time lookup = tra trong thời gian hằng số|d:linear time = tăng đều theo số phần tử
+balanced tree|n=cây cân bằng|A balanced tree keeps searches fast.|k:balanced binary tree = cây nhị phân cân bằng; rebalance a tree = cân bằng lại cây|f:balance v cân bằng
+memoization|n=lưu kết quả đã tính để dùng lại|Memoization makes the recursive version much faster.|k:apply memoization = áp dụng lưu kết quả|f:memoize v lưu kết quả đã tính|d:memorization = việc học thuộc
+in place|r=tại chỗ, không cần mảng phụ|The algorithm sorts the array in place.|k:sort in place = sắp xếp tại chỗ; reverse in place = đảo ngược tại chỗ|d:in place cũng nghĩa là đã sẵn sàng, có hiệu lực
+@1
+length|n=độ dài|The length of the list is five.|k:string length = độ dài chuỗi; array length = độ dài mảng; maximum length = độ dài tối đa|f:long a dài, lengthen v làm dài ra
+order|n=thứ tự; đơn hàng|v=sắp thứ tự|The items are in alphabetical order.|Order the results by price.|k:in order = theo thứ tự; ascending order = thứ tự tăng dần; order by = sắp theo
+key|n=khóa (để tra giá trị); phím|Look up the value by its key.|Press any key to continue.|k:key-value pair = cặp khóa - giá trị; API key = khóa API; press a key = nhấn phím
+@2
+vertex|n=đỉnh|The graph has six vertices.|k:source vertex = đỉnh xuất phát; adjacent vertex = đỉnh kề|d:edge = cạnh|g:Số nhiều: vertices, đọc /ˈvɜːtɪsiːz/.
+subset|n=tập con|The query returns a subset of the rows.|k:subset of = tập con của; small subset = tập con nhỏ
+adjacent|a=kề nhau|Compare each pair of adjacent elements.|k:adjacent node = nút kề; adjacent elements = các phần tử kề nhau|g:adjacent to sth
+weighted|a=có trọng số|The map is stored as a weighted graph.|k:weighted graph = đồ thị có trọng số; weighted average = trung bình có trọng số|f:weight n trọng số
+brute-force|a=vét cạn|The brute-force solution is too slow.|k:brute-force solution = lời giải vét cạn; brute-force approach = cách vét cạn
+partition|n=phần chia|v=chia phần|The disk has two partitions.|Partition the array around the pivot.|k:disk partition = phân vùng ổ đĩa; partition a table = chia bảng
+@3
+topological sort|n=sắp xếp tô-pô (theo thứ tự phụ thuộc)|A topological sort puts each task after the tasks it depends on.|k:perform a topological sort = sắp xếp tô-pô
+minimum spanning tree|n=cây khung nhỏ nhất|Kruskal's algorithm builds a minimum spanning tree.|k:find the minimum spanning tree = tìm cây khung nhỏ nhất
