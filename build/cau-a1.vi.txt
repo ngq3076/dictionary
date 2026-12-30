@@ -70,7 +70,7 @@ dream|n1|My dream is to become a pilot.|Ước mơ của tôi là trở thành p
 surprise|v0|The news surprised everyone.|Tin đó làm mọi người ngạc nhiên.
 smart|a1|You look smart in that suit.|Bạn mặc bộ vest đó trông bảnh lắm.
 laugh|n0|She has a loud laugh.|Cô ấy có tiếng cười rất to.
-cry|v1|"Look out!" he cried.|"Coi chừng!" anh ấy kêu lên.
+cry|v1|"Look out!" he cried.|"Coi chừng!" anh ấy kêu lên.|n0|We heard a cry for help.|Chúng tôi nghe tiếng kêu cứu.
 smile|v0|She smiled and waved at us.|Cô ấy mỉm cười và vẫy tay với chúng tôi.
 use|n0|This knife has many uses.|Con dao này có nhiều công dụng.|n1|The use of phones is not allowed here.|Ở đây không được sử dụng điện thoại.
 water|n0|Drink more water when it's hot.|Trời nóng thì uống nhiều nước hơn.
@@ -291,7 +291,7 @@ lovely|a0|What a lovely baby!|Em bé đáng yêu quá!
 fair|a1|She has fair hair and blue eyes.|Cô ấy có tóc vàng và mắt xanh.|n0|We bought books at the fair.|Chúng tôi mua sách ở hội chợ.
 short|a1|My brother is short for his age.|Em trai tôi thấp so với tuổi.
 green|n0|Green is good for your eyes.|Màu xanh lá tốt cho mắt.
-slow|r0|You are driving too slow.|Bạn lái chậm quá.
+slow|r0|You are driving too slow.|Bạn lái chậm quá.|v0|The car slowed down at the corner.|Chiếc xe chậm lại ở góc đường.
 dirty|v0|Don't dirty the clean floor.|Đừng làm bẩn sàn nhà vừa lau.
 fat|a0|Our cat is getting fat.|Con mèo nhà tôi đang béo lên.
 heavy|a1|Heavy rain is coming tonight.|Tối nay sẽ có mưa to.
@@ -319,7 +319,7 @@ answer|n0|I'm waiting for your answer.|Mình đang đợi câu trả lời của
 class|n0|There are forty students in my class.|Lớp tôi có bốn mươi sinh viên.|n2|They are a middle class family.|Họ là gia đình trung lưu.
 test|v0|Test the app before you share it.|Hãy thử app trước khi chia sẻ.
 study|n0|She gave up her studies to work.|Cô ấy bỏ học để đi làm.|n1|A new study shows that sleep helps memory.|Một nghiên cứu mới cho thấy giấc ngủ giúp trí nhớ.
-practice|n1|The idea is good, but hard in practice.|Ý tưởng hay nhưng khó làm trong thực tế.
+practice|n1|The idea is good, but hard in practice.|Ý tưởng hay nhưng khó làm trong thực tế.|v0|She practices the piano every day.|Ngày nào cô ấy cũng luyện đàn piano.
 subject|n1|Let's change the subject.|Mình đổi chủ đề đi.
 grade|n1|My sister is in the sixth grade.|Em gái tôi học lớp sáu.|v0|The teacher is grading our tests.|Thầy đang chấm bài kiểm tra của chúng tôi.
 sentence|n1|He got a five-year sentence.|Anh ta nhận án năm năm tù.|v0|The judge sentenced him to two years.|Thẩm phán kết án anh ta hai năm.
@@ -408,3 +408,4 @@ work|v1|The printer doesn't work.|Máy in không hoạt động.|n0|I have a lot
 business|n1|He is in Hanoi on business.|Anh ấy ra Hà Nội vì công việc.
 officer|n0|He is an officer in the army.|Anh ấy là sĩ quan quân đội.
 writer|n1|The writer of this letter is unknown.|Không rõ người viết lá thư này là ai.
+telephone|v0|Please telephone the office before noon.|Hãy gọi điện cho văn phòng trước buổi trưa.

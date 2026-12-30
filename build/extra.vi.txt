@@ -90,3 +90,4 @@ vegan|B1|food|a=thuần chay|n=người ăn thuần chay|Is this dish vegan?|Mó
 allergy|B1|health|n=sự dị ứng|She has a nut allergy.|Cô ấy bị dị ứng với hạt.
 lockdown|B2|society|n=lệnh phong tỏa|Schools closed during the lockdown.|Trường học đóng cửa khi phong tỏa.
 freshen|C1|general|v=làm cho tươi mát|Open the window to freshen the room.|Mở cửa sổ cho phòng thoáng.
+chauffeur|C1|work|n=tài xế riêng|The chauffeur opened the car door for her.|Tài xế riêng mở cửa xe cho cô ấy.

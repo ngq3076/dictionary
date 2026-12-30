@@ -77,7 +77,7 @@ broken|a=bị vỡ, bị hỏng|My phone is broken.|Điện thoại tôi hỏng 
 brother|n=anh trai, em trai|I have one brother.|Tôi có một người anh em trai.
 brush|v=chải, đánh|n=bàn chải|Brush your teeth twice a day.|Đánh răng ngày hai lần.
 bucket|n=cái xô|Fill the bucket with water.|Đổ đầy xô nước.
-building|n=toà nhà|That tall building is a bank.|Toà nhà cao kia là ngân hàng.
+building|n=tòa nhà|That tall building is a bank.|Tòa nhà cao kia là ngân hàng.
 business|n=việc kinh doanh; công việc|She runs her own business.|Cô ấy tự kinh doanh.
 busy|a=bận rộn; đông đúc|I'm busy this week.|Tuần này tôi bận.
 butter|n=bơ|Spread some butter on the bread.|Phết ít bơ lên bánh mì.
@@ -98,16 +98,16 @@ card|n=thiệp; thẻ; lá bài|I sent her a birthday card.|Tôi gửi cô ấy 
 care|n=sự chăm sóc; sự cẩn thận|v=quan tâm; chăm sóc|I don't care about that.|Tôi không quan tâm chuyện đó.
 carefully|r=một cách cẩn thận|Listen carefully.|Nghe cho kỹ.
 carry|v=mang, xách, khuân|Can you carry this bag?|Bạn xách túi này giúp được không?
-cartoon|n=phim hoạt hình; tranh biếm hoạ|My son watches cartoons.|Con trai tôi xem hoạt hình.
+cartoon|n=phim hoạt hình; tranh biếm họa|My son watches cartoons.|Con trai tôi xem hoạt hình.
 case|n=trường hợp; hộp, vỏ bọc|In that case, I'll stay.|Nếu vậy thì tôi ở lại.
 cat|n=con mèo|Our cat sleeps all day.|Mèo nhà tôi ngủ cả ngày.
 catch|v=bắt, chụp; bắt kịp (xe)|I have to catch the bus.|Tôi phải bắt kịp xe buýt.
 celebrate|v=ăn mừng, kỷ niệm|We celebrate Tet together.|Chúng tôi ăn Tết cùng nhau.
 celebration|n=lễ kỷ niệm, buổi ăn mừng|There was a big celebration.|Có một buổi ăn mừng lớn.
-chair|n=cái ghế; chủ toạ|Please take a chair.|Mời ngồi.
+chair|n=cái ghế; chủ tọa|Please take a chair.|Mời ngồi.
 change|v=thay đổi; đổi|n=sự thay đổi; tiền thối lại|Keep the change.|Khỏi thối tiền nhé.
 character|n=nhân vật; tính cách; ký tự|Who is your favourite character?|Bạn thích nhân vật nào nhất?
-check|v=kiểm tra|n=sự kiểm tra; hoá đơn (Mỹ)|Check your answers.|Kiểm tra lại câu trả lời.
+check|v=kiểm tra|n=sự kiểm tra; hóa đơn (Mỹ)|Check your answers.|Kiểm tra lại câu trả lời.
 cheese|n=phô mai|I'd like a cheese sandwich.|Cho tôi bánh mì kẹp phô mai.
 chicken|n=con gà; thịt gà|We're having chicken tonight.|Tối nay ăn thịt gà.
 child|n=trẻ em, đứa trẻ; con|They have one child.|Họ có một đứa con.
@@ -139,7 +139,7 @@ collection|n=bộ sưu tập; việc thu gom|She has a large stamp collection.|C
 college|n=trường cao đẳng, đại học|He's at college now.|Anh ấy đang học đại học.
 color|n=màu sắc|v=tô màu|What color is it?|Nó màu gì?
 computer|n=máy vi tính|My computer is slow.|Máy tính của tôi chậm.
-concert|n=buổi hoà nhạc|We have tickets for the concert.|Chúng tôi có vé xem hoà nhạc.
+concert|n=buổi hòa nhạc|We have tickets for the concert.|Chúng tôi có vé xem hòa nhạc.
 contest|n=cuộc thi|v=tranh cãi, phản đối|She won the singing contest.|Cô ấy thắng cuộc thi hát.
 conversation|n=cuộc trò chuyện|We had a long conversation.|Chúng tôi trò chuyện rất lâu.
 cook|v=nấu ăn|n=đầu bếp|He cooks very well.|Anh ấy nấu ăn rất ngon.
@@ -151,14 +151,14 @@ corn|n=ngô, bắp|We grilled some corn.|Chúng tôi nướng bắp.
 corner|n=góc|The shop is on the corner.|Cửa hàng nằm ở góc đường.
 correct|a=đúng, chính xác|v=sửa cho đúng|Your answer is correct.|Câu trả lời của bạn đúng.
 couch|n=ghế sofa|He's sleeping on the couch.|Anh ấy đang ngủ trên sofa.
-course|n=khoá học; món ăn; hướng đi|I'm taking an English course.|Tôi đang học một khoá tiếng Anh.
+course|n=khóa học; món ăn; hướng đi|I'm taking an English course.|Tôi đang học một khóa tiếng Anh.
 cousin|n=anh chị em họ|My cousin is visiting us.|Anh họ tôi đang đến chơi.
 cover|v=che, phủ|n=bìa; vỏ bọc|Cover the pot.|Đậy nồi lại.
 cow|n=con bò cái|Cows give milk.|Bò cho sữa.
 cream|n=kem; kem bôi da|Do you take cream in coffee?|Bạn uống cà phê có cho kem không?
 credit card|n=thẻ tín dụng|Can I pay by credit card?|Tôi trả bằng thẻ tín dụng được không?
-cry|v=khóc; kêu|The baby started to cry.|Em bé bắt đầu khóc.
-culture|n=văn hoá|I love Japanese culture.|Tôi thích văn hoá Nhật.
+cry|v=khóc; kêu|n=tiếng kêu, tiếng khóc|The baby started to cry.|Em bé bắt đầu khóc.
+culture|n=văn hóa|I love Japanese culture.|Tôi thích văn hóa Nhật.
 cup|n=cái tách, cốc; cúp (giải)|A cup of tea, please.|Cho tôi một tách trà.
 cut|v=cắt|n=vết cắt; sự cắt giảm|Cut the cake.|Cắt bánh đi.
 cute|a=dễ thương|What a cute puppy!|Chó con dễ thương quá!
@@ -169,7 +169,7 @@ dancing|n=việc nhảy múa, khiêu vũ|I love dancing.|Tôi thích nhảy.
 dark|a=tối; sẫm màu|n=bóng tối|It's getting dark.|Trời đang tối dần.
 date|n=ngày tháng; cuộc hẹn hò|v=hẹn hò; ghi ngày|What's the date today?|Hôm nay là ngày mấy?
 daughter|n=con gái|Their daughter is five.|Con gái họ năm tuổi.
-dear|a=thân mến, thân yêu|n=người thân yêu|Dear Lan, how are you?|Lan thân mến, bạn khoẻ không?
+dear|a=thân mến, thân yêu|n=người thân yêu|Dear Lan, how are you?|Lan thân mến, bạn khỏe không?
 December|n=tháng Mười Hai|It's cold in December.|Tháng Mười Hai trời lạnh.
 delicious|a=ngon|This soup is delicious.|Xúp này ngon quá.
 design|n=thiết kế; mẫu|v=thiết kế|She designs websites.|Cô ấy thiết kế trang web.
@@ -186,7 +186,7 @@ doll|n=búp bê|She plays with her doll.|Bé chơi với búp bê.
 dollar|n=đô la|It costs ten dollars.|Cái đó giá mười đô.
 down|r=xuống|a=buồn; ngừng chạy|Sit down, please.|Mời ngồi xuống.
 drama|n=kịch; phim chính kịch|I like Korean dramas.|Tôi thích phim Hàn.
-draw|v=vẽ; kéo|n=trận hoà; cuộc rút thăm|She draws very well.|Cô ấy vẽ rất đẹp.
+draw|v=vẽ; kéo|n=trận hòa; cuộc rút thăm|She draws very well.|Cô ấy vẽ rất đẹp.
 dream|n=giấc mơ; ước mơ|v=mơ|I had a strange dream.|Tôi mơ một giấc mơ lạ.
 dress|n=váy liền; quần áo|v=mặc quần áo|She wore a red dress.|Cô ấy mặc váy đỏ.
 drink|v=uống|n=đồ uống|Do you want a drink?|Bạn uống gì không?
@@ -199,7 +199,7 @@ due|a=đến hạn; dự kiến|The report is due on Friday.|Báo cáo phải n�
 ear|n=cái tai|He whispered in my ear.|Anh ấy thì thầm vào tai tôi.
 easy|a=dễ|r=thoải mái, từ tốn|The test was easy.|Bài kiểm tra dễ.
 egg|n=quả trứng|I fried two eggs.|Tôi chiên hai quả trứng.
-elementary|a=sơ cấp, cơ bản|This is an elementary course.|Đây là khoá học sơ cấp.
+elementary|a=sơ cấp, cơ bản|This is an elementary course.|Đây là khóa học sơ cấp.
 email|n=thư điện tử|v=gửi email|Email me the file.|Gửi tệp cho tôi qua email.
 engineer|n=kỹ sư|She is a software engineer.|Cô ấy là kỹ sư phần mềm.
 enjoy|v=thích, tận hưởng|I enjoy reading.|Tôi thích đọc sách.
@@ -236,7 +236,7 @@ field|n=cánh đồng; sân; lĩnh vực|Children play in the field.|Trẻ con c
 fight|v=đánh nhau; đấu tranh|n=cuộc chiến, trận cãi vã|Stop fighting!|Đừng đánh nhau nữa!
 file|n=tệp; hồ sơ|v=lưu hồ sơ; giũa|Save the file.|Lưu tệp lại.
 fill|v=làm đầy; điền|Fill in this form.|Điền vào mẫu này.
-fine|a=khoẻ, ổn; tốt|n=tiền phạt|v=phạt tiền|I'm fine, thanks.|Tôi khoẻ, cảm ơn.
+fine|a=khỏe, ổn; tốt|n=tiền phạt|v=phạt tiền|I'm fine, thanks.|Tôi khỏe, cảm ơn.
 fire|n=lửa; đám cháy|v=sa thải; bắn|The house is on fire.|Căn nhà đang cháy.
 first|a=thứ nhất, đầu tiên|r=trước tiên|This is my first day.|Đây là ngày đầu của tôi.
 fish|n=con cá; thịt cá|v=câu cá|We had fish for lunch.|Trưa nay chúng tôi ăn cá.
@@ -268,7 +268,7 @@ gift|n=món quà; năng khiếu|This gift is for you.|Quà này cho bạn.
 girl|n=cô bé, con gái|The girl is reading.|Cô bé đang đọc sách.
 give|v=cho, đưa, tặng|Give me your hand.|Đưa tay đây.
 glad|a=vui mừng|I'm glad to see you.|Rất vui được gặp bạn.
-glass|n=cái ly; thuỷ tinh|A glass of water, please.|Cho tôi một ly nước.
+glass|n=cái ly; thủy tinh|A glass of water, please.|Cho tôi một ly nước.
 goal|n=mục tiêu; bàn thắng|He scored a goal.|Anh ấy ghi bàn.
 gold|n=vàng|a=bằng vàng|She wears a gold ring.|Cô ấy đeo nhẫn vàng.
 good|a=tốt, hay, ngon|n=điều tốt; lợi ích|The food is very good.|Đồ ăn rất ngon.
@@ -298,12 +298,12 @@ hard|a=khó; cứng|r=chăm chỉ; mạnh|She works very hard.|Cô ấy làm vi�
 hat|n=cái mũ, nón|Wear a hat in the sun.|Đội mũ khi trời nắng.
 head|n=cái đầu; người đứng đầu|v=đi về phía|Use your head.|Động não đi.
 headache|n=cơn đau đầu|I have a headache.|Tôi bị đau đầu.
-health|n=sức khoẻ|Smoking is bad for your health.|Hút thuốc có hại cho sức khoẻ.
-healthy|a=khoẻ mạnh; lành mạnh|Eat healthy food.|Ăn đồ lành mạnh.
+health|n=sức khỏe|Smoking is bad for your health.|Hút thuốc có hại cho sức khỏe.
+healthy|a=khỏe mạnh; lành mạnh|Eat healthy food.|Ăn đồ lành mạnh.
 heart|n=trái tim|She has a kind heart.|Cô ấy tốt bụng.
 heavy|a=nặng; (mưa) to|This box is heavy.|Cái hộp này nặng.
-hello|n=lời chào|Hello, how are you?|Xin chào, bạn khoẻ không?
-hide|v=trốn, giấu|He hid the key under the mat.|Anh ấy giấu chìa khoá dưới thảm.
+hello|n=lời chào|Hello, how are you?|Xin chào, bạn khỏe không?
+hide|v=trốn, giấu|He hid the key under the mat.|Anh ấy giấu chìa khóa dưới thảm.
 hill|n=ngọn đồi|We walked up the hill.|Chúng tôi đi bộ lên đồi.
 hobby|n=sở thích|My hobby is drawing.|Sở thích của tôi là vẽ.
 hold|v=cầm, nắm, giữ; tổ chức|Hold my hand.|Nắm tay tôi.
@@ -343,7 +343,7 @@ juice|n=nước ép|A glass of orange juice.|Một ly nước cam.
 July|n=tháng Bảy|We travel in July.|Tháng Bảy chúng tôi đi du lịch.
 June|n=tháng Sáu|Exams are in June.|Thi vào tháng Sáu.
 just|r=chỉ; vừa mới|a=công bằng|I just got home.|Tôi vừa về đến nhà.
-key|n=chìa khoá; phím; đáp án|a=then chốt|I've lost my key.|Tôi mất chìa khoá rồi.
+key|n=chìa khóa; phím; đáp án|a=then chốt|I've lost my key.|Tôi mất chìa khóa rồi.
 kid|n=đứa trẻ|v=đùa|Are you kidding me?|Bạn đùa tôi à?
 kind|n=loại|a=tốt bụng|What kind of music do you like?|Bạn thích loại nhạc nào?
 king|n=nhà vua|The king lives in a palace.|Nhà vua sống trong cung điện.
@@ -456,7 +456,7 @@ own|a=của riêng mình|v=sở hữu|I have my own room.|Tôi có phòng riêng
 owner|n=chủ sở hữu|Who is the owner of this car?|Chủ xe này là ai?
 page|n=trang|Turn to page ten.|Lật đến trang mười.
 paint|v=vẽ; sơn|n=sơn|We painted the wall white.|Chúng tôi sơn tường màu trắng.
-painting|n=bức tranh; hội hoạ|This painting is beautiful.|Bức tranh này đẹp.
+painting|n=bức tranh; hội họa|This painting is beautiful.|Bức tranh này đẹp.
 pair|n=đôi, cặp|I bought a pair of shoes.|Tôi mua một đôi giày.
 palace|n=cung điện|The palace is open to visitors.|Cung điện mở cửa cho khách.
 pants|n=quần dài (Mỹ); quần lót (Anh)|These pants are too tight.|Quần này chật quá.
@@ -469,7 +469,7 @@ partner|n=bạn đời; đối tác; bạn cặp|Work with your partner.|Làm vi
 party|n=bữa tiệc; đảng|We're having a party.|Chúng tôi đang mở tiệc.
 past|a=đã qua|n=quá khứ|r=ngang qua|In the past, life was hard.|Ngày xưa cuộc sống khó khăn.
 pay|v=trả tiền|n=tiền lương|Can I pay now?|Tôi trả tiền luôn được không?
-peace|n=hoà bình; sự yên tĩnh|We want peace.|Chúng ta muốn hoà bình.
+peace|n=hòa bình; sự yên tĩnh|We want peace.|Chúng ta muốn hòa bình.
 pen|n=bút mực|Can I use your pen?|Cho mình mượn bút.
 pencil|n=bút chì|Write in pencil.|Viết bằng bút chì.
 people|n=mọi người; dân tộc|Many people came.|Nhiều người đã đến.
@@ -494,7 +494,7 @@ play|v=chơi; đóng vai; phát (nhạc)|n=vở kịch|The kids are playing.|B�
 player|n=người chơi, cầu thủ; máy phát|He is a good player.|Anh ấy là cầu thủ giỏi.
 please|r=làm ơn, xin mời|v=làm hài lòng|Sit down, please.|Mời ngồi.
 pleasure|n=niềm vui thích|It's a pleasure to meet you.|Rất hân hạnh được gặp bạn.
-pocket|n=túi quần, túi áo|The key is in my pocket.|Chìa khoá ở trong túi tôi.
+pocket|n=túi quần, túi áo|The key is in my pocket.|Chìa khóa ở trong túi tôi.
 point|n=điểm; ý chính|v=chỉ|That's a good point.|Ý đó hay.
 pollution|n=sự ô nhiễm|Air pollution is a big problem.|Ô nhiễm không khí là vấn đề lớn.
 pool|n=bể bơi; vũng nước|Let's swim in the pool.|Xuống bể bơi đi.
@@ -503,7 +503,7 @@ pop|n=nhạc pop|v=nổ bốp; ghé qua|I like pop music.|Tôi thích nhạc pop
 post|n=bài đăng; bưu điện; cột|v=đăng bài; gửi thư|I posted a photo.|Tôi đăng một tấm ảnh.
 poster|n=áp phích, tờ quảng cáo|She put up a poster.|Cô ấy dán một tấm áp phích.
 potato|n=khoai tây|I'd like some mashed potatoes.|Tôi muốn ít khoai tây nghiền.
-practice|n=sự luyện tập; thực hành|Practice makes perfect.|Có công mài sắt, có ngày nên kim.
+practice|n=sự luyện tập; thực hành|v=luyện tập|Practice makes perfect.|Có công mài sắt, có ngày nên kim.
 pray|v=cầu nguyện, cầu mong|They pray for good weather.|Họ cầu mong thời tiết đẹp.
 present|n=món quà; hiện tại|a=có mặt; hiện nay|v=trình bày|She gave me a present.|Cô ấy tặng tôi một món quà.
 pretty|a=xinh, đẹp|r=khá|That's pretty good.|Khá đấy.
@@ -549,7 +549,7 @@ rule|n=quy tắc, nội quy|v=cai trị|Follow the rules.|Tuân thủ nội quy.
 ruler|n=thước kẻ; người cai trị|Use a ruler to draw lines.|Dùng thước để kẻ.
 run|v=chạy; điều hành|n=cuộc chạy|I run every morning.|Sáng nào tôi cũng chạy bộ.
 sad|a=buồn|Why are you sad?|Sao bạn buồn?
-sailor|n=thuỷ thủ|The sailor has been to many ports.|Người thuỷ thủ đã đến nhiều bến cảng.
+sailor|n=thủy thủ|The sailor has been to many ports.|Người thủy thủ đã đến nhiều bến cảng.
 salad|n=món rau trộn|I'll have a salad.|Tôi ăn xa lát.
 sale|n=việc bán; đợt giảm giá|The shoes are on sale.|Giày đang giảm giá.
 sandwich|n=bánh mì kẹp|I made a sandwich for lunch.|Tôi làm bánh mì kẹp cho bữa trưa.
@@ -572,7 +572,7 @@ shake|v=lắc, rung|n=sự rung lắc|Shake the bottle.|Lắc chai đi.
 share|v=chia sẻ; chia|n=phần; cổ phần|Can we share the cake?|Mình chia bánh nhé?
 sheep|n=con cừu|The sheep are on the hill.|Đàn cừu ở trên đồi.
 shelf|n=cái kệ, giá|Put it on the top shelf.|Để lên kệ trên cùng.
-ship|n=tàu thuỷ|v=vận chuyển|The ship leaves at noon.|Tàu rời bến lúc trưa.
+ship|n=tàu thủy|v=vận chuyển|The ship leaves at noon.|Tàu rời bến lúc trưa.
 shirt|n=áo sơ mi|He wears a white shirt.|Anh ấy mặc sơ mi trắng.
 shoe|n=chiếc giày|Take off your shoes.|Cởi giày ra.
 shop|n=cửa hàng|v=mua sắm|The shop opens at nine.|Cửa hàng mở lúc chín giờ.
@@ -596,7 +596,7 @@ skill|n=kỹ năng|Cooking is a useful skill.|Nấu ăn là kỹ năng hữu íc
 skirt|n=chân váy|She wore a long skirt.|Cô ấy mặc chân váy dài.
 sky|n=bầu trời|The sky is clear.|Trời quang.
 sleep|v=ngủ|n=giấc ngủ|Did you sleep well?|Bạn ngủ ngon không?
-slow|a=chậm|r=chậm|The bus is slow.|Xe buýt chậm.
+slow|a=chậm|r=chậm|v=chậm lại, làm chậm|The bus is slow.|Xe buýt chậm.
 small|a=nhỏ, bé|It's a small town.|Đó là một thị trấn nhỏ.
 smart|a=thông minh; bảnh bao|She is very smart.|Cô ấy rất thông minh.
 smell|n=mùi|v=ngửi; có mùi|It smells good.|Thơm quá.
@@ -636,7 +636,7 @@ story|n=câu chuyện; tầng (Mỹ)|Tell me a story.|Kể chuyện cho tôi ngh
 straight|a=thẳng|r=thẳng|Go straight ahead.|Đi thẳng.
 street|n=đường phố|I live on this street.|Tôi sống ở phố này.
 strict|a=nghiêm khắc|Our teacher is strict.|Thầy tôi nghiêm khắc.
-strong|a=khoẻ, mạnh; đậm (cà phê)|He is very strong.|Anh ấy rất khoẻ.
+strong|a=khỏe, mạnh; đậm (cà phê)|He is very strong.|Anh ấy rất khỏe.
 student|n=sinh viên, học sinh|I'm a university student.|Tôi là sinh viên đại học.
 study|v=học, nghiên cứu|n=việc học; nghiên cứu|I study English.|Tôi học tiếng Anh.
 subject|n=môn học; chủ đề|My favourite subject is math.|Môn tôi thích nhất là toán.
@@ -663,7 +663,7 @@ tea|n=trà, chè|Would you like some tea?|Bạn uống trà không?
 teacher|n=giáo viên, thầy cô|My teacher is very kind.|Cô giáo tôi rất hiền.
 team|n=đội, nhóm|v=lập nhóm|He is on our team.|Anh ấy ở đội chúng tôi.
 technology|n=công nghệ|Technology changes fast.|Công nghệ thay đổi nhanh.
-telephone|n=điện thoại|The telephone is ringing.|Điện thoại đang reo.
+telephone|n=điện thoại|v=gọi điện thoại|The telephone is ringing.|Điện thoại đang reo.
 television|n=ti vi, truyền hình|We watch television at night.|Tối chúng tôi xem ti vi.
 tell|v=kể, bảo, nói cho|Tell me the truth.|Nói thật cho tôi đi.
 temple|n=đền, chùa; thái dương|We visited an old temple.|Chúng tôi thăm một ngôi đền cổ.
@@ -691,10 +691,10 @@ tooth|n=cái răng|My tooth hurts.|Tôi đau răng.
 top|n=đỉnh, phần trên cùng|a=trên cùng; hàng đầu|We reached the top.|Chúng tôi lên đến đỉnh.
 touch|v=chạm, sờ|n=sự đụng chạm; liên lạc|Don't touch that!|Đừng sờ vào đó!
 towel|n=khăn tắm, khăn lau|Can I have a clean towel?|Cho tôi cái khăn sạch.
-tower|n=toà tháp|We climbed the tower.|Chúng tôi leo lên tháp.
+tower|n=tòa tháp|We climbed the tower.|Chúng tôi leo lên tháp.
 town|n=thị trấn, thị xã|I grew up in a small town.|Tôi lớn lên ở một thị trấn nhỏ.
 toy|n=đồ chơi|The child broke his toy.|Đứa bé làm hỏng đồ chơi.
-train|n=tàu hoả|v=đào tạo, huấn luyện|I go by train.|Tôi đi bằng tàu hoả.
+train|n=tàu hỏa|v=đào tạo, huấn luyện|I go by train.|Tôi đi bằng tàu hỏa.
 travel|v=đi lại, du lịch|n=việc du lịch|I love to travel.|Tôi thích đi du lịch.
 tree|n=cái cây|We sat under a tree.|Chúng tôi ngồi dưới gốc cây.
 trip|n=chuyến đi|v=vấp ngã|Have a nice trip!|Đi vui nhé!
@@ -707,7 +707,7 @@ Tuesday|n=thứ Ba|See you on Tuesday.|Thứ Ba gặp nhé.
 turkey|n=gà tây|They eat turkey at Christmas.|Giáng sinh họ ăn gà tây.
 turn|v=rẽ, quay; trở nên|n=lượt|It's your turn.|Đến lượt bạn.
 type|n=loại|v=gõ phím|What type of phone is it?|Đó là loại điện thoại nào?
-ugly|a=xấu xí|What an ugly building!|Toà nhà xấu quá!
+ugly|a=xấu xí|What an ugly building!|Tòa nhà xấu quá!
 umbrella|n=cái ô, cái dù|Don't forget your umbrella.|Đừng quên ô.
 uncle|n=chú, bác trai, cậu, dượng|My uncle is a driver.|Chú tôi là tài xế.
 underline|v=gạch chân|Underline the new words.|Gạch chân từ mới.
@@ -739,7 +739,7 @@ Wednesday|n=thứ Tư|I'm busy on Wednesday.|Thứ Tư tôi bận.
 week|n=tuần|I'll see you next week.|Tuần sau gặp.
 weekend|n=cuối tuần|What do you do at weekends?|Cuối tuần bạn làm gì?
 welcome|v=chào đón|a=được hoan nghênh|You're welcome.|Không có gì.
-well|r=tốt, giỏi|a=khoẻ|n=cái giếng|You speak English well.|Bạn nói tiếng Anh giỏi.
+well|r=tốt, giỏi|a=khỏe|n=cái giếng|You speak English well.|Bạn nói tiếng Anh giỏi.
 wheel|n=bánh xe|The car has four wheels.|Ô tô có bốn bánh.
 white|a=trắng|n=màu trắng|She wears a white dress.|Cô ấy mặc váy trắng.
 wife|n=vợ|His wife is a doctor.|Vợ anh ấy là bác sĩ.
@@ -896,7 +896,7 @@ adjust|v=điều chỉnh; thích nghi|Adjust the screen brightness.|Chỉnh đ�
 admire|v=khâm phục, ngưỡng mộ|I admire your courage.|Tôi khâm phục sự can đảm của bạn.
 admit|v=thừa nhận; cho vào|He admitted his mistake.|Anh ấy thừa nhận lỗi.
 adult|n=người lớn|a=trưởng thành|Adults pay full price.|Người lớn trả giá đầy đủ.
-advanced|a=nâng cao; tiên tiến|This is an advanced course.|Đây là khoá nâng cao.
+advanced|a=nâng cao; tiên tiến|This is an advanced course.|Đây là khóa nâng cao.
 advantage|n=lợi thế, ưu điểm|Speaking English is an advantage.|Biết tiếng Anh là một lợi thế.
 adventure|n=cuộc phiêu lưu|The trip was a real adventure.|Chuyến đi đúng là một cuộc phiêu lưu.
 advertisement|n=quảng cáo (mẩu)|I saw an advertisement online.|Tôi thấy một quảng cáo trên mạng.
@@ -932,7 +932,7 @@ anywhere|r=bất cứ đâu|I can't find it anywhere.|Tôi không tìm thấy n�
 apart|r=cách nhau; tách ra|The two shops are far apart.|Hai cửa hàng cách xa nhau.
 apartment|n=căn hộ|I rent a small apartment.|Tôi thuê một căn hộ nhỏ.
 apologize|v=xin lỗi|I apologize for being late.|Tôi xin lỗi vì đến muộn.
-apparently|r=hình như, có vẻ như|Apparently, the class is cancelled.|Hình như lớp bị huỷ rồi.
+apparently|r=hình như, có vẻ như|Apparently, the class is cancelled.|Hình như lớp bị hủy rồi.
 appear|v=xuất hiện; có vẻ|A message appeared on the screen.|Một tin nhắn hiện trên màn hình.
 appearance|n=ngoại hình, vẻ ngoài; sự xuất hiện|Don't judge by appearance.|Đừng đánh giá qua vẻ ngoài.
 apply|v=nộp đơn, xin; áp dụng|I applied for a job.|Tôi đã nộp đơn xin việc.
@@ -995,7 +995,7 @@ belong|v=thuộc về|This bag belongs to me.|Cái túi này là của tôi.
 belt|n=thắt lưng; dây đai|Fasten your seat belt.|Thắt dây an toàn đi.
 bench|n=ghế dài|We sat on a bench.|Chúng tôi ngồi trên ghế dài.
 bend|v=cúi; uốn cong|n=khúc cua|Bend your knees.|Gập đầu gối lại.
-bill|n=hoá đơn; tờ tiền; dự luật|Can I have the bill, please?|Cho tôi xin hoá đơn.
+bill|n=hóa đơn; tờ tiền; dự luật|Can I have the bill, please?|Cho tôi xin hóa đơn.
 bit|n=một chút; mẩu; bit (tin học)|I'm a bit tired.|Tôi hơi mệt.
 bite|v=cắn|n=vết cắn; miếng cắn|Does your dog bite?|Chó nhà bạn có cắn không?
 blackboard|n=bảng đen|Look at the blackboard.|Nhìn lên bảng.
@@ -1062,7 +1062,7 @@ cheap|a=rẻ|r=rẻ|This shop is cheap.|Cửa hàng này rẻ.
 cheek|n=má|She kissed me on the cheek.|Cô ấy hôn lên má tôi.
 cheer|v=cổ vũ, reo hò|n=tiếng reo hò|The fans cheered loudly.|Người hâm mộ reo hò to.
 chef|n=đầu bếp|He is a chef at a hotel.|Anh ấy là đầu bếp khách sạn.
-chemical|a=thuộc hoá học|n=hoá chất|Be careful with chemicals.|Cẩn thận với hoá chất.
+chemical|a=thuộc hóa học|n=hóa chất|Be careful with chemicals.|Cẩn thận với hóa chất.
 cheque|n=tấm séc|Can I pay by cheque?|Tôi trả bằng séc được không?
 chess|n=cờ vua|Do you play chess?|Bạn biết chơi cờ vua không?
 chest|n=ngực; rương|He has a pain in his chest.|Anh ấy bị đau ngực.
@@ -1094,7 +1094,7 @@ comb|n=cái lược|v=chải (tóc)|I need a comb.|Tôi cần cái lược.
 comfortable|a=thoải mái|This chair is comfortable.|Ghế này ngồi thoải mái.
 comic|a=hài hước|n=truyện tranh; diễn viên hài|He reads comics.|Cậu ấy đọc truyện tranh.
 commitment|n=sự cam kết; trách nhiệm|This job needs commitment.|Công việc này cần sự tận tâm.
-committee|n=uỷ ban, ban|The committee meets on Monday.|Ban họp vào thứ Hai.
+committee|n=ủy ban, ban|The committee meets on Monday.|Ban họp vào thứ Hai.
 common|a=phổ biến; chung|It's a common mistake.|Đó là lỗi phổ biến.
 communicate|v=giao tiếp; truyền đạt|We communicate by email.|Chúng tôi liên lạc qua email.
 communication|n=sự giao tiếp; liên lạc|Good communication is important.|Giao tiếp tốt rất quan trọng.
@@ -1133,7 +1133,7 @@ count|v=đếm; được tính|n=số đếm|Count from one to ten.|Đếm từ 
 country|n=đất nước; vùng quê|Which country are you from?|Bạn đến từ nước nào?
 countryside|n=nông thôn, miền quê|I love the countryside.|Tôi thích miền quê.
 couple|n=cặp đôi; một vài|A couple lives next door.|Nhà bên có một cặp vợ chồng.
-court|n=toà án; sân (tennis…)|The case went to court.|Vụ việc được đưa ra toà.
+court|n=tòa án; sân (tennis…)|The case went to court.|Vụ việc được đưa ra tòa.
 crazy|a=điên rồ; say mê|That's a crazy idea.|Ý đó điên thật.
 create|v=tạo ra, sáng tạo|Create a new folder.|Tạo thư mục mới.
 creative|a=sáng tạo|She is very creative.|Cô ấy rất sáng tạo.
@@ -1154,7 +1154,7 @@ curry|n=món cà ri|I love chicken curry.|Tôi thích cà ri gà.
 curse|n=lời nguyền; câu chửi|v=chửi rủa|He cursed loudly.|Anh ta chửi to.
 custom|n=phong tục, tập quán|It's a local custom.|Đó là phong tục địa phương.
 customer|n=khách hàng|The customer is waiting.|Khách đang đợi.
-cycling|n=môn đạp xe|Cycling keeps me fit.|Đạp xe giúp tôi khoẻ.
+cycling|n=môn đạp xe|Cycling keeps me fit.|Đạp xe giúp tôi khỏe.
 daily|a=hằng ngày|r=hằng ngày|This is my daily routine.|Đây là thói quen hằng ngày của tôi.
 dam|n=con đập|The dam holds back the water.|Con đập giữ nước lại.
 dancer|n=vũ công|She is a professional dancer.|Cô ấy là vũ công chuyên nghiệp.
@@ -1162,7 +1162,7 @@ danger|n=sự nguy hiểm|You're in danger.|Bạn đang gặp nguy hiểm.
 dangerous|a=nguy hiểm|This road is dangerous.|Con đường này nguy hiểm.
 daylight|n=ánh sáng ban ngày|We travel in daylight.|Chúng tôi đi ban ngày.
 dead|a=chết; hết pin|r=hoàn toàn|My phone is dead.|Điện thoại tôi hết pin.
-deal|n=thoả thuận; món hời|v=giải quyết (deal with)|I'll deal with it.|Để tôi lo việc đó.
+deal|n=thỏa thuận; món hời|v=giải quyết (deal with)|I'll deal with it.|Để tôi lo việc đó.
 death|n=cái chết|He was sad about her death.|Anh ấy buồn vì bà mất.
 debate|n=cuộc tranh luận|v=tranh luận|We had a debate in class.|Lớp chúng tôi có buổi tranh luận.
 deep|a=sâu|r=sâu|The river is very deep.|Sông rất sâu.
@@ -1170,12 +1170,12 @@ deeply|r=sâu sắc|I'm deeply sorry.|Tôi vô cùng xin lỗi.
 degree|n=độ; bằng đại học; mức độ|She has a degree in IT.|Cô ấy có bằng công nghệ thông tin.
 delay|n=sự chậm trễ|v=hoãn, làm chậm|The flight was delayed.|Chuyến bay bị hoãn.
 dentist|n=nha sĩ|I'm going to the dentist.|Tôi đi nha sĩ.
-department store|n=cửa hàng bách hoá|I bought it at a department store.|Tôi mua ở cửa hàng bách hoá.
-depend|v=phụ thuộc, tuỳ|It depends on the weather.|Còn tuỳ thời tiết.
+department store|n=cửa hàng bách hóa|I bought it at a department store.|Tôi mua ở cửa hàng bách hóa.
+depend|v=phụ thuộc, tùy|It depends on the weather.|Còn tùy thời tiết.
 description|n=sự mô tả|Read the description first.|Đọc mô tả trước.
 desert|n=sa mạc|v=bỏ rơi|Camels live in the desert.|Lạc đà sống ở sa mạc.
 dessert|n=món tráng miệng|What's for dessert?|Tráng miệng món gì?
-destroy|v=phá huỷ|The fire destroyed the house.|Đám cháy phá huỷ ngôi nhà.
+destroy|v=phá hủy|The fire destroyed the house.|Đám cháy phá hủy ngôi nhà.
 detail|n=chi tiết|v=kể chi tiết|Tell me more details.|Kể thêm chi tiết đi.
 develop|v=phát triển|We develop web apps.|Chúng tôi phát triển ứng dụng web.
 diamond|n=kim cương; hình thoi|She has a diamond ring.|Cô ấy có nhẫn kim cương.
@@ -1210,7 +1210,7 @@ downtown|r=vào trung tâm thành phố|n=trung tâm thành phố|We went downto
 drawer|n=ngăn kéo|It's in the top drawer.|Nó ở ngăn kéo trên cùng.
 drawing|n=bức vẽ; việc vẽ|This is a nice drawing.|Bức vẽ này đẹp.
 drill|n=máy khoan; bài luyện tập|v=khoan|He drilled a hole in the wall.|Anh ấy khoan một lỗ trên tường.
-drug|n=thuốc; ma tuý|Doctors use this drug.|Bác sĩ dùng thuốc này.
+drug|n=thuốc; ma túy|Doctors use this drug.|Bác sĩ dùng thuốc này.
 drugstore|n=hiệu thuốc (Mỹ)|I got it at the drugstore.|Tôi mua ở hiệu thuốc.
 duck|n=con vịt|v=cúi nhanh, né|Duck! A ball is coming!|Cúi xuống! Bóng bay tới!
 dust|n=bụi|v=phủi bụi|There's dust on the shelf.|Trên kệ có bụi.
@@ -1295,7 +1295,7 @@ final|a=cuối cùng|n=trận chung kết; bài thi cuối kỳ|This is your fin
 finally|r=cuối cùng thì|We finally arrived.|Cuối cùng chúng tôi cũng đến.
 first name|n=tên (không gồm họ)|What's your first name?|Tên bạn là gì?
 fisherman|n=ngư dân|The fisherman caught a big fish.|Ngư dân bắt được con cá to.
-fit|v=vừa (cỡ); hợp|a=khoẻ mạnh; phù hợp|These jeans don't fit me.|Quần này tôi mặc không vừa.
+fit|v=vừa (cỡ); hợp|a=khỏe mạnh; phù hợp|These jeans don't fit me.|Quần này tôi mặc không vừa.
 fix|v=sửa; ấn định|n=cách sửa|Can you fix my laptop?|Sửa laptop cho tôi được không?
 flea|n=con bọ chét|The dog has fleas.|Con chó bị bọ chét.
 flight|n=chuyến bay|My flight is at nine.|Chuyến bay của tôi lúc chín giờ.
@@ -1363,15 +1363,15 @@ guard|n=người bảo vệ|v=canh giữ|A guard stands at the gate.|Một bảo
 gun|n=súng|The police have guns.|Cảnh sát có súng.
 half-price|a=nửa giá|r=với nửa giá|Tickets are half-price today.|Hôm nay vé giảm một nửa.
 ham|n=giăm bông|A ham sandwich, please.|Cho tôi bánh mì giăm bông.
-handbag|n=túi xách tay|Her keys are in her handbag.|Chìa khoá ở trong túi xách của cô ấy.
+handbag|n=túi xách tay|Her keys are in her handbag.|Chìa khóa ở trong túi xách của cô ấy.
 handicapped|a=khuyết tật|There are seats for handicapped people.|Có ghế cho người khuyết tật.
 handle|n=tay cầm|v=xử lý|I can handle it.|Tôi lo được.
 happily|r=một cách vui vẻ|They lived happily together.|Họ sống bên nhau hạnh phúc.
 happiness|n=niềm hạnh phúc|Money can't buy happiness.|Tiền không mua được hạnh phúc.
 hardly|r=hầu như không|I can hardly hear you.|Tôi hầu như không nghe thấy bạn.
 harm|n=sự tổn hại|v=làm hại|It won't do any harm.|Không hại gì đâu.
-harmful|a=có hại|Smoking is harmful to health.|Hút thuốc có hại cho sức khoẻ.
-harmony|n=sự hài hoà, hoà thuận|They live in harmony.|Họ sống hoà thuận.
+harmful|a=có hại|Smoking is harmful to health.|Hút thuốc có hại cho sức khỏe.
+harmony|n=sự hài hòa, hòa thuận|They live in harmony.|Họ sống hòa thuận.
 harvest|n=vụ thu hoạch|v=thu hoạch|The rice harvest is in June.|Vụ gặt vào tháng Sáu.
 hate|v=ghét|n=lòng căm ghét|I hate waiting.|Tôi ghét chờ đợi.
 headphone|n=tai nghe|I use headphones on the bus.|Tôi đeo tai nghe trên xe buýt.
@@ -1474,7 +1474,7 @@ liter|n=lít|Buy a liter of milk.|Mua một lít sữa.
 lively|a=sôi nổi, sống động|It's a lively street.|Đó là con phố nhộn nhịp.
 load|n=vật nặng, tải|v=chất hàng; tải (trang, dữ liệu)|The page takes long to load.|Trang tải lâu quá.
 local|a=địa phương|n=người địa phương|Try the local food.|Thử món địa phương đi.
-lock|v=khoá|n=ổ khoá|Lock the door.|Khoá cửa lại.
+lock|v=khóa|n=ổ khóa|Lock the door.|Khóa cửa lại.
 logical|a=hợp lý, lô-gic|That sounds logical.|Nghe hợp lý.
 loose|a=lỏng, rộng|This shirt is too loose.|Áo này rộng quá.
 lose|v=làm mất; thua|Don't lose your ticket.|Đừng làm mất vé.
@@ -1576,9 +1576,9 @@ orphan|n=trẻ mồ côi|The orphan lives with his aunt.|Đứa trẻ mồ côi 
 oven|n=lò nướng|Bake it in the oven.|Nướng trong lò.
 overseas|r=ở nước ngoài|a=ở nước ngoài|He works overseas.|Anh ấy làm việc ở nước ngoài.
 overweight|a=thừa cân|The dog is overweight.|Con chó bị béo phì.
-pacific|a=thuộc Thái Bình Dương; ôn hoà|The Pacific Ocean is huge.|Thái Bình Dương rất rộng.
+pacific|a=thuộc Thái Bình Dương; ôn hòa|The Pacific Ocean is huge.|Thái Bình Dương rất rộng.
 pack|v=đóng gói, xếp đồ|n=gói; bầy|I need to pack my bag.|Tôi phải xếp đồ.
-painter|n=hoạ sĩ; thợ sơn|He is a famous painter.|Ông ấy là hoạ sĩ nổi tiếng.
+painter|n=họa sĩ; thợ sơn|He is a famous painter.|Ông ấy là họa sĩ nổi tiếng.
 pal|n=bạn (thân mật)|He's my old pal.|Cậu ấy là bạn nối khố của tôi.
 pan|n=cái chảo, xoong|Heat the pan.|Làm nóng chảo.
 panic|n=sự hoảng loạn|v=hoảng loạn|Don't panic.|Đừng hoảng.
@@ -1695,7 +1695,7 @@ raw|a=sống (chưa nấu); thô|I don't eat raw fish.|Tôi không ăn cá sốn
 ray|n=tia|A ray of sunlight came in.|Một tia nắng rọi vào.
 reach|v=đến nơi; với tới; đạt|n=tầm với|We reached Hue at noon.|Trưa chúng tôi đến Huế.
 realize|v=nhận ra; thực hiện (ước mơ)|I didn't realize it was late.|Tôi không nhận ra đã muộn.
-receipt|n=biên lai, hoá đơn|Keep your receipt.|Giữ biên lai nhé.
+receipt|n=biên lai, hóa đơn|Keep your receipt.|Giữ biên lai nhé.
 receive|v=nhận được|Did you receive my email?|Bạn nhận được email chưa?
 recent|a=gần đây|This is a recent photo.|Đây là ảnh mới chụp.
 recently|r=gần đây|I recently moved here.|Gần đây tôi chuyển đến đây.
@@ -1765,7 +1765,7 @@ scale|n=quy mô; cái cân; thang đo|v=leo; co giãn quy mô|On a scale of one 
 scarf|n=khăn quàng cổ|Wear a scarf.|Quàng khăn vào.
 scene|n=cảnh; hiện trường|I love the last scene.|Tôi thích cảnh cuối.
 scenery|n=phong cảnh|The scenery was beautiful.|Phong cảnh rất đẹp.
-schedule|n=lịch trình, thời khoá biểu|v=lên lịch|What's your schedule today?|Lịch hôm nay của bạn thế nào?
+schedule|n=lịch trình, thời khóa biểu|v=lên lịch|What's your schedule today?|Lịch hôm nay của bạn thế nào?
 scientific|a=thuộc khoa học|This is scientific research.|Đây là nghiên cứu khoa học.
 scissors|n=cái kéo|Can I borrow the scissors?|Cho mượn cái kéo.
 scream|v=hét lên|n=tiếng hét|She screamed with fear.|Cô ấy hét lên vì sợ.
@@ -1793,7 +1793,7 @@ shadow|n=cái bóng|I saw a shadow.|Tôi thấy một cái bóng.
 shampoo|n=dầu gội|v=gội đầu|I need new shampoo.|Tôi cần chai dầu gội mới.
 shape|n=hình dạng; vóc dáng|v=định hình|What shape is it?|Nó hình gì?
 shell|n=vỏ sò, vỏ trứng|v=bóc vỏ|We collected shells.|Chúng tôi nhặt vỏ sò.
-shine|v=chiếu sáng, toả sáng|n=độ bóng|The sun is shining.|Trời đang nắng.
+shine|v=chiếu sáng, tỏa sáng|n=độ bóng|The sun is shining.|Trời đang nắng.
 shock|n=cú sốc|v=làm sốc|The news shocked me.|Tin đó làm tôi sốc.
 shoot|v=bắn; sút; quay phim|n=chồi non; buổi chụp|He shot and scored.|Anh ấy sút và ghi bàn.
 shore|n=bờ biển, bờ hồ|We swam to the shore.|Chúng tôi bơi vào bờ.
@@ -1850,7 +1850,7 @@ speaker|n=người nói; loa|Turn up the speaker.|Vặn loa to lên.
 specific|a=cụ thể; riêng biệt|Can you be more specific?|Nói cụ thể hơn được không?
 speed|n=tốc độ|v=tăng tốc|The internet speed is slow.|Mạng chậm.
 spill|v=làm đổ|n=vết đổ|I spilled my coffee.|Tôi làm đổ cà phê.
-splash|v=té nước, bắn tung toé|n=tiếng bõm|The kids splashed in the pool.|Bọn trẻ té nước trong bể.
+splash|v=té nước, bắn tung tóe|n=tiếng bõm|The kids splashed in the pool.|Bọn trẻ té nước trong bể.
 split|v=chia, tách|n=vết nứt; sự chia rẽ|Let's split the bill.|Mình chia tiền nhé.
 spoon|n=cái thìa, muỗng|I need a spoon.|Tôi cần cái thìa.
 spread|v=lan ra; phết|n=sự lan truyền|The news spread quickly.|Tin lan nhanh.
@@ -1902,7 +1902,7 @@ sweat|n=mồ hôi|v=đổ mồ hôi|I sweat a lot.|Tôi ra nhiều mồ hôi.
 sweater|n=áo len|Put on a sweater.|Mặc áo len vào.
 sweetheart|n=người yêu; cưng|Good night, sweetheart.|Ngủ ngon nhé cưng.
 swimsuit|n=đồ bơi (nữ)|She bought a swimsuit.|Cô ấy mua đồ bơi.
-symbol|n=biểu tượng, ký hiệu|The dove is a symbol of peace.|Bồ câu là biểu tượng hoà bình.
+symbol|n=biểu tượng, ký hiệu|The dove is a symbol of peace.|Bồ câu là biểu tượng hòa bình.
 symphony|n=bản giao hưởng|We listened to a symphony.|Chúng tôi nghe một bản giao hưởng.
 system|n=hệ thống|The system is down.|Hệ thống bị sập.
 talent|n=tài năng|She has a talent for music.|Cô ấy có năng khiếu âm nhạc.
@@ -1925,10 +1925,10 @@ thirsty|a=khát|I'm thirsty.|Tôi khát.
 thought|n=ý nghĩ, suy nghĩ|What are your thoughts?|Bạn nghĩ sao?
 thunderstorm|n=cơn dông có sấm sét|There was a thunderstorm.|Trời nổi dông.
 tidy|a=gọn gàng|v=dọn dẹp|Keep your desk tidy.|Giữ bàn gọn gàng.
-tie|n=cà vạt; mối quan hệ|v=buộc, thắt; hoà|He wears a tie.|Anh ấy đeo cà vạt.
+tie|n=cà vạt; mối quan hệ|v=buộc, thắt; hòa|He wears a tie.|Anh ấy đeo cà vạt.
 tights|n=quần tất|She wore black tights.|Cô ấy mặc quần tất đen.
 till|n=quầy thu tiền|Pay at the till.|Trả tiền ở quầy.
-timetable|n=thời khoá biểu, lịch trình|Check the timetable.|Xem thời khoá biểu.
+timetable|n=thời khóa biểu, lịch trình|Check the timetable.|Xem thời khóa biểu.
 tip|n=mẹo; tiền boa; đầu nhọn|v=cho tiền boa|Here's a useful tip.|Có một mẹo hay này.
 title|n=tiêu đề; chức danh|v=đặt tên|What's the title of the book?|Cuốn sách tên gì?
 toast|n=bánh mì nướng; lời chúc rượu|v=nướng; nâng cốc chúc|I had toast and jam.|Tôi ăn bánh mì nướng với mứt.
@@ -1996,7 +1996,7 @@ wander|v=đi lang thang|We wandered around the old town.|Chúng tôi lang thang 
 washing-up|n=việc rửa chén|I'll do the washing-up.|Để tôi rửa chén.
 wave|n=sóng|v=vẫy tay|She waved goodbye.|Cô ấy vẫy tay chào.
 weak|a=yếu|The signal is weak.|Sóng yếu.
-wealth|n=của cải, sự giàu có|Health is better than wealth.|Sức khoẻ quý hơn của cải.
+wealth|n=của cải, sự giàu có|Health is better than wealth.|Sức khỏe quý hơn của cải.
 web|n=mạng web; mạng nhện|I found it on the web.|Tôi tìm thấy trên mạng.
 wedding|n=đám cưới|We're going to a wedding.|Chúng tôi đi đám cưới.
 weekday|n=ngày trong tuần|I work on weekdays.|Tôi làm ngày thường.
@@ -2032,7 +2032,7 @@ youth|n=tuổi trẻ; thanh niên|He spent his youth in Hue.|Ông ấy trải qu
 zone|n=khu vực, vùng|This is a no-smoking zone.|Đây là khu cấm hút thuốc.
 # Cấp A còn lại
 clothes|n=quần áo|I need some new clothes.|Tôi cần quần áo mới.
-hope|v=hy vọng|n=niềm hy vọng|I hope you're well.|Mong bạn vẫn khoẻ.
+hope|v=hy vọng|n=niềm hy vọng|I hope you're well.|Mong bạn vẫn khỏe.
 afraid|a=sợ, e sợ|I'm afraid of the dark.|Tôi sợ bóng tối.
 careful|a=cẩn thận|Be careful with that glass.|Cẩn thận cái ly đó.
 surprise|n=sự bất ngờ|v=làm ngạc nhiên|What a nice surprise!|Thật là bất ngờ thú vị!
@@ -2043,7 +2043,7 @@ food|n=thức ăn, đồ ăn|The food here is great.|Đồ ăn ở đây ngon l�
 banana|n=quả chuối|I eat a banana every morning.|Sáng nào tôi cũng ăn một quả chuối.
 not|r=không|I'm not sure.|Tôi không chắc.
 know|v=biết; quen biết|I don't know her name.|Tôi không biết tên cô ấy.
-there|r=ở đó, đằng kia|The keys are over there.|Chìa khoá ở đằng kia.
+there|r=ở đó, đằng kia|The keys are over there.|Chìa khóa ở đằng kia.
 here|r=ở đây|Come here, please.|Lại đây giúp nhé.
 go|v=đi|n=lượt, lần thử|Let's go home.|Mình về nhà thôi.
 come|v=đến, tới|Come with me.|Đi với tôi.
@@ -2056,7 +2056,7 @@ need|v=cần|n=nhu cầu|I need your help.|Tôi cần bạn giúp.
 never|r=không bao giờ|I never drink coffee at night.|Tôi không bao giờ uống cà phê buổi tối.
 thank|v=cảm ơn|Thank you for your help.|Cảm ơn bạn đã giúp.
 help|v=giúp đỡ|n=sự giúp đỡ|Can you help me?|Bạn giúp tôi được không?
-find|v=tìm thấy; nhận thấy|I can't find my keys.|Tôi không tìm thấy chìa khoá.
+find|v=tìm thấy; nhận thấy|I can't find my keys.|Tôi không tìm thấy chìa khóa.
 day|n=ngày|Have a good day!|Chúc một ngày tốt lành!
 again|r=lại, lần nữa|Can you say that again?|Bạn nói lại được không?
 away|r=đi xa, cách xa|The school is two kilometers away.|Trường cách đây hai cây số.
@@ -2146,7 +2146,7 @@ age|n=tuổi; thời đại|She started school at the age of six.|Cô ấy đi h
 birthday|n=sinh nhật|Happy birthday!|Chúc mừng sinh nhật!
 group|n=nhóm|v=chia nhóm|Work in groups of four.|Làm theo nhóm bốn người.
 guest|n=khách|We have guests tonight.|Tối nay nhà có khách.
-forget|v=quên|Don't forget your keys.|Đừng quên chìa khoá.
+forget|v=quên|Don't forget your keys.|Đừng quên chìa khóa.
 answer|v=trả lời|n=câu trả lời; đáp án|Please answer the question.|Hãy trả lời câu hỏi.
 learn|v=học|I'm learning English.|Tôi đang học tiếng Anh.
 history|n=lịch sử|I like Vietnamese history.|Tôi thích lịch sử Việt Nam.
@@ -2168,13 +2168,13 @@ abandon|v=từ bỏ; bỏ rơi|n=sự phóng túng|They had to abandon the plan.
 slavery|n=chế độ nô lệ; cảnh nô lệ|Slavery was abolished long ago.|Chế độ nô lệ đã bị bãi bỏ từ lâu.
 notorious|a=khét tiếng, nổi tiếng xấu|The road is notorious for accidents.|Con đường đó khét tiếng nhiều tai nạn.
 mount|v=leo lên; gắn, lắp; tăng dần|n=núi (dùng trong tên riêng)|Pressure is mounting.|Áp lực đang tăng dần.
-flash|v=loé sáng; lướt qua|n=ánh chớp; đèn flash|A light flashed in the dark.|Một ánh đèn loé lên trong đêm.
+flash|v=lóe sáng; lướt qua|n=ánh chớp; đèn flash|A light flashed in the dark.|Một ánh đèn lóe lên trong đêm.
 mama|n=mẹ (cách gọi thân mật)|"Mama!" the baby cried.|"Mẹ ơi!" em bé khóc gọi.
 hesitation|n=sự do dự, ngập ngừng|She agreed without hesitation.|Cô ấy đồng ý không chút do dự.
 slob|n=người luộm thuộm, lôi thôi|Don't be such a slob.|Đừng luộm thuộm thế.
 armory|n=kho vũ khí|Weapons are kept in the armory.|Vũ khí được cất trong kho.
 gout|n=bệnh gút|He suffers from gout.|Ông ấy bị bệnh gút.
-robust|a=khoẻ mạnh, cường tráng; vững chắc|We need a robust system.|Chúng ta cần một hệ thống vững chắc.
+robust|a=khỏe mạnh, cường tráng; vững chắc|We need a robust system.|Chúng ta cần một hệ thống vững chắc.
 respite|n=khoảng nghỉ ngơi, lúc tạm lắng|The rain gave us a brief respite.|Cơn mưa cho chúng tôi nghỉ một lát.
 # Mục từ điển nguồn chỉ ghi "xem ..." hoặc "(như) ..." nên soạn tay
 suddenly|r=đột ngột, bỗng nhiên|Suddenly, the lights went out.|Bỗng nhiên đèn tắt.
@@ -2185,7 +2185,7 @@ awareness|n=nhận thức, sự hiểu biết|We want to raise awareness.|Chúng
 offense|n=sự xúc phạm; hành vi phạm tội|No offense.|Không có ý xúc phạm đâu.
 honorable|a=đáng kính, vẻ vang|He did the honorable thing.|Anh ấy đã làm một việc đáng kính.
 deliberately|r=cố ý, có chủ đích|He broke it deliberately.|Anh ta cố tình làm vỡ nó.
-potentially|r=có tiềm năng, có khả năng|This is potentially dangerous.|Việc này có thể nguy hiểm.
+potentially|r=có thể, có khả năng|This is potentially dangerous.|Việc này có thể nguy hiểm.
 urgently|r=khẩn cấp, gấp|We urgently need help.|Chúng tôi cần giúp đỡ gấp.
 patiently|r=một cách kiên nhẫn|She waited patiently.|Cô ấy kiên nhẫn chờ.
 endeavor|n=nỗ lực, sự cố gắng|v=cố gắng|I wish you well in your endeavors.|Chúc bạn thành công trong những việc bạn theo đuổi.
@@ -2252,7 +2252,7 @@ scared|a=sợ hãi|I'm scared of snakes.|Tôi sợ rắn.
 calm|a=bình tĩnh; yên ả|v=làm dịu, trấn an|Please stay calm.|Xin hãy bình tĩnh.
 # Cấp B1: từ mà từ điển nguồn không có ví dụ
 accessory|n=phụ kiện; đồ phụ tùng|This bag is a nice accessory.|Cái túi này là phụ kiện đẹp.
-accidentally|r=tình cờ, vô tình|I accidentally deleted the file.|Tôi lỡ tay xoá mất tệp.
+accidentally|r=tình cờ, vô tình|I accidentally deleted the file.|Tôi lỡ tay xóa mất tệp.
 accountant|n=kế toán|My aunt is an accountant.|Dì tôi là kế toán.
 actress|n=nữ diễn viên|She is a famous actress.|Cô ấy là nữ diễn viên nổi tiếng.
 ad|n=quảng cáo (nói tắt)|I skipped the ad.|Tôi bỏ qua quảng cáo.
@@ -2295,7 +2295,7 @@ beard|n=râu (ở cằm)|He is growing a beard.|Anh ấy đang để râu.
 beaver|n=con hải ly|Beavers build dams.|Hải ly xây đập.
 bilingual|a=song ngữ, dùng được hai thứ tiếng|She is bilingual in French and English.|Cô ấy nói được cả tiếng Pháp và tiếng Anh.
 bin|n=thùng rác; thùng chứa|Throw it in the bin.|Vứt vào thùng rác đi.
-biochemistry|n=hoá sinh|He studies biochemistry.|Anh ấy học hoá sinh.
+biochemistry|n=hóa sinh|He studies biochemistry.|Anh ấy học hóa sinh.
 biography|n=tiểu sử|I read a biography of Einstein.|Tôi đọc tiểu sử Einstein.
 bishop|n=giám mục; quân tượng (cờ vua)|The bishop led the service.|Đức giám mục chủ trì buổi lễ.
 boom|n=sự bùng nổ, phát triển nhanh; tiếng nổ ầm|v=bùng nổ|There is a boom in online shopping.|Mua sắm trực tuyến đang bùng nổ.
@@ -2310,7 +2310,7 @@ breakthrough|n=bước đột phá|Scientists made a major breakthrough.|Các nh
 brick|n=viên gạch|The house is made of brick.|Nhà xây bằng gạch.
 brightly|r=sáng chói; tươi vui|The sun was shining brightly.|Mặt trời chiếu sáng rực.
 broadcast|n=chương trình phát sóng|v=phát sóng|The match was broadcast live.|Trận đấu được truyền hình trực tiếp.
-broccoli|n=bông cải xanh|Broccoli is good for you.|Bông cải xanh tốt cho sức khoẻ.
+broccoli|n=bông cải xanh|Broccoli is good for you.|Bông cải xanh tốt cho sức khỏe.
 brotherhood|n=tình anh em; hội đoàn|There is a sense of brotherhood in the team.|Trong đội có tình anh em.
 buddy|n=bạn thân (thân mật)|He's my best buddy.|Cậu ấy là bạn chí cốt của tôi.
 builder|n=thợ xây, nhà thầu xây dựng|The builders finished the roof.|Thợ xây đã làm xong mái.
@@ -2335,7 +2335,7 @@ chaos|n=sự hỗn loạn|The room was in chaos.|Căn phòng hỗn loạn.
 chariot|n=xe ngựa chiến (thời cổ)|The king rode in a chariot.|Nhà vua đi trên xe ngựa chiến.
 chat show|n=chương trình trò chuyện (truyền hình)|She appeared on a chat show.|Cô ấy lên một chương trình trò chuyện.
 check-in|n=thủ tục đăng ký (khách sạn, chuyến bay)|Check-in opens two hours before the flight.|Quầy làm thủ tục mở trước giờ bay hai tiếng.
-chemist|n=nhà hoá học; dược sĩ (Anh)|I got it from the chemist's.|Tôi mua ở hiệu thuốc.
+chemist|n=nhà hóa học; dược sĩ (Anh)|I got it from the chemist's.|Tôi mua ở hiệu thuốc.
 chest of drawers|n=tủ ngăn kéo|The socks are in the chest of drawers.|Tất ở trong tủ ngăn kéo.
 chewing gum|n=kẹo cao su|No chewing gum in class.|Không nhai kẹo cao su trong lớp.
 choir|n=dàn hợp xướng|She sings in the school choir.|Cô ấy hát trong dàn hợp xướng trường.
@@ -2367,14 +2367,14 @@ cucumber|n=dưa chuột, dưa leo|Add some cucumber to the salad.|Cho thêm dưa
 curriculum|n=chương trình giảng dạy|Coding is part of the curriculum.|Lập trình nằm trong chương trình học.
 cushion|n=cái gối tựa, đệm|There are cushions on the sofa.|Trên sofa có mấy cái gối tựa.
 daisy|n=hoa cúc dại|The field is full of daisies.|Cánh đồng đầy hoa cúc dại.
-dazzle|v=làm loá mắt; làm choáng ngợp|The headlights dazzled me.|Đèn pha làm tôi loá mắt.
+dazzle|v=làm lóa mắt; làm choáng ngợp|The headlights dazzled me.|Đèn pha làm tôi lóa mắt.
 debris|n=mảnh vỡ, mảnh vụn|Debris was scattered on the road.|Mảnh vỡ vương vãi trên đường.
 defender|n=hậu vệ; người bảo vệ|He plays as a defender.|Anh ấy đá vị trí hậu vệ.
 definite article|n=mạo từ xác định|"The" is the definite article.|"The" là mạo từ xác định.
 definitely|r=chắc chắn, nhất định|I'll definitely come.|Tôi nhất định sẽ đến.
 delighted|a=rất vui mừng|We're delighted to hear that.|Chúng tôi rất vui khi nghe vậy.
 deprive|v=tước đi, lấy mất|Noise deprived him of sleep.|Tiếng ồn làm anh ấy mất ngủ.
-destruction|n=sự phá huỷ, tàn phá|The storm caused great destruction.|Cơn bão tàn phá nặng nề.
+destruction|n=sự phá hủy, tàn phá|The storm caused great destruction.|Cơn bão tàn phá nặng nề.
 diagram|n=sơ đồ|This diagram shows the process.|Sơ đồ này thể hiện quy trình.
 dialog|n=cuộc đối thoại; hộp thoại (máy tính)|A dialog box appeared.|Một hộp thoại hiện ra.
 diaper|n=tã, bỉm|The baby needs a new diaper.|Em bé cần thay tã.
@@ -2400,7 +2400,7 @@ duty-free|a=miễn thuế|She bought perfume at the duty-free shop.|Cô ấy mua
 duvet|n=chăn bông (có vỏ bọc)|It's warm under the duvet.|Đắp chăn bông ấm lắm.
 dynasty|n=triều đại|The Nguyen dynasty built Hue.|Triều Nguyễn xây dựng Huế.
 earache|n=đau tai|The child has earache.|Đứa bé bị đau tai.
-ecological|a=thuộc sinh thái|The oil spill was an ecological disaster.|Vụ tràn dầu là thảm hoạ sinh thái.
+ecological|a=thuộc sinh thái|The oil spill was an ecological disaster.|Vụ tràn dầu là thảm họa sinh thái.
 economics|n=kinh tế học|She studies economics.|Cô ấy học kinh tế.
 ecosystem|n=hệ sinh thái|Coral reefs are fragile ecosystems.|Rạn san hô là hệ sinh thái mong manh.
 electron|n=hạt electron|An electron has a negative charge.|Electron mang điện tích âm.
@@ -2431,8 +2431,8 @@ fax|n=bản fax|v=gửi fax|Please fax me the form.|Gửi fax mẫu đơn cho t�
 ferry|n=phà|We took the ferry across the river.|Chúng tôi qua sông bằng phà.
 feverishly|r=một cách cuống cuồng|They worked feverishly to meet the deadline.|Họ làm cuống cuồng cho kịp hạn.
 filter|n=bộ lọc|v=lọc|Use the filter to sort the list.|Dùng bộ lọc để sắp danh sách.
-fire station|n=trạm cứu hoả|The fire station is around the corner.|Trạm cứu hoả ở ngay góc đường.
-firefighter|n=lính cứu hoả|Firefighters put out the fire.|Lính cứu hoả dập tắt đám cháy.
+fire station|n=trạm cứu hỏa|The fire station is around the corner.|Trạm cứu hỏa ở ngay góc đường.
+firefighter|n=lính cứu hỏa|Firefighters put out the fire.|Lính cứu hỏa dập tắt đám cháy.
 first floor|n=tầng hai (Anh), tức lầu một; tầng trệt (Mỹ)|The office is on the first floor.|Văn phòng ở lầu một.
 first lady|n=đệ nhất phu nhân|The first lady visited the school.|Đệ nhất phu nhân thăm trường.
 first-floor|a=thuộc tầng hai (Anh), tầng một (Mỹ)|They rent a first-floor flat.|Họ thuê căn hộ ở lầu một.
@@ -2461,14 +2461,14 @@ giggle|v=cười rúc rích|n=tiếng cười rúc rích|The girls couldn't stop
 ginger|n=củ gừng|a=(tóc) màu hung|Add some ginger to the soup.|Cho ít gừng vào canh.
 giraffe|n=hươu cao cổ|The giraffe has a very long neck.|Hươu cao cổ có cổ rất dài.
 glide|v=lướt nhẹ; bay lượn|The swan glided across the lake.|Thiên nga lướt trên mặt hồ.
-glint|n=tia sáng loé|v=loé sáng|I saw a glint of metal.|Tôi thấy ánh kim loại loé lên.
+glint|n=tia sáng lóe|v=lóe sáng|I saw a glint of metal.|Tôi thấy ánh kim loại lóe lên.
 goalkeeper|n=thủ môn|The goalkeeper saved the ball.|Thủ môn cản được bóng.
 goddess|n=nữ thần|Athena was a Greek goddess.|Athena là một nữ thần Hy Lạp.
 golfer|n=người chơi gôn|He is a professional golfer.|Anh ấy là tay gôn chuyên nghiệp.
 gorilla|n=khỉ đột|Gorillas live in African forests.|Khỉ đột sống trong rừng châu Phi.
 graceful|a=duyên dáng, uyển chuyển|Her movements are graceful.|Động tác của cô ấy uyển chuyển.
 graph|n=đồ thị|The graph shows our sales.|Đồ thị cho thấy doanh số.
-graphics|n=đồ hoạ|The game has great graphics.|Trò chơi có đồ hoạ rất đẹp.
+graphics|n=đồ họa|The game has great graphics.|Trò chơi có đồ họa rất đẹp.
 greenhouse|n=nhà kính|Tomatoes grow well in a greenhouse.|Cà chua mọc tốt trong nhà kính.
 groom|n=chú rể|v=chải chuốt (ngựa, chó)|The groom looked nervous.|Chú rể trông hồi hộp.
 ground floor|n=tầng trệt|The shop is on the ground floor.|Cửa hàng ở tầng trệt.
@@ -2652,7 +2652,7 @@ priest|n=linh mục, thầy tế|The priest blessed the couple.|Linh mục làm 
 primary school|n=trường tiểu học|My sister goes to primary school.|Em gái tôi học tiểu học.
 procrastination|n=thói trì hoãn|Procrastination is my worst habit.|Trì hoãn là tật xấu nhất của tôi.
 professor|n=giáo sư|The professor is giving a lecture.|Giáo sư đang giảng bài.
-prosperity|n=sự thịnh vượng|I wish you health and prosperity.|Chúc bạn sức khoẻ và thịnh vượng.
+prosperity|n=sự thịnh vượng|I wish you health and prosperity.|Chúc bạn sức khỏe và thịnh vượng.
 pub|n=quán rượu kiểu Anh|Let's meet at the pub.|Gặp nhau ở quán rượu nhé.
 public transport|n=giao thông công cộng|I use public transport.|Tôi đi phương tiện công cộng.
 publisher|n=nhà xuất bản|The publisher accepted her novel.|Nhà xuất bản nhận in tiểu thuyết của cô.
@@ -2698,7 +2698,7 @@ sculpture|n=tác phẩm điêu khắc; nghề điêu khắc|There is a sculpture
 seaweed|n=rong biển|We had seaweed soup.|Chúng tôi ăn canh rong biển.
 selfish|a=ích kỷ|Don't be so selfish.|Đừng ích kỷ thế.
 server|n=máy chủ; người phục vụ|The server is down.|Máy chủ bị sập.
-settlement|n=thoả thuận dàn xếp; khu định cư|They reached a settlement.|Họ đạt được thoả thuận.
+settlement|n=thỏa thuận dàn xếp; khu định cư|They reached a settlement.|Họ đạt được thỏa thuận.
 settler|n=người đến định cư|The first settlers arrived in 1800.|Những người định cư đầu tiên đến năm 1800.
 sheriff|n=cảnh sát trưởng hạt (Mỹ)|The sheriff arrested the man.|Cảnh sát trưởng bắt người đàn ông.
 shopper|n=người đi mua sắm|The street was full of shoppers.|Phố đầy người mua sắm.
@@ -2746,7 +2746,7 @@ thriller|n=truyện, phim giật gân|I'm reading a thriller.|Tôi đang đọc 
 thumb|n=ngón tay cái|I cut my thumb.|Tôi đứt ngón tay cái.
 tile|n=viên gạch lát, ngói|The floor has white tiles.|Sàn lát gạch trắng.
 tiring|a=gây mệt mỏi|It was a tiring day.|Đó là một ngày mệt nhọc.
-tobacco|n=thuốc lá (lá, sợi)|Tobacco is harmful to health.|Thuốc lá có hại cho sức khoẻ.
+tobacco|n=thuốc lá (lá, sợi)|Tobacco is harmful to health.|Thuốc lá có hại cho sức khỏe.
 toothpaste|n=kem đánh răng|We're out of toothpaste.|Hết kem đánh răng rồi.
 traffic jam|n=sự kẹt xe|I was stuck in a traffic jam.|Tôi bị kẹt xe.
 tragedy|n=bi kịch|The accident was a tragedy.|Vụ tai nạn là một bi kịch.
@@ -2785,7 +2785,7 @@ yoga|n=môn yoga|My mum does yoga every morning.|Sáng nào mẹ tôi cũng tậ
 gay|a=đồng tính; vui vẻ (nghĩa cũ)|Gay couples can marry there.|Ở đó các cặp đồng tính được kết hôn.
 queer|a=thuộc cộng đồng LGBTQ+; kỳ lạ (nghĩa cũ)|She studies queer history.|Cô ấy nghiên cứu lịch sử cộng đồng LGBTQ+.
 cripple|v=làm tê liệt; làm tàn phế|The strike crippled the city.|Cuộc đình công làm tê liệt thành phố.
-gypsy|n=người Di-gan (Roma); từ "gypsy" có thể bị coi là miệt thị|The Roma were often called gypsies.|Người Roma từng hay bị gọi là "gypsy".
+gypsy|n=người Di-gan (Roma)|The Roma were often called gypsies.|Người Roma từng hay bị gọi là "gypsy".
 # Cấp B2 (A–L): từ mà từ điển nguồn không có ví dụ
 abruptly|r=đột ngột, bất ngờ|The meeting ended abruptly.|Cuộc họp kết thúc đột ngột.
 absentee|n=người vắng mặt|There were three absentees today.|Hôm nay có ba người vắng.
@@ -2844,7 +2844,7 @@ bewilderment|n=sự hoang mang|He stared at me in bewilderment.|Anh ấy ngơ ng
 bikini|n=áo tắm hai mảnh|She wore a red bikini.|Cô ấy mặc bộ bikini đỏ.
 billion|n=tỷ (một nghìn triệu)|Over seven billion people live on earth.|Hơn bảy tỷ người sống trên trái đất.
 biological|a=thuộc sinh học|This is a biological process.|Đây là một quá trình sinh học.
-blindness|n=sự mù loà|The disease can cause blindness.|Bệnh này có thể gây mù.
+blindness|n=sự mù lòa|The disease can cause blindness.|Bệnh này có thể gây mù.
 bloodstream|n=dòng máu (trong cơ thể)|The drug enters the bloodstream quickly.|Thuốc vào máu rất nhanh.
 bomber|n=máy bay ném bom; kẻ đánh bom|The bomber flew over the city.|Máy bay ném bom bay qua thành phố.
 bombing|n=vụ đánh bom; việc ném bom|Many houses were lost in the bombing.|Nhiều nhà bị phá trong trận ném bom.
@@ -2875,7 +2875,7 @@ cardboard|n=bìa cứng, bìa các-tông|Put it in a cardboard box.|Bỏ vào th
 cardigan|n=áo len cài cúc|She put on a cardigan.|Cô ấy khoác áo len cài cúc.
 caring|a=chu đáo, biết quan tâm|He is a caring father.|Anh ấy là người cha chu đáo.
 catastrophic|a=thảm khốc|The flood had catastrophic effects.|Trận lũ gây hậu quả thảm khốc.
-cathedral|n=nhà thờ chính toà|We visited the old cathedral.|Chúng tôi thăm nhà thờ lớn cổ.
+cathedral|n=nhà thờ chính tòa|We visited the old cathedral.|Chúng tôi thăm nhà thờ lớn cổ.
 cellist|n=người chơi cello|She is a talented cellist.|Cô ấy là tay cello tài năng.
 cello|n=đàn cello|He plays the cello.|Anh ấy chơi đàn cello.
 cemetery|n=nghĩa trang|The old man is buried in this cemetery.|Ông cụ được chôn ở nghĩa trang này.
@@ -2884,7 +2884,7 @@ certification|n=việc cấp chứng nhận; chứng chỉ|I have a certificatio
 chaotic|a=hỗn loạn|The traffic was chaotic.|Giao thông hỗn loạn.
 checkpoint|n=trạm kiểm soát; mốc kiểm tra|We passed two checkpoints.|Chúng tôi qua hai trạm kiểm soát.
 cheeky|a=láu lỉnh, hỗn|He gave me a cheeky smile.|Thằng bé cười láu lỉnh.
-chemotherapy|n=hoá trị|She is having chemotherapy.|Cô ấy đang hoá trị.
+chemotherapy|n=hóa trị|She is having chemotherapy.|Cô ấy đang hóa trị.
 chimney|n=ống khói|Smoke rose from the chimney.|Khói bốc lên từ ống khói.
 circuitry|n=hệ thống mạch điện|Water damaged the circuitry.|Nước làm hỏng mạch điện.
 clam|n=con nghêu, con ngao|We ate steamed clams.|Chúng tôi ăn nghêu hấp.
@@ -2925,13 +2925,13 @@ courtesy|n=sự lịch sự, nhã nhặn|He had the courtesy to call.|Anh ấy l
 coward|n=kẻ nhát gan|Don't be a coward.|Đừng nhát thế.
 crab|n=con cua|We had crab soup.|Chúng tôi ăn canh cua.
 crater|n=miệng núi lửa; hố (bom, thiên thạch)|The moon is full of craters.|Mặt trăng đầy hố.
-crew|n=thuỷ thủ đoàn; đội làm việc|The film crew arrived early.|Đoàn làm phim đến sớm.
+crew|n=thủy thủ đoàn; đội làm việc|The film crew arrived early.|Đoàn làm phim đến sớm.
 crocodile|n=cá sấu|Crocodiles live in rivers.|Cá sấu sống ở sông.
 cruelty|n=sự tàn ác|The law bans cruelty to animals.|Luật cấm ngược đãi động vật.
 cube|n=hình lập phương; viên (đá)|Add two ice cubes.|Thêm hai viên đá.
 cubism|n=trường phái lập thể|Picasso helped create cubism.|Picasso góp phần tạo ra trường phái lập thể.
 cuff|n=cổ tay áo; gấu quần|He rolled up his cuffs.|Anh ấy xắn cổ tay áo.
-culturally|r=về mặt văn hoá|The city is culturally rich.|Thành phố giàu văn hoá.
+culturally|r=về mặt văn hóa|The city is culturally rich.|Thành phố giàu văn hóa.
 cursor|n=con trỏ (máy tính)|Move the cursor to the end.|Đưa con trỏ về cuối.
 cyberspace|n=không gian mạng|Stay safe in cyberspace.|Giữ an toàn trên không gian mạng.
 cyclist|n=người đi xe đạp|A cyclist was waiting at the light.|Một người đi xe đạp đang đợi đèn đỏ.
@@ -2946,7 +2946,7 @@ dedication|n=sự cống hiến, tận tâm|Her dedication is admirable.|Sự t�
 deduce|v=suy ra, luận ra|From the clues, we can deduce the answer.|Từ manh mối, ta suy ra đáp án.
 deduction|n=sự khấu trừ; phép suy luận|There is a tax deduction for this.|Khoản này được khấu trừ thuế.
 deforestation|n=nạn phá rừng|Deforestation causes floods.|Phá rừng gây lũ lụt.
-delegate|n=đại biểu|v=giao việc, uỷ quyền|A good leader knows how to delegate.|Người lãnh đạo giỏi biết giao việc.
+delegate|n=đại biểu|v=giao việc, ủy quyền|A good leader knows how to delegate.|Người lãnh đạo giỏi biết giao việc.
 delicately|r=khéo léo, tế nhị|She handled it delicately.|Cô ấy xử lý khéo léo.
 denim|n=vải bò, vải jean|He wore a denim jacket.|Anh ấy mặc áo khoác jean.
 densely|r=dày đặc|The city is densely populated.|Thành phố có mật độ dân cao.
@@ -2957,7 +2957,7 @@ detailed|a=chi tiết|Give me a detailed report.|Cho tôi báo cáo chi tiết.
 determiner|n=từ hạn định|"This" and "some" are determiners.|"This" và "some" là từ hạn định.
 developing|a=đang phát triển|Many developing countries need help.|Nhiều nước đang phát triển cần giúp đỡ.
 diarrhea|n=bệnh tiêu chảy|Dirty water can cause diarrhea.|Nước bẩn có thể gây tiêu chảy.
-digest|v=tiêu hoá; tiếp thu|n=bản tóm lược|It takes time to digest the news.|Cần thời gian để tiêu hoá tin này.
+digest|v=tiêu hóa; tiếp thu|n=bản tóm lược|It takes time to digest the news.|Cần thời gian để tiêu hóa tin này.
 dilemma|n=thế khó xử, tiến thoái lưỡng nan|I'm in a dilemma.|Tôi đang khó xử.
 diphtheria|n=bệnh bạch hầu|Children are vaccinated against diphtheria.|Trẻ em được tiêm phòng bạch hầu.
 diploma|n=bằng, chứng chỉ tốt nghiệp|She got her diploma in June.|Cô ấy nhận bằng vào tháng Sáu.
@@ -2999,7 +2999,7 @@ embassy|n=đại sứ quán|I went to the embassy for a visa.|Tôi đến đại
 employee|n=nhân viên|The company has 50 employees.|Công ty có 50 nhân viên.
 employer|n=người sử dụng lao động, chủ|My employer pays for training.|Công ty chủ quản trả tiền đào tạo.
 enduring|a=bền lâu|Their friendship is enduring.|Tình bạn của họ bền lâu.
-enroll|v=đăng ký học, ghi danh|I enrolled in a coding course.|Tôi đăng ký một khoá lập trình.
+enroll|v=đăng ký học, ghi danh|I enrolled in a coding course.|Tôi đăng ký một khóa lập trình.
 entrepreneur|n=doanh nhân khởi nghiệp|She is a young entrepreneur.|Cô ấy là doanh nhân trẻ.
 equation|n=phương trình|Solve the equation.|Giải phương trình.
 equity|n=sự công bằng; vốn chủ sở hữu|We want equity in education.|Chúng ta muốn công bằng trong giáo dục.
@@ -3009,7 +3009,7 @@ estimated|a=ước tính|The estimated cost is high.|Chi phí ước tính khá 
 eternally|r=mãi mãi|I'm eternally grateful.|Tôi biết ơn mãi mãi.
 ethic|n=đạo đức, chuẩn mực|He has a strong work ethic.|Anh ấy có tinh thần làm việc rất tốt.
 evacuation|n=sự sơ tán|The evacuation took two hours.|Việc sơ tán mất hai tiếng.
-evaluation|n=sự đánh giá|We did an evaluation of the course.|Chúng tôi đánh giá khoá học.
+evaluation|n=sự đánh giá|We did an evaluation of the course.|Chúng tôi đánh giá khóa học.
 examinee|n=thí sinh|Each examinee has a number.|Mỗi thí sinh có một số báo danh.
 excessive|a=quá mức|Excessive screen time is bad.|Dùng màn hình quá nhiều có hại.
 exclamation mark|n=dấu chấm than|Don't use too many exclamation marks.|Đừng dùng quá nhiều dấu chấm than.
@@ -3040,7 +3040,7 @@ forestry|n=lâm nghiệp|He studies forestry.|Anh ấy học lâm nghiệp.
 formerly|r=trước đây, từng là|He was formerly a teacher.|Trước đây ông ấy là giáo viên.
 fox|n=con cáo|A fox ran into the forest.|Một con cáo chạy vào rừng.
 fragrance|n=hương thơm|I love the fragrance of lotus.|Tôi thích hương sen.
-frantically|r=cuống cuồng|I searched frantically for my keys.|Tôi cuống cuồng tìm chìa khoá.
+frantically|r=cuống cuồng|I searched frantically for my keys.|Tôi cuống cuồng tìm chìa khóa.
 frigate|n=tàu hộ vệ, khinh hạm|The navy has three frigates.|Hải quân có ba tàu hộ vệ.
 fulfill|v=hoàn thành, thực hiện|She fulfilled her dream.|Cô ấy đã thực hiện được ước mơ.
 furore|n=sự phẫn nộ ầm ĩ; cơn sốt|The news caused a furore.|Tin đó gây xôn xao dữ dội.
@@ -3048,7 +3048,7 @@ gaiety|n=sự vui vẻ, rộn ràng|The streets were full of gaiety.|Phố phư�
 gangster|n=tên côn đồ, xã hội đen|The film is about gangsters.|Phim về dân xã hội đen.
 gardener|n=người làm vườn|The gardener waters the roses.|Người làm vườn tưới hoa hồng.
 gateway|n=cổng vào; cửa ngõ|Hai Phong is a gateway to the sea.|Hải Phòng là cửa ngõ ra biển.
-generalization|n=sự khái quát hoá|That's an unfair generalization.|Vơ đũa cả nắm như thế là không công bằng.
+generalization|n=sự khái quát hóa|That's an unfair generalization.|Vơ đũa cả nắm như thế là không công bằng.
 generously|r=hào phóng|They gave generously to charity.|Họ quyên góp hào phóng.
 genre|n=thể loại|What genre of music do you like?|Bạn thích thể loại nhạc nào?
 glacis|n=dốc thoải trước công sự|The fort has a wide glacis.|Pháo đài có một dốc thoải rộng.
@@ -3100,13 +3100,13 @@ hyphen|n=dấu gạch nối|"Well-known" has a hyphen.|"Well-known" có dấu g�
 iceman|n=người bán đá; nhà leo núi băng|The iceman delivered ice every morning.|Người bán đá giao đá mỗi sáng.
 icon|n=biểu tượng; thần tượng|Click the icon to open.|Nhấp biểu tượng để mở.
 idiot|n=đồ ngốc|Don't be an idiot.|Đừng ngốc thế.
-idolise|v=thần tượng hoá, tôn sùng|He idolises his father.|Cậu ấy thần tượng bố mình.
-illustration|n=hình minh hoạ; ví dụ minh hoạ|The book has nice illustrations.|Sách có hình minh hoạ đẹp.
+idolise|v=thần tượng hóa, tôn sùng|He idolises his father.|Cậu ấy thần tượng bố mình.
+illustration|n=hình minh họa; ví dụ minh họa|The book has nice illustrations.|Sách có hình minh họa đẹp.
 immigrant|n=người nhập cư|Many immigrants live in this city.|Nhiều người nhập cư sống ở thành phố này.
 immortality|n=sự bất tử|The king dreamed of immortality.|Nhà vua mơ được bất tử.
 impolite|a=bất lịch sự|It's impolite to interrupt.|Ngắt lời là bất lịch sự.
 impressionism|n=trường phái ấn tượng|Monet was a master of impressionism.|Monet là bậc thầy trường phái ấn tượng.
-impressionist|n=hoạ sĩ ấn tượng; người nhại giọng|She likes the impressionists.|Cô ấy thích các hoạ sĩ ấn tượng.
+impressionist|n=họa sĩ ấn tượng; người nhại giọng|She likes the impressionists.|Cô ấy thích các họa sĩ ấn tượng.
 indescribable|a=không tả xiết|The joy was indescribable.|Niềm vui không tả xiết.
 ineffective|a=không hiệu quả|The medicine was ineffective.|Thuốc không hiệu quả.
 inexperienced|a=thiếu kinh nghiệm|He is an inexperienced driver.|Anh ấy là tài xế non tay.
@@ -3140,7 +3140,7 @@ irresistible|a=không cưỡng lại được|The cake smells irresistible.|Mùi
 irresistibly|r=không cưỡng lại được|He was irresistibly drawn to her.|Anh ấy bị cô cuốn hút không cưỡng được.
 islander|n=người dân đảo|The islanders live by fishing.|Dân đảo sống bằng nghề cá.
 italicize|v=in nghiêng|Italicize the book title.|In nghiêng tên sách.
-jeopardize|v=gây nguy hại, đe doạ|Don't jeopardize your job.|Đừng làm nguy đến công việc.
+jeopardize|v=gây nguy hại, đe dọa|Don't jeopardize your job.|Đừng làm nguy đến công việc.
 jeweller|n=thợ kim hoàn, người bán trang sức|The jeweller repaired my ring.|Thợ kim hoàn sửa nhẫn cho tôi.
 journalism|n=nghề báo|She studies journalism.|Cô ấy học báo chí.
 judo|n=võ judo|He practises judo.|Anh ấy tập judo.
@@ -3149,7 +3149,7 @@ jury|n=bồi thẩm đoàn; ban giám khảo|The jury found him not guilty.|Bồ
 justify|v=biện minh, chứng minh là đúng; căn đều|You can't justify cheating.|Không thể biện minh cho gian lận.
 kangaroo|n=chuột túi|Kangaroos live in Australia.|Chuột túi sống ở Úc.
 karaoke|n=karaoke|We sang karaoke all night.|Chúng tôi hát karaoke cả đêm.
-kerosene|n=dầu hoả|The lamp burns kerosene.|Đèn đốt bằng dầu hoả.
+kerosene|n=dầu hỏa|The lamp burns kerosene.|Đèn đốt bằng dầu hỏa.
 knowingly|r=cố ý, biết rõ|He would never knowingly hurt anyone.|Anh ấy không bao giờ cố ý làm ai đau.
 known|a=được biết đến|He is a known expert.|Ông ấy là chuyên gia có tiếng.
 labourer|n=người lao động chân tay|He works as a farm labourer.|Anh ấy làm thuê ở nông trại.
@@ -3264,7 +3264,7 @@ ointment|n=thuốc mỡ|Put some ointment on the cut.|Bôi thuốc mỡ vào v�
 Olympiad|n=kỳ Olympic; cuộc thi Olympic học thuật|She won a medal at the Math Olympiad.|Em ấy đoạt huy chương Olympic Toán.
 opponent|n=đối thủ; người phản đối|Our opponents were very strong.|Đối thủ của chúng tôi rất mạnh.
 optimist|n=người lạc quan|I'm an optimist.|Tôi là người lạc quan.
-optional|a=không bắt buộc, tuỳ chọn|The last question is optional.|Câu cuối không bắt buộc.
+optional|a=không bắt buộc, tùy chọn|The last question is optional.|Câu cuối không bắt buộc.
 orator|n=nhà hùng biện|He was a great orator.|Ông ấy là nhà hùng biện đại tài.
 orchestral|a=thuộc dàn nhạc|I love orchestral music.|Tôi thích nhạc giao hưởng.
 orchid|n=hoa lan|She grows orchids.|Cô ấy trồng lan.
@@ -3319,7 +3319,7 @@ pentagon|n=hình ngũ giác; Lầu Năm Góc|Draw a pentagon.|Vẽ một hình n
 permanence|n=tính lâu dài, bền vững|Nothing has permanence.|Không gì là vĩnh viễn.
 perseverance|n=sự kiên trì|Success needs perseverance.|Thành công cần kiên trì.
 persistence|n=sự bền bỉ, kiên trì|Her persistence paid off.|Sự bền bỉ của cô ấy đã được đền đáp.
-personify|v=nhân cách hoá; là hiện thân của|She personifies kindness.|Cô ấy là hiện thân của lòng tốt.
+personify|v=nhân cách hóa; là hiện thân của|She personifies kindness.|Cô ấy là hiện thân của lòng tốt.
 personnel|n=nhân sự, nhân viên|Only authorised personnel may enter.|Chỉ nhân viên được phép vào.
 perspective|n=góc nhìn; phối cảnh|Try to see it from my perspective.|Thử nhìn theo góc của tôi.
 pessimist|n=người bi quan|Don't be such a pessimist.|Đừng bi quan thế.
@@ -3336,7 +3336,7 @@ playwright|n=nhà soạn kịch|Shakespeare was a playwright.|Shakespeare là nh
 plum|n=quả mận|These plums are sour.|Mận này chua.
 plumber|n=thợ sửa ống nước|Call a plumber.|Gọi thợ sửa ống nước.
 polar bear|n=gấu Bắc Cực|Polar bears live in the Arctic.|Gấu Bắc Cực sống ở vùng cực bắc.
-polio|n=bệnh bại liệt|Vaccines have almost ended polio.|Vắc-xin gần như đã xoá bệnh bại liệt.
+polio|n=bệnh bại liệt|Vaccines have almost ended polio.|Vắc-xin gần như đã xóa bệnh bại liệt.
 politeness|n=sự lịch sự|She answered with politeness.|Cô ấy trả lời lịch sự.
 politically|r=về mặt chính trị|It's a politically sensitive issue.|Đó là vấn đề nhạy cảm về chính trị.
 polo|n=môn polo (đánh bóng trên lưng ngựa)|Polo is played on horses.|Môn polo chơi trên lưng ngựa.
@@ -3348,7 +3348,7 @@ prance|v=nhảy nhót, đi vênh váo|The horse pranced around the field.|Con ng
 prawn|n=con tôm|Fried prawns are my favourite.|Tôm chiên là món tôi thích.
 predictable|a=dễ đoán|The ending was predictable.|Cái kết đoán được.
 predictive|a=dự đoán|Turn off predictive text.|Tắt gợi ý chữ đi.
-prehuman|a=trước khi có loài người|They studied prehuman fossils.|Họ nghiên cứu hoá thạch tiền nhân loại.
+prehuman|a=trước khi có loài người|They studied prehuman fossils.|Họ nghiên cứu hóa thạch tiền nhân loại.
 preindustrial|a=tiền công nghiệp|It was a preindustrial society.|Đó là xã hội tiền công nghiệp.
 prejudge|v=phán xét vội|Don't prejudge him.|Đừng vội phán xét anh ấy.
 preliminary|a=sơ bộ, mở đầu|These are preliminary results.|Đây là kết quả sơ bộ.
@@ -3381,11 +3381,11 @@ ram|n=cừu đực; bộ nhớ RAM|v=đâm mạnh|This laptop has 16 GB of RAM.|
 ranger|n=nhân viên kiểm lâm|The park ranger helped us.|Kiểm lâm đã giúp chúng tôi.
 recession|n=suy thoái kinh tế|The country is in recession.|Đất nước đang suy thoái.
 recipe|n=công thức nấu ăn|Can you give me the recipe?|Cho tôi công thức được không?
-recommendable|a=đáng giới thiệu|The course is highly recommendable.|Khoá học rất đáng giới thiệu.
+recommendable|a=đáng giới thiệu|The course is highly recommendable.|Khóa học rất đáng giới thiệu.
 redo|v=làm lại|I had to redo my homework.|Tôi phải làm lại bài tập.
 referent|n=vật được nói đến (ngôn ngữ học)|The referent of "she" is unclear.|Không rõ "she" chỉ ai.
 refinery|n=nhà máy lọc dầu|Dung Quat has an oil refinery.|Dung Quất có nhà máy lọc dầu.
-reflective|a=phản quang; trầm tư|Wear a reflective vest at night.|Ban đêm nên mặc áo phản quang.
+reflective|a=phản chiếu, phản quang; trầm tư|Wear a reflective vest at night.|Ban đêm nên mặc áo phản quang.
 refrain|v=kiềm chế, tránh|n=điệp khúc|Please refrain from smoking.|Xin đừng hút thuốc.
 refugee|n=người tị nạn|The camp holds many refugees.|Trại có nhiều người tị nạn.
 reggae|n=nhạc reggae|I like listening to reggae.|Tôi thích nghe nhạc reggae.
@@ -3400,7 +3400,7 @@ reprove|v=khiển trách|The teacher reproved him gently.|Thầy nhẹ nhàng nh
 retailer|n=nhà bán lẻ|Online retailers are growing fast.|Các nhà bán lẻ trực tuyến tăng nhanh.
 retina|n=võng mạc|Light hits the retina.|Ánh sáng chiếu vào võng mạc.
 revelation|n=điều tiết lộ|The news was a revelation to me.|Tin đó làm tôi vỡ ra nhiều điều.
-rhinoceros|n=tê giác|The rhinoceros is endangered.|Tê giác đang bị đe doạ.
+rhinoceros|n=tê giác|The rhinoceros is endangered.|Tê giác đang bị đe dọa.
 ridge|n=sống núi, gờ|We walked along the ridge.|Chúng tôi đi dọc sống núi.
 righteousness|n=sự chính trực|He spoke of righteousness.|Ông ấy nói về lẽ phải.
 ritual|n=nghi lễ; thói quen đều đặn|Coffee is my morning ritual.|Cà phê là nghi thức buổi sáng của tôi.
@@ -3439,7 +3439,7 @@ short-term|a=ngắn hạn|This is a short-term plan.|Đây là kế hoạch ng�
 showbiz|n=giới giải trí|She works in showbiz.|Cô ấy làm trong giới giải trí.
 shrug|v=nhún vai|n=cái nhún vai|He just shrugged.|Anh ấy chỉ nhún vai.
 silverware|n=dao thìa nĩa; đồ bạc|Set the silverware on the table.|Bày dao nĩa lên bàn.
-simplification|n=sự đơn giản hoá|The simplification helps beginners.|Việc đơn giản hoá giúp người mới.
+simplification|n=sự đơn giản hóa|The simplification helps beginners.|Việc đơn giản hóa giúp người mới.
 sister-in-law|n=chị dâu, em dâu; chị, em chồng hoặc vợ|My sister-in-law lives in Hanoi.|Chị dâu tôi sống ở Hà Nội.
 skateboard|n=ván trượt|He got a new skateboard.|Cậu ấy có ván trượt mới.
 skateboarder|n=người trượt ván|Skateboarders practise in the park.|Dân trượt ván tập ở công viên.
@@ -3470,7 +3470,7 @@ stammer|v=nói lắp|n=tật nói lắp|He stammers when nervous.|Anh ấy nói 
 stanza|n=khổ thơ|The poem has four stanzas.|Bài thơ có bốn khổ.
 statesman|n=chính khách lão luyện|He was a respected statesman.|Ông là chính khách được kính trọng.
 stepfather|n=bố dượng|My stepfather is kind to me.|Bố dượng rất tốt với tôi.
-stepmother|n=mẹ kế|She gets on well with her stepmother.|Cô ấy hoà thuận với mẹ kế.
+stepmother|n=mẹ kế|She gets on well with her stepmother.|Cô ấy hòa thuận với mẹ kế.
 stimulant|n=chất kích thích|Caffeine is a mild stimulant.|Caffein là chất kích thích nhẹ.
 stimulation|n=sự kích thích|Children need mental stimulation.|Trẻ cần được kích thích trí óc.
 stock market|n=thị trường chứng khoán|The stock market fell today.|Hôm nay chứng khoán giảm.
@@ -3478,7 +3478,7 @@ stockpile|n=kho dự trữ|v=tích trữ|People began to stockpile food.|Ngườ
 stonework|n=công trình xây đá|The stonework is very old.|Phần đá xây rất cổ.
 stylist|n=nhà tạo mẫu|My stylist suggested a short cut.|Thợ tạo mẫu gợi ý cắt ngắn.
 subcontinent|n=tiểu lục địa|India is often called a subcontinent.|Ấn Độ thường được gọi là tiểu lục địa.
-subculture|n=tiểu văn hoá|Skateboarding has its own subculture.|Dân trượt ván có văn hoá riêng.
+subculture|n=tiểu văn hóa|Skateboarding has its own subculture.|Dân trượt ván có văn hóa riêng.
 subdivision|n=phần chia nhỏ|Each subdivision has a manager.|Mỗi bộ phận nhỏ có một quản lý.
 subjunctive|n=thức giả định|"If I were you" uses the subjunctive.|"If I were you" dùng thức giả định.
 subplot|n=cốt truyện phụ|The film has a romantic subplot.|Phim có tuyến tình cảm phụ.
@@ -3500,7 +3500,7 @@ sympathize|v=thông cảm, đồng cảm|I sympathize with you.|Tôi thông cả
 synonym|n=từ đồng nghĩa|"Big" is a synonym of "large".|"Big" đồng nghĩa với "large".
 tactile|a=thuộc xúc giác|The book has tactile pictures.|Sách có hình sờ được.
 tan|n=làn da rám nắng|v=làm rám nắng|She got a nice tan.|Cô ấy có làn da rám nắng đẹp.
-telescope|n=kính thiên văn|We looked at Mars through a telescope.|Chúng tôi ngắm sao Hoả qua kính thiên văn.
+telescope|n=kính thiên văn|We looked at Mars through a telescope.|Chúng tôi ngắm sao Hỏa qua kính thiên văn.
 tenderness|n=sự dịu dàng|He spoke with tenderness.|Anh ấy nói dịu dàng.
 terrace|n=sân hiên; ruộng bậc thang|Sa Pa has beautiful rice terraces.|Sa Pa có ruộng bậc thang đẹp.
 theorist|n=nhà lý luận|He is a political theorist.|Ông là nhà lý luận chính trị.
@@ -3579,12 +3579,12 @@ waterproof|a=không thấm nước|This jacket is waterproof.|Áo này chống n
 wealthy|a=giàu có|He comes from a wealthy family.|Anh ấy xuất thân giàu có.
 weave|v=dệt, đan|n=kiểu dệt|Women weave silk in this village.|Phụ nữ làng này dệt lụa.
 weed|n=cỏ dại|v=nhổ cỏ|I need to weed the garden.|Tôi cần nhổ cỏ vườn.
-well-balanced|a=cân bằng, hài hoà|Eat a well-balanced diet.|Ăn uống cân đối.
+well-balanced|a=cân bằng, hài hòa|Eat a well-balanced diet.|Ăn uống cân đối.
 well-built|a=vạm vỡ; chắc chắn|He is tall and well-built.|Anh ấy cao và vạm vỡ.
 well-paid|a=lương cao|She has a well-paid job.|Cô ấy có việc lương cao.
 wheat|n=lúa mì|Bread is made from wheat.|Bánh mì làm từ lúa mì.
 whiskey|n=rượu whisky|He drinks whiskey with ice.|Ông ấy uống whisky với đá.
-widow|n=bà goá, quả phụ|v=làm goá bụa|She became a widow at 40.|Bà ấy goá chồng năm 40 tuổi.
+widow|n=bà góa, quả phụ|v=làm góa bụa|She became a widow at 40.|Bà ấy góa chồng năm 40 tuổi.
 willingly|r=sẵn lòng|I would willingly help.|Tôi sẵn lòng giúp.
 windshield|n=kính chắn gió (Mỹ)|The windshield is cracked.|Kính chắn gió bị nứt.
 wolf|n=chó sói|A wolf howled at night.|Đêm xuống sói tru.
@@ -3608,7 +3608,7 @@ contract|n=hợp đồng|v=co lại; mắc (bệnh); ký hợp đồng|Please si
 # Cấp C (A–H): từ mà từ điển nguồn không có ví dụ
 abhor|v=ghê tởm, căm ghét|I abhor cruelty.|Tôi căm ghét sự tàn nhẫn.
 abhorrently|r=một cách ghê tởm|He behaved abhorrently.|Anh ta cư xử đáng ghê tởm.
-abstraction|n=sự trừu tượng; khái niệm trừu tượng|A function is a useful abstraction.|Hàm là một cách trừu tượng hoá hữu ích.
+abstraction|n=sự trừu tượng; khái niệm trừu tượng|A function is a useful abstraction.|Hàm là một cách trừu tượng hóa hữu ích.
 accountability|n=trách nhiệm giải trình|We need more accountability.|Cần có trách nhiệm giải trình hơn.
 acidic|a=có tính axit; chua|Lemons are very acidic.|Chanh có tính axit cao.
 acoustically|r=về mặt âm thanh|The hall is acoustically excellent.|Âm học của hội trường rất tốt.
@@ -3641,21 +3641,21 @@ anthropologically|r=về mặt nhân loại học|The site is anthropologically 
 anthropologist|n=nhà nhân loại học|The anthropologist lived with the tribe.|Nhà nhân loại học sống cùng bộ lạc.
 anthropology|n=nhân loại học|She studies anthropology.|Cô ấy học nhân loại học.
 anticlimactically|r=một cách hụt hẫng|The story ended anticlimactically.|Câu chuyện kết thúc hụt hẫng.
-antidote|n=thuốc giải độc; liều giải|Laughter is an antidote to stress.|Tiếng cười giải toả căng thẳng.
+antidote|n=thuốc giải độc; liều giải|Laughter is an antidote to stress.|Tiếng cười giải tỏa căng thẳng.
 antiquated|a=cổ lỗ, lỗi thời|They use antiquated software.|Họ dùng phần mềm cổ lỗ.
 antiquity|n=thời cổ đại; sự cổ xưa|The temple dates from antiquity.|Ngôi đền có từ thời cổ đại.
 appal|v=làm kinh hoàng|The conditions appalled us.|Điều kiện ở đó làm chúng tôi kinh hoàng.
 appalling|a=kinh khủng, tồi tệ|The weather was appalling.|Thời tiết tệ kinh khủng.
 aptitude|n=năng khiếu|She has an aptitude for languages.|Cô ấy có năng khiếu ngoại ngữ.
 aqua|n=màu xanh ngọc; nước|a=xanh ngọc|The walls are painted aqua.|Tường sơn màu xanh ngọc.
-aquarium|n=bể cá; thuỷ cung|We visited the aquarium.|Chúng tôi đi thuỷ cung.
+aquarium|n=bể cá; thủy cung|We visited the aquarium.|Chúng tôi đi thủy cung.
 archetypal|a=điển hình, nguyên mẫu|He is the archetypal hero.|Anh ấy là hình mẫu anh hùng điển hình.
 archetype|n=nguyên mẫu, hình mẫu|She is the archetype of a good leader.|Cô ấy là hình mẫu lãnh đạo giỏi.
 arduously|r=một cách vất vả|They climbed arduously.|Họ leo một cách nhọc nhằn.
 artifact|n=hiện vật, đồ tạo tác; (tin học) sản phẩm build|The museum shows ancient artifacts.|Bảo tàng trưng bày hiện vật cổ.
 artifice|n=mưu mẹo, sự giả tạo|She spoke without artifice.|Cô ấy nói chân thật, không màu mè.
 assertion|n=lời khẳng định|I doubt that assertion.|Tôi nghi ngờ lời khẳng định đó.
-assimilation|n=sự đồng hoá, hấp thụ|Cultural assimilation takes time.|Đồng hoá văn hoá cần thời gian.
+assimilation|n=sự đồng hóa, hấp thụ|Cultural assimilation takes time.|Đồng hóa văn hóa cần thời gian.
 astringent|a=làm se; gay gắt|n=chất làm se|This lotion is mildly astringent.|Nước hoa hồng này se da nhẹ.
 austerity|n=chính sách thắt lưng buộc bụng; sự khắc khổ|The government announced austerity measures.|Chính phủ công bố biện pháp thắt chặt chi tiêu.
 authenticity|n=tính xác thực, chân thật|We checked the authenticity of the letter.|Chúng tôi kiểm tra tính xác thực của bức thư.
@@ -3694,10 +3694,10 @@ buffoonery|n=trò hề|His buffoonery annoyed the teacher.|Trò hề của cậu
 bulky|a=cồng kềnh|The box is too bulky to carry.|Thùng cồng kềnh quá, khó bê.
 buzzard|n=chim ó, diều hâu|A buzzard circled above.|Một con ó lượn trên trời.
 buzzer|n=còi, chuông điện|Press the buzzer to enter.|Bấm chuông để vào.
-calamitous|a=tai hoạ, thảm khốc|The decision had calamitous results.|Quyết định gây hậu quả tai hại.
+calamitous|a=tai họa, thảm khốc|The decision had calamitous results.|Quyết định gây hậu quả tai hại.
 calamitously|r=một cách thảm khốc|The plan failed calamitously.|Kế hoạch thất bại thảm hại.
-canoe|n=thuyền độc mộc, ca-nô|We paddled a canoe on the lake.|Chúng tôi chèo ca-nô trên hồ.
-carbonize|v=đốt thành than, cacbon hoá|The heat carbonized the wood.|Nhiệt làm gỗ hoá than.
+canoe|n=thuyền độc mộc, xuồng chèo tay|We paddled a canoe on the lake.|Chúng tôi chèo xuồng trên hồ.
+carbonize|v=đốt thành than, cacbon hóa|The heat carbonized the wood.|Nhiệt làm gỗ hóa than.
 carpenter|n=thợ mộc|The carpenter built a shelf.|Thợ mộc đóng một cái kệ.
 carpentry|n=nghề mộc|He learned carpentry from his father.|Anh ấy học nghề mộc từ bố.
 catastrophically|r=một cách thảm khốc|The dam failed catastrophically.|Con đập vỡ thảm khốc.
@@ -3723,7 +3723,7 @@ cognitive|a=thuộc nhận thức|Sleep affects cognitive skills.|Giấc ngủ �
 colloquium|n=hội thảo chuyên đề (học thuật)|She spoke at a colloquium.|Cô ấy phát biểu tại hội thảo.
 commensurately|r=một cách tương xứng|Pay rose commensurately with duties.|Lương tăng tương xứng với trách nhiệm.
 commode|n=tủ thấp nhiều ngăn; bồn cầu di động|The letter was in the old commode.|Lá thư ở trong tủ cũ.
-commodity|n=hàng hoá|Coffee is an important commodity.|Cà phê là mặt hàng quan trọng.
+commodity|n=hàng hóa|Coffee is an important commodity.|Cà phê là mặt hàng quan trọng.
 compliantly|r=một cách tuân theo|He compliantly signed the form.|Anh ta ngoan ngoãn ký đơn.
 con|n=trò lừa đảo; điểm bất lợi|v=lừa đảo|He conned me out of money.|Hắn lừa tiền của tôi.
 condensation|n=sự ngưng tụ|There is condensation on the window.|Kính cửa sổ đọng hơi nước.
@@ -3741,7 +3741,7 @@ contextually|r=theo ngữ cảnh|The app suggests words contextually.|Ứng dụ
 contractual|a=theo hợp đồng|We have contractual duties.|Chúng tôi có nghĩa vụ theo hợp đồng.
 contraption|n=thứ máy móc lạ đời|What is that contraption?|Cái máy kỳ cục đó là gì?
 convoluted|a=rắc rối, ngoằn ngoèo|The explanation was convoluted.|Lời giải thích rối rắm.
-cordon|n=hàng rào phong toả|v=phong toả|Police cordoned off the area.|Cảnh sát phong toả khu vực.
+cordon|n=hàng rào phong tỏa|v=phong tỏa|Police cordoned off the area.|Cảnh sát phong tỏa khu vực.
 cosset|v=cưng chiều|Don't cosset the child.|Đừng cưng chiều đứa trẻ quá.
 cost-effective|a=hiệu quả về chi phí|It's a cost-effective solution.|Đó là giải pháp tiết kiệm chi phí.
 counterproductively|r=một cách phản tác dụng|He worked late, counterproductively.|Anh ấy làm khuya, phản tác dụng.
@@ -3775,8 +3775,8 @@ demography|n=dân số học|He teaches demography.|Ông ấy dạy dân số h�
 demystification|n=sự làm sáng tỏ, giải thiêng|This is a demystification of AI.|Đây là cách giải thích AI cho dễ hiểu.
 denotation|n=nghĩa đen, nghĩa gốc|Know both denotation and connotation.|Cần biết cả nghĩa gốc và sắc thái.
 denunciation|n=sự lên án, tố cáo|The report led to a denunciation.|Bản tin dẫn đến lời lên án.
-depiction|n=sự miêu tả, khắc hoạ|The depiction of war is realistic.|Cách khắc hoạ chiến tranh rất thật.
-depraved|a=đồi bại|The film shows a depraved tyrant.|Phim khắc hoạ một bạo chúa đồi bại.
+depiction|n=sự miêu tả, khắc họa|The depiction of war is realistic.|Cách khắc họa chiến tranh rất thật.
+depraved|a=đồi bại|The film shows a depraved tyrant.|Phim khắc họa một bạo chúa đồi bại.
 deprecatingly|r=một cách chê bai, xem nhẹ|She spoke deprecatingly of herself.|Cô ấy nói về mình đầy tự ti.
 depressive|a=trầm uất|n=người bị trầm cảm|The novel has a depressive mood.|Tiểu thuyết mang không khí u uất.
 detest|v=rất ghét|I detest liars.|Tôi ghét cay ghét đắng kẻ nói dối.
@@ -3785,7 +3785,7 @@ detrimental|a=có hại|Lack of sleep is detrimental.|Thiếu ngủ rất có h�
 detrimentally|r=một cách bất lợi|It affected sales detrimentally.|Việc đó ảnh hưởng xấu đến doanh số.
 detritus|n=mảnh vụn, rác|The beach was covered in detritus.|Bãi biển đầy rác vụn.
 deviant|a=lệch chuẩn|n=người lệch chuẩn|The study looks at deviant behavior.|Nghiên cứu xem xét hành vi lệch chuẩn.
-digitalize|v=số hoá|The library digitalized its records.|Thư viện đã số hoá hồ sơ.
+digitalize|v=số hóa|The library digitalized its records.|Thư viện đã số hóa hồ sơ.
 diligently|r=một cách cần cù|She studied diligently.|Cô ấy học rất chăm.
 discard|v=vứt bỏ|Discard old files.|Bỏ các tệp cũ đi.
 discourse|n=diễn ngôn; bài luận|Public discourse has changed online.|Diễn ngôn công cộng đã đổi trên mạng.
@@ -3808,9 +3808,9 @@ docilely|r=một cách ngoan ngoãn|The dog followed docilely.|Con chó ngoan ng
 domination|n=sự thống trị, áp đảo|The team's domination was clear.|Đội áp đảo rõ rệt.
 drabness|n=vẻ đơn điệu, xám xịt|I hate the drabness of the office.|Tôi ghét vẻ xám xịt của văn phòng.
 dramatist|n=nhà viết kịch|Luu Quang Vu was a great dramatist.|Lưu Quang Vũ là nhà viết kịch lớn.
-drudgery|n=công việc cực nhọc, đơn điệu|Automation removes drudgery.|Tự động hoá bớt việc nhàm chán.
+drudgery|n=công việc cực nhọc, đơn điệu|Automation removes drudgery.|Tự động hóa bớt việc nhàm chán.
 dubiously|r=một cách ngờ vực|She looked at me dubiously.|Cô ấy nhìn tôi ngờ vực.
-dutiful|a=hiếu thảo, tận tuỵ|He is a dutiful son.|Anh ấy là người con hiếu thảo.
+dutiful|a=biết làm tròn bổn phận, hiếu thảo|He is a dutiful son.|Anh ấy là người con hiếu thảo.
 dwarfism|n=chứng lùn|Dwarfism has many causes.|Chứng lùn có nhiều nguyên nhân.
 eccentric|a=lập dị|n=người lập dị|My uncle is a bit eccentric.|Chú tôi hơi lập dị.
 eccentrically|r=một cách lập dị|He dresses eccentrically.|Ông ấy ăn mặc lập dị.
@@ -3818,7 +3818,7 @@ echolocation|n=định vị bằng tiếng vang|Bats use echolocation.|Dơi đ�
 eclectic|a=chọn lọc từ nhiều nguồn|She has eclectic tastes in music.|Cô ấy nghe nhạc đủ thể loại.
 eclectically|r=theo lối chiết trung|The room is eclectically decorated.|Phòng trang trí phối nhiều phong cách.
 edification|n=sự khai sáng, bồi dưỡng|Read it for your own edification.|Đọc để mở mang cho chính mình.
-edify|v=khai sáng, giáo hoá|The talk was meant to edify.|Bài nói nhằm mở mang hiểu biết.
+edify|v=khai sáng, giáo hóa|The talk was meant to edify.|Bài nói nhằm mở mang hiểu biết.
 egalitarian|a=bình quân chủ nghĩa, bình đẳng|n=người theo chủ nghĩa bình đẳng|They want an egalitarian society.|Họ muốn một xã hội bình đẳng.
 ego|n=cái tôi|He has a big ego.|Anh ta có cái tôi lớn.
 elasticity|n=tính đàn hồi|Skin loses elasticity with age.|Da mất đàn hồi theo tuổi.
@@ -3829,9 +3829,9 @@ elevate|v=nâng lên, đề cao|Good design can elevate a product.|Thiết kế 
 elongate|v=kéo dài|Heat can elongate the wire.|Nhiệt có thể làm dây dài ra.
 emolument|n=thù lao, lương bổng|The job pays a generous emolument.|Công việc trả thù lao hậu.
 emulation|n=sự noi theo; (tin học) giả lập|Device emulation helps testing.|Giả lập thiết bị giúp kiểm thử.
-emulsification|n=sự nhũ hoá|Mustard helps emulsification.|Mù tạt giúp nhũ hoá.
-emulsifier|n=chất nhũ hoá|Egg yolk is a natural emulsifier.|Lòng đỏ trứng là chất nhũ hoá tự nhiên.
-emulsify|v=nhũ hoá|Whisk to emulsify the oil.|Đánh đều để dầu nhũ hoá.
+emulsification|n=sự nhũ hóa|Mustard helps emulsification.|Mù tạt giúp nhũ hóa.
+emulsifier|n=chất nhũ hóa|Egg yolk is a natural emulsifier.|Lòng đỏ trứng là chất nhũ hóa tự nhiên.
+emulsify|v=nhũ hóa|Whisk to emulsify the oil.|Đánh đều để dầu nhũ hóa.
 enabler|n=người hay điều tạo điều kiện|Cheap data is a key enabler.|Dữ liệu rẻ là yếu tố then chốt.
 encumber|v=làm vướng víu, gây trở ngại|Heavy bags encumbered us.|Túi nặng làm chúng tôi vướng víu.
 engender|v=gây ra, sinh ra|The policy engendered anger.|Chính sách gây phẫn nộ.
@@ -3845,7 +3845,7 @@ ephemerality|n=tính phù du|The ephemerality of fame is real.|Danh tiếng qu�
 epoxy|n=keo epoxy|Glue it with epoxy.|Dán bằng keo epoxy.
 equilibrium|n=sự cân bằng|The market reached equilibrium.|Thị trường đạt cân bằng.
 etching|n=tranh khắc axit; việc khắc|There's an etching on the wall.|Trên tường có bức tranh khắc.
-ethos|n=tinh thần, đặc trưng văn hoá|The company ethos values learning.|Văn hoá công ty coi trọng học hỏi.
+ethos|n=tinh thần, đặc trưng văn hóa|The company ethos values learning.|Văn hóa công ty coi trọng học hỏi.
 euphemism|n=lối nói giảm, nói tránh|"Passed away" is a euphemism.|"Qua đời" là cách nói giảm.
 euphoria|n=cảm giác phấn khích tột độ|The fans were in a state of euphoria.|Người hâm mộ phấn khích tột độ.
 euphoric|a=phấn khích, lâng lâng|I felt euphoric after the exam.|Thi xong tôi sướng lâng lâng.
@@ -3881,7 +3881,7 @@ flask|n=bình đựng giữ nhiệt; bình thí nghiệm|I brought a flask of te
 flattery|n=lời nịnh hót|Flattery will get you nowhere.|Nịnh hót chẳng ích gì đâu.
 floe|n=tảng băng trôi|A seal rested on an ice floe.|Con hải cẩu nằm trên tảng băng.
 folktale|n=truyện cổ dân gian|Tam Cam is a famous folktale.|Tấm Cám là truyện cổ nổi tiếng.
-fossil|n=hoá thạch|They found a fish fossil.|Họ tìm thấy hoá thạch cá.
+fossil|n=hóa thạch|They found a fish fossil.|Họ tìm thấy hóa thạch cá.
 fraction|n=phân số; phần nhỏ|It costs a fraction of the price.|Giá chỉ bằng một phần nhỏ.
 fragmentation|n=sự phân mảnh|Disk fragmentation slows the computer.|Ổ đĩa phân mảnh làm máy chậm.
 frolic|v=nô đùa|n=sự nô đùa|The puppies frolicked in the grass.|Chó con nô đùa trên cỏ.
@@ -3894,7 +3894,7 @@ genomic|a=thuộc hệ gen|They analyse genomic data.|Họ phân tích dữ li�
 geological|a=thuộc địa chất|This is a geological map.|Đây là bản đồ địa chất.
 gig|n=buổi diễn; việc làm thời vụ|The band has a gig tonight.|Tối nay ban nhạc có buổi diễn.
 glitz|n=vẻ hào nhoáng|The city is all glitz at night.|Đêm thành phố lộng lẫy hào nhoáng.
-glitzy|a=hào nhoáng, loè loẹt|They held a glitzy party.|Họ tổ chức bữa tiệc hào nhoáng.
+glitzy|a=hào nhoáng, lòe loẹt|They held a glitzy party.|Họ tổ chức bữa tiệc hào nhoáng.
 glumly|r=một cách ủ rũ|He sat glumly in the corner.|Anh ấy ngồi ủ rũ trong góc.
 goose|n=con ngỗng|The goose laid an egg.|Con ngỗng đẻ trứng.
 gourmet|n=người sành ăn|a=dành cho người sành ăn|It's a gourmet restaurant.|Đó là nhà hàng cho người sành ăn.
@@ -3943,7 +3943,7 @@ inclusively|r=một cách bao gồm (cả hai đầu)|Count from 1 to 10 inclusi
 incongruity|n=sự lạc lõng, không hợp|I noticed the incongruity of the hat.|Tôi thấy cái mũ thật lạc quẻ.
 indignantly|r=một cách phẫn nộ|"That's not fair," she said indignantly.|"Không công bằng," cô ấy bực bội nói.
 indiscretion|n=hành động thiếu thận trọng|It was a youthful indiscretion.|Đó là phút bồng bột tuổi trẻ.
-individualism|n=chủ nghĩa cá nhân|The culture values individualism.|Văn hoá đó đề cao cá nhân.
+individualism|n=chủ nghĩa cá nhân|The culture values individualism.|Văn hóa đó đề cao cá nhân.
 indolence|n=sự lười nhác|His indolence cost him the job.|Thói lười làm anh ta mất việc.
 inducement|n=điều khuyến khích, mồi nhử|The bonus is an inducement to stay.|Tiền thưởng để giữ chân người.
 indulgently|r=một cách nuông chiều, bao dung|She smiled indulgently.|Cô ấy mỉm cười bao dung.
@@ -3963,7 +3963,7 @@ insightfully|r=một cách sâu sắc|She commented insightfully.|Cô ấy nhậ
 instantaneously|r=ngay tức thì|The data updates instantaneously.|Dữ liệu cập nhật tức thì.
 insubordinately|r=một cách bất tuân|He replied insubordinately.|Anh ta đáp lại đầy ngang bướng.
 insubordination|n=sự bất tuân|He was fired for insubordination.|Anh ta bị sa thải vì bất tuân.
-integration|n=sự tích hợp, hoà nhập|The integration of the API was easy.|Tích hợp API khá dễ.
+integration|n=sự tích hợp, hòa nhập|The integration of the API was easy.|Tích hợp API khá dễ.
 interjection|n=thán từ; lời xen vào|"Wow" is an interjection.|"Wow" là thán từ.
 interlude|n=quãng nghỉ, khúc chuyển|There was a short musical interlude.|Có một đoạn nhạc chuyển ngắn.
 intermediary|n=người trung gian|He acted as an intermediary.|Anh ấy làm trung gian.
@@ -3973,7 +3973,7 @@ intrinsically|r=về bản chất, tự thân|The task is intrinsically interest
 intuit|v=cảm nhận bằng trực giác|She intuited the answer.|Cô ấy đoán ra bằng trực giác.
 intuitive|a=trực quan, dễ dùng; thuộc trực giác|The app is intuitive.|Ứng dụng dùng rất trực quan.
 intuitively|r=bằng trực giác; một cách trực quan|The menu is intuitively organized.|Trình đơn sắp xếp dễ hiểu.
-invoice|n=hoá đơn (thanh toán)|v=gửi hoá đơn|Please send me the invoice.|Gửi giúp tôi hoá đơn.
+invoice|n=hóa đơn (thanh toán)|v=gửi hóa đơn|Please send me the invoice.|Gửi giúp tôi hóa đơn.
 irate|a=giận dữ|An irate customer called.|Một khách hàng giận dữ gọi đến.
 irrelevancy|n=điều không liên quan|Cut out the irrelevancies.|Bỏ những chỗ lan man đi.
 irrevocably|r=không thể đảo ngược|The decision irrevocably changed his life.|Quyết định ấy thay đổi đời anh vĩnh viễn.
@@ -4004,12 +4004,12 @@ maliciously|r=một cách ác ý|The file was maliciously altered.|Tệp bị s�
 malleability|n=tính dễ dát mỏng; dễ uốn nắn|Gold is known for its malleability.|Vàng nổi tiếng dễ dát mỏng.
 mangle|v=làm méo mó, nát|The machine mangled the paper.|Máy làm nát tờ giấy.
 manicure|n=việc làm móng tay|v=cắt sửa móng|She got a manicure.|Cô ấy đi làm móng.
-mariner|n=thuỷ thủ|The old mariner told stories of the sea.|Người thuỷ thủ già kể chuyện biển.
+mariner|n=thủy thủ|The old mariner told stories of the sea.|Người thủy thủ già kể chuyện biển.
 mark-up|n=mức cộng thêm vào giá; (markup) ngôn ngữ đánh dấu|The mark-up on clothes is high.|Quần áo bị cộng giá cao.
 marketability|n=khả năng bán được|Good design improves marketability.|Thiết kế tốt giúp dễ bán.
 maverick|n=người khác người, không theo lề thói|He is a political maverick.|Ông ấy là kẻ đi ngược số đông.
 meaninglessly|r=một cách vô nghĩa|He scrolled meaninglessly.|Anh ta lướt vô định.
-mediation|n=sự hoà giải|They solved it through mediation.|Họ giải quyết nhờ hoà giải.
+mediation|n=sự hòa giải|They solved it through mediation.|Họ giải quyết nhờ hòa giải.
 melodiously|r=du dương|The bird sang melodiously.|Chim hót du dương.
 menial|a=tay chân, không cần kỹ năng|He did menial jobs.|Anh ấy làm việc vặt nặng nhọc.
 mercenary|n=lính đánh thuê|a=vụ lợi|He was a mercenary soldier.|Ông ta là lính đánh thuê.
@@ -4074,8 +4074,8 @@ pendulum|n=con lắc|The clock's pendulum swings slowly.|Con lắc đồng hồ 
 peninsula|n=bán đảo|Son Tra is a peninsula in Da Nang.|Sơn Trà là bán đảo ở Đà Nẵng.
 perceptive|a=sắc sảo, tinh ý|That's a perceptive comment.|Nhận xét đó rất tinh.
 perceptively|r=một cách tinh tường|She perceptively noticed my mood.|Cô ấy tinh ý nhận ra tâm trạng tôi.
-personalization|n=sự cá nhân hoá|The app offers personalization.|Ứng dụng cho cá nhân hoá.
-personalize|v=cá nhân hoá|You can personalize your home screen.|Bạn tuỳ biến được màn hình chính.
+personalization|n=sự cá nhân hóa|The app offers personalization.|Ứng dụng cho cá nhân hóa.
+personalize|v=cá nhân hóa|You can personalize your home screen.|Bạn tùy biến được màn hình chính.
 perversity|n=tính ngang ngược|He disagreed out of sheer perversity.|Anh ta cãi chỉ vì ngang.
 philanthropic|a=từ thiện, nhân ái|She runs a philanthropic fund.|Cô ấy điều hành quỹ từ thiện.
 philanthropically|r=vì mục đích từ thiện|He gave philanthropically.|Ông ấy cho đi vì lòng nhân ái.
@@ -4094,7 +4094,7 @@ poetess|n=nữ thi sĩ|Ho Xuan Huong is a famous poetess.|Hồ Xuân Hương là
 polysyllabic|a=nhiều âm tiết|He loves polysyllabic words.|Anh ấy thích dùng từ dài.
 popularization|n=sự phổ biến rộng rãi|The popularization of the internet changed life.|Internet phổ cập làm đổi cuộc sống.
 portraiture|n=nghệ thuật vẽ chân dung|She specializes in portraiture.|Cô ấy chuyên vẽ chân dung.
-portrayal|n=sự khắc hoạ|His portrayal of the king was excellent.|Anh ấy khắc hoạ nhà vua xuất sắc.
+portrayal|n=sự khắc họa|His portrayal of the king was excellent.|Anh ấy khắc họa nhà vua xuất sắc.
 possessor|n=người sở hữu|He is the proud possessor of a new car.|Anh ấy hãnh diện có xe mới.
 postural|a=thuộc tư thế|Poor desks cause postural problems.|Bàn kém gây lỗi tư thế.
 posturing|n=sự làm ra vẻ|It's just political posturing.|Chỉ là làm màu chính trị.
@@ -4137,13 +4137,13 @@ quip|n=lời nói dí dỏm|v=nói đùa|He made a quick quip.|Anh ấy buông m
 quirk|n=tật lạ, nét riêng|It's one of his little quirks.|Đó là một tật lạ của anh ấy.
 quirky|a=độc đáo, kỳ quặc đáng yêu|The cafe has a quirky style.|Quán có phong cách lạ mắt.
 radiator|n=bộ tản nhiệt, lò sưởi|The radiator is hot.|Lò sưởi đang nóng.
-rapport|n=sự hoà hợp, gắn kết|She built a rapport with students.|Cô ấy tạo được sự gắn kết với sinh viên.
+rapport|n=sự hòa hợp, gắn kết|She built a rapport with students.|Cô ấy tạo được sự gắn kết với sinh viên.
 rapturously|r=một cách say sưa, hân hoan|The crowd applauded rapturously.|Khán giả vỗ tay nồng nhiệt.
 rarity|n=sự hiếm có; của hiếm|Snow is a rarity here.|Ở đây tuyết là của hiếm.
 raunchy|a=gợi dục, tục|The joke was too raunchy.|Câu đùa tục quá.
 readable|a=dễ đọc|The code is clean and readable.|Mã sạch, dễ đọc.
 realism|n=chủ nghĩa hiện thực|The film is praised for its realism.|Phim được khen chân thực.
-realist|n=người thực tế; hoạ sĩ hiện thực|I'm a realist, not a pessimist.|Tôi thực tế chứ không bi quan.
+realist|n=người thực tế; họa sĩ hiện thực|I'm a realist, not a pessimist.|Tôi thực tế chứ không bi quan.
 reassurance|n=sự trấn an|She needed reassurance.|Cô ấy cần được trấn an.
 recessive|a=(gen) lặn|Blue eyes are a recessive trait.|Mắt xanh là tính trạng lặn.
 recluse|n=người sống ẩn dật|He became a recluse.|Ông ấy sống ẩn dật.
@@ -4157,13 +4157,13 @@ remonstrance|n=lời phản đối, can ngăn|He ignored their remonstrances.|An
 remorseful|a=ăn năn, hối hận|He felt remorseful.|Anh ấy thấy ân hận.
 remorsefully|r=một cách ăn năn|She apologized remorsefully.|Cô ấy xin lỗi đầy hối hận.
 remorselessly|r=không thương xót, không ngừng|The sun beat down remorselessly.|Nắng đổ không thương tiếc.
-rendering|n=sự thể hiện; (đồ hoạ) kết xuất|Rendering the page takes time.|Kết xuất trang mất thời gian.
+rendering|n=sự thể hiện; (đồ họa) kết xuất|Rendering the page takes time.|Kết xuất trang mất thời gian.
 reptilian|a=thuộc bò sát|It has reptilian skin.|Nó có da kiểu bò sát.
 resilience|n=khả năng phục hồi|Children show great resilience.|Trẻ em có sức bật rất tốt.
 resin|n=nhựa cây, nhựa tổng hợp|The table is coated in resin.|Mặt bàn phủ nhựa.
 resounding|a=vang dội|It was a resounding success.|Đó là thành công vang dội.
 retention|n=sự giữ lại, duy trì|Spacing improves memory retention.|Ôn giãn cách giúp nhớ lâu.
-retrospective|a=nhìn lại quá khứ|n=buổi nhìn lại; triển lãm hồi cố|We held a sprint retrospective.|Nhóm họp nhìn lại sprint.
+retrospective|a=nhìn lại quá khứ|n=triển lãm nhìn lại sự nghiệp; buổi họp nhìn lại|We held a sprint retrospective.|Nhóm họp nhìn lại sprint.
 revealing|a=tiết lộ nhiều; hở hang|It was a revealing interview.|Cuộc phỏng vấn hé lộ nhiều điều.
 reverb|n=hiệu ứng vang|Add some reverb to the voice.|Thêm chút vang cho giọng hát.
 revere|v=tôn kính|People revere him as a hero.|Người dân tôn kính ông như anh hùng.
@@ -4214,7 +4214,7 @@ specification|n=đặc tả, thông số kỹ thuật|Read the specification fir
 spire|n=chóp nhọn (nhà thờ)|The church spire is very tall.|Chóp nhà thờ rất cao.
 splinter|n=mảnh dằm|v=vỡ vụn, tách ra|I have a splinter in my finger.|Tôi bị dằm đâm vào tay.
 sponsorship|n=sự tài trợ|The event needs sponsorship.|Sự kiện cần nhà tài trợ.
-sprawl|v=nằm dài; lan rộng|n=sự lan toả đô thị|He sprawled on the sofa.|Anh ấy nằm ườn trên sofa.
+sprawl|v=nằm dài; lan rộng|n=sự lan tỏa đô thị|He sprawled on the sofa.|Anh ấy nằm ườn trên sofa.
 squirm|v=vặn vẹo, ngọ nguậy|The child squirmed in his seat.|Đứa bé ngọ nguậy trên ghế.
 stamina|n=sức bền|Running builds stamina.|Chạy bộ tăng sức bền.
 stately|a=trang nghiêm, uy nghi|She walked at a stately pace.|Bà bước đi uy nghi.
@@ -4236,7 +4236,7 @@ suds|n=bọt xà phòng|The sink is full of suds.|Bồn đầy bọt.
 suitor|n=người theo đuổi (cầu hôn)|She has many suitors.|Cô ấy có nhiều người theo đuổi.
 sulphur|n=lưu huỳnh|The volcano smells of sulphur.|Núi lửa nồng mùi lưu huỳnh.
 surrealism|n=chủ nghĩa siêu thực|Dali is famous for surrealism.|Dalí nổi tiếng với siêu thực.
-surrealist|a=siêu thực|n=hoạ sĩ siêu thực|It's a surrealist painting.|Đó là tranh siêu thực.
+surrealist|a=siêu thực|n=họa sĩ siêu thực|It's a surrealist painting.|Đó là tranh siêu thực.
 sustainable|a=bền vững|We need sustainable energy.|Ta cần năng lượng bền vững.
 swap|v=đổi, hoán đổi|n=sự đổi chác|Can we swap seats?|Mình đổi chỗ được không?
 swivel|v=xoay|n=khớp xoay|He swivelled in his chair.|Anh ấy xoay ghế.
@@ -4257,7 +4257,7 @@ timidity|n=sự rụt rè|His timidity held him back.|Tính nhát làm anh chùn
 topographical|a=thuộc địa hình|We used a topographical map.|Chúng tôi dùng bản đồ địa hình.
 topography|n=địa hình|The topography is mountainous.|Địa hình nhiều núi.
 torturous|a=khổ sở, hành xác|It was a torturous journey.|Chuyến đi khổ sở.
-totemic|a=mang tính biểu tượng thiêng|The building has totemic value.|Toà nhà mang giá trị biểu tượng.
+totemic|a=mang tính biểu tượng thiêng|The building has totemic value.|Tòa nhà mang giá trị biểu tượng.
 toughness|n=sự dẻo dai, cứng rắn|The test measures the toughness of steel.|Thử độ dai của thép.
 trampoline|n=bạt nhún lò xo|The kids jumped on the trampoline.|Bọn trẻ nhảy trên bạt lò xo.
 trauma|n=chấn thương, sang chấn|He suffered head trauma.|Anh ấy bị chấn thương đầu.

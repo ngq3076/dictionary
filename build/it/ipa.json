@@ -69,8 +69,8 @@
 "ˈmʌðərˌbɔːrd"
 ],
 "hard drive": [
-"hɑːd draɪv",
-"hɑːrd draɪv"
+"ˈhɑːd draɪv",
+"ˈhɑːrd draɪv"
 ],
 "solid-state drive": [
 "ˈsɒlɪd steɪt draɪv",
@@ -84,8 +84,8 @@
 "kɔːr"
 ],
 "clock speed": [
-"klɒk spiːd",
-"klɑːk spiːd"
+"ˈklɒk spiːd",
+"ˈklɑːk spiːd"
 ],
 "bit": [
 "bɪt"
@@ -123,7 +123,7 @@
 "ˌoʊvərˈhiːt"
 ],
 "plug in": [
-"plʌg ɪn"
+"ˌplʌg ˈɪn"
 ],
 "register": [
 "ˈredʒɪstə",
@@ -182,8 +182,8 @@
 "ˈɑːrkəˌtektʃər"
 ],
 "bare metal": [
-"beə metl",
-"ber ˈmetəl"
+"ˌbeə ˈmetl",
+"ˌber ˈmetəl"
 ],
 "operating system": [
 "ˈɒpəreɪtɪŋ ˈsɪstɪm",
@@ -228,7 +228,7 @@
 "ˌriːˈstɑːrt"
 ],
 "shut down": [
-"ʃʌt daʊn"
+"ˌʃʌt ˈdaʊn"
 ],
 "user": [
 "ˈjuːzə",
@@ -789,8 +789,8 @@
 "ɪˌnuːməˈreɪʃən"
 ],
 "code smell": [
-"kəʊd smel",
-"koʊd smel"
+"ˈkəʊd smel",
+"ˈkoʊd smel"
 ],
 "technical debt": [
 "ˈteknɪkəl det"
@@ -845,11 +845,11 @@
 "swɑːp"
 ],
 "linked list": [
-"lɪŋkt lɪst"
+"ˌlɪŋkt ˈlɪst"
 ],
 "hash table": [
-"hæʃ teɪbl",
-"hæʃ ˈteɪbəl"
+"ˈhæʃ teɪbl",
+"ˈhæʃ teɪbəl"
 ],
 "hash": [
 "hæʃ"
@@ -863,7 +863,7 @@
 "rɪˈkɜːrʒən"
 ],
 "base case": [
-"beɪs keɪs"
+"ˈbeɪs keɪs"
 ],
 "iterate": [
 "ˈɪtəreɪt"
@@ -930,12 +930,12 @@
 "kəˈlɪʒən"
 ],
 "worst case": [
-"wɜːst keɪs",
-"wɜːrst keɪs"
+"ˌwɜːst ˈkeɪs",
+"ˌwɜːrst ˈkeɪs"
 ],
 "trade-off": [
-"treɪd ɒf",
-"treɪd ɔːf"
+"ˈtreɪd ɒf",
+"ˈtreɪd ɔːf"
 ],
 "heuristic": [
 "hjuːˈrɪstɪk",
@@ -953,7 +953,7 @@
 "ˌmemoʊəˈzeɪʃən"
 ],
 "in place": [
-"ɪn pleɪs"
+"ˌɪn ˈpleɪs"
 ],
 "length": [
 "leŋθ"
@@ -980,8 +980,8 @@
 "ˈweɪtɪd"
 ],
 "brute-force": [
-"bruːt fɔːs",
-"bruːt fɔːrs"
+"ˌbruːt ˈfɔːs",
+"ˌbruːt ˈfɔːrs"
 ],
 "partition": [
 "pɑːˈtɪʃən",
@@ -1084,8 +1084,8 @@
 "ˈlɑːdʒɪk geɪt"
 ],
 "truth table": [
-"truːθ teɪbl",
-"truːθ ˈteɪbəl"
+"ˈtruːθ teɪbl",
+"ˈtruːθ teɪbəl"
 ],
 "operand": [
 "ˈɒpərænd",
@@ -1132,7 +1132,7 @@
 "ˈwebˌsaɪt"
 ],
 "web page": [
-"web peɪdʒ"
+"ˈweb peɪdʒ"
 ],
 "browser": [
 "ˈbraʊzə",
@@ -1198,7 +1198,7 @@
 "steɪt"
 ],
 "style sheet": [
-"staɪl ʃiːt"
+"ˈstaɪl ʃiːt"
 ],
 "selector": [
 "sɪˈlektə",
@@ -1406,8 +1406,8 @@
 "ˈdaʊnloʊd"
 ],
 "real-time": [
-"rɪəl taɪm",
-"ˈriːəl taɪm"
+"ˌrɪəl ˈtaɪm",
+"ˌriːəl ˈtaɪm"
 ],
 "third-party": [
 "θɜːd ˈpɑːti",
@@ -1505,14 +1505,14 @@
 "ˈproʊˌfaɪl"
 ],
 "sign up": [
-"saɪn ʌp"
+"ˌsaɪn ˈʌp"
 ],
 "sign out": [
-"saɪn aʊt"
+"ˌsaɪn ˈaʊt"
 ],
 "home screen": [
-"həʊm skriːn",
-"hoʊm skriːn"
+"ˈhəʊm skriːn",
+"ˈhoʊm skriːn"
 ],
 "offline": [
 "ˈɒflaɪn",
@@ -1614,7 +1614,7 @@
 "əˈfɔːrdəns"
 ],
 "deep link": [
-"diːp lɪŋk"
+"ˌdiːp ˈlɪŋk"
 ],
 "sideload": [
 "ˈsaɪdləʊd",
@@ -1704,7 +1704,7 @@
 ],
 "code review": [
 "kəʊd rɪˈvjuː",
-"koʊd ˌriːvˈjuː"
+"koʊd ˌriːˈvjuː"
 ],
 "requirement": [
 "rɪˈkwaɪəmənt",
@@ -1765,7 +1765,7 @@
 "ˈbæklɔːg"
 ],
 "stand-up": [
-"stænd ʌp"
+"ˈstænd ʌp"
 ],
 "stakeholder": [
 "ˈsteɪkhəʊldə",
@@ -1786,8 +1786,8 @@
 "ˈbreɪkɪŋ tʃeɪndʒ"
 ],
 "scope creep": [
-"skəʊp kriːp",
-"skoʊp kriːp"
+"ˌskəʊp ˈkriːp",
+"ˌskoʊp ˈkriːp"
 ],
 "pair programming": [
 "peə ˈprəʊgræmɪŋ",
@@ -1801,7 +1801,7 @@
 ],
 "review": [
 "rɪˈvjuː",
-"ˌriːvˈjuː"
+"ˌriːˈvjuː"
 ],
 "design": [
 "dɪˈzaɪn"
@@ -1852,7 +1852,7 @@
 "ˈbreɪkpɔɪnt"
 ],
 "stack trace": [
-"stæk treɪs"
+"ˈstæk treɪs"
 ],
 "unit test": [
 "ˈjuːnɪt test",
@@ -1863,18 +1863,18 @@
 "ˌɪntəˈgreɪʃən test"
 ],
 "test case": [
-"test keɪs"
+"ˈtest keɪs"
 ],
 "edge case": [
-"edʒ keɪs"
+"ˈedʒ keɪs"
 ],
 "reproduce": [
 "riːprəˈdjuːs",
 "ˌriːprəˈduːs"
 ],
 "root cause": [
-"ruːt kɔːz",
-"ruːt kɑːz"
+"ˌruːt ˈkɔːz",
+"ˌruːt ˈkɑːz"
 ],
 "trigger": [
 "ˈtrɪgə",
@@ -1936,15 +1936,15 @@
 "ˈfleɪki"
 ],
 "smoke test": [
-"sməʊk test",
-"smoʊk test"
+"ˈsməʊk test",
+"ˈsmoʊk test"
 ],
 "load testing": [
 "ləʊd ˈtestɪŋ",
 "loʊd ˈtestɪŋ"
 ],
 "end-to-end test": [
-"end tuː end test"
+"ˌend tə ˈend test"
 ],
 "test-driven development": [
 "test ˈdrɪvən dɪˈveləpmənt"
@@ -2183,7 +2183,7 @@
 ],
 "distribution": [
 "dɪstrɪˈbjuːʃn",
-"ˌdɪstrəbˈjuːʃən"
+"ˌdɪstrəˈbjuːʃən"
 ],
 "clean": [
 "kliːn"
@@ -2391,8 +2391,8 @@
 "ˌoʊvərˈfɪtɪŋ"
 ],
 "fine-tune": [
-"faɪn tjuːn",
-"faɪn tuːn"
+"ˌfaɪn ˈtjuːn",
+"ˌfaɪn ˈtuːn"
 ],
 "inference": [
 "ˈɪnfərəns"
@@ -2551,8 +2551,8 @@
 "təˈpɑːlədʒi"
 ],
 "peer-to-peer": [
-"pɪə tuː pɪə",
-"pɪr tuː pɪr"
+"ˌpɪə tə ˈpɪə",
+"ˌpɪr tə ˈpɪr"
 ],
 "load balancer": [
 "ləʊd ˈbælənsə",
@@ -2804,11 +2804,11 @@
 ],
 "security": [
 "sɪˈkjʊərɪti",
-"sɪkˈjʊrəti"
+"sɪˈkjʊrəti"
 ],
 "secure": [
 "sɪˈkjʊə",
-"sɪkˈjʊr"
+"sɪˈkjʊr"
 ],
 "virus": [
 "ˈvaɪərəs",
@@ -2924,8 +2924,8 @@
 "ˈsænɪˌtaɪz"
 ],
 "brute force": [
-"bruːt fɔːs",
-"bruːt fɔːrs"
+"ˌbruːt ˈfɔːs",
+"ˌbruːt ˈfɔːrs"
 ],
 "penetration testing": [
 "ˌpenəˈtreɪʃən ˈtestɪŋ"
@@ -3174,8 +3174,8 @@
 "səˈluːʃən"
 ],
 "internship": [
-"ɪnˈtɜːnʃɪp",
-"ˈɪntərnˌʃɪp"
+"ˈɪntɜːnʃɪp",
+"ˈɪntɜːrnʃɪp"
 ],
 "résumé": [
 "ˈrezjʊmeɪ",
@@ -3214,7 +3214,7 @@
 "ˈfriːˌlæns"
 ],
 "full-stack": [
-"fʊl stæk"
+"ˌfʊl ˈstæk"
 ],
 "demo": [
 "ˈdeməʊ",
@@ -3262,8 +3262,8 @@
 "ˈhændoʊvər"
 ],
 "on call": [
-"ɒn kɔːl",
-"ɑːn kɔːl"
+"ˌɒn ˈkɔːl",
+"ˌɑːn ˈkɔːl"
 ],
 "minimum viable product": [
 "ˈmɪnɪməm ˈvaɪəbəl ˈprɒdəkt",

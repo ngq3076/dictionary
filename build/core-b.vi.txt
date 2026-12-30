@@ -53,7 +53,7 @@ victim|n=nạn nhân|The victims were taken to hospital.|Các nạn nhân đư�
 arrest|v=bắt giữ|n=vụ bắt giữ|The police arrested two men.|Cảnh sát bắt giữ hai người đàn ông.
 rid|v=giải thoát, loại bỏ|I want to get rid of these old clothes.|Tôi muốn bỏ hết đống quần áo cũ này.
 grand|a=lớn, tráng lệ|They stayed at a grand hotel.|Họ ở một khách sạn tráng lệ.
-mate|n=bạn, bạn bè|He went out with his mates.|Anh ấy đi chơi với bạn bè.
+mate|n=bạn, bạn bè|v=giao phối|He went out with his mates.|Anh ấy đi chơi với bạn bè.
 press|v=ấn, nhấn|n=báo chí|Press the button to start.|Nhấn nút để bắt đầu.
 mission|n=nhiệm vụ, sứ mệnh|Their mission is to help the poor.|Sứ mệnh của họ là giúp người nghèo.
 heaven|n=thiên đường|This beach is heaven.|Bãi biển này đúng là thiên đường.
@@ -377,7 +377,7 @@ possibility|n=khả năng|There is a possibility of snow.|Có khả năng có tu
 civil|a=dân sự, công dân|The country went through a civil war.|Đất nước trải qua một cuộc nội chiến.
 miserable|a=khổ sở, tồi tệ|I felt miserable all day.|Cả ngày tôi thấy khổ sở.
 assault|n=vụ hành hung|v=hành hung|He was arrested for assault.|Anh ta bị bắt vì hành hung.
-trail|n=đường mòn; dấu vết|Follow the trail to the lake.|Đi theo đường mòn ra hồ.
+trail|n=đường mòn; dấu vết|v=kéo lê, lê theo sau|Follow the trail to the lake.|Đi theo đường mòn ra hồ.
 option|n=lựa chọn|We have two options.|Chúng ta có hai lựa chọn.
 recall|v=nhớ lại; thu hồi|I can't recall his name.|Tôi không nhớ ra tên anh ấy.
 mighty|a=hùng mạnh|The mighty river flooded the town.|Con sông hung dữ nhấn chìm thị trấn.
@@ -460,7 +460,7 @@ equal|a=bằng nhau, bình đẳng|v=bằng|Cut the cake into equal pieces.|Cắ
 related|a=có liên quan; có họ hàng|Are you two related?|Hai bạn có họ hàng với nhau không?
 incredibly|r=vô cùng, cực kỳ|It was incredibly hot.|Trời nóng vô cùng.
 nerve|n=dây thần kinh; sự can đảm|He gets on my nerves.|Anh ta làm tôi phát cáu.
-stake|n=cọc; cổ phần, thứ có thể mất|Lives are at stake.|Nhiều mạng người đang bị đe dọa.
+stake|n=cọc; cổ phần, thứ có thể mất|v=đặt cược, mạo hiểm|Lives are at stake.|Nhiều mạng người đang bị đe dọa.
 port|n=cảng; cổng kết nối|The ship left the port.|Con tàu rời cảng.
 proceed|v=tiếp tục, tiến hành|Please proceed to gate 5.|Mời đi tiếp đến cổng số 5.
 landing|n=sự hạ cánh|We had a smooth landing.|Chúng tôi hạ cánh êm ái.
@@ -473,7 +473,7 @@ awkward|a=ngượng ngập, khó xử; vụng về|There was an awkward silence.
 pattern|n=hoa văn; mẫu, khuôn mẫu|I like the pattern on your shirt.|Tôi thích họa tiết trên áo bạn.
 aim|n=mục đích|v=nhắm tới|Our aim is to help students.|Mục đích của chúng tôi là giúp sinh viên.
 cliff|n=vách đá|Stay away from the edge of the cliff.|Tránh xa mép vách đá.
-nail|n=móng tay; cái đinh|Stop biting your nails.|Đừng cắn móng tay nữa.
+nail|n=móng tay; cái đinh|v=đóng đinh|Stop biting your nails.|Đừng cắn móng tay nữa.
 environment|n=môi trường|We must protect the environment.|Chúng ta phải bảo vệ môi trường.
 western|a=phía tây; phương Tây|He is used to western food.|Anh ấy quen đồ ăn phương Tây.
 ease|n=sự dễ dàng, thoải mái|v=làm dịu|She passed the test with ease.|Cô ấy đỗ bài kiểm tra dễ dàng.
@@ -526,11 +526,11 @@ occasion|n=dịp|She only wears it on special occasions.|Cô ấy chỉ mặc n�
 pulse|n=mạch, nhịp đập|The nurse checked my pulse.|Y tá bắt mạch cho tôi.
 signature|n=chữ ký|I need your signature here.|Tôi cần chữ ký của bạn ở đây.
 monitor|n=màn hình|v=theo dõi, giám sát|Doctors are monitoring her heart.|Bác sĩ đang theo dõi tim của bà ấy.
-yell|v=hét, la lối|Don't yell at me.|Đừng hét vào mặt tôi.
+yell|v=hét, la lối|n=tiếng hét|Don't yell at me.|Đừng hét vào mặt tôi.
 resist|v=chống lại, cưỡng lại|I can't resist chocolate.|Tôi không cưỡng lại được sô cô la.
 fantasy|n=điều tưởng tượng; thể loại kỳ ảo|He lives in a fantasy world.|Anh ấy sống trong thế giới tưởng tượng.
 passport|n=hộ chiếu|Don't forget your passport.|Đừng quên hộ chiếu.
-pitch|n=sân bóng; bài chào hàng; cao độ|The players walked onto the pitch.|Các cầu thủ bước ra sân.
+pitch|n=sân bóng; bài chào hàng; cao độ|v=ném; chào hàng|The players walked onto the pitch.|Các cầu thủ bước ra sân.
 hammer|n=cái búa|v=đóng bằng búa|Pass me the hammer.|Đưa tôi cái búa.
 spin|v=quay, xoay|n=sự quay|My head is spinning.|Đầu tôi quay cuồng.
 charm|n=sự duyên dáng, sức hút|The old town has a lot of charm.|Khu phố cổ rất có sức hút.
@@ -660,7 +660,7 @@ effective|a=hiệu quả|This is an effective way to learn.|Đây là cách họ
 plot|n=cốt truyện; âm mưu|v=âm mưu|The film has a complicated plot.|Bộ phim có cốt truyện phức tạp.
 proposal|n=đề xuất; lời cầu hôn|The board accepted the proposal.|Hội đồng chấp nhận đề xuất.
 blessing|n=phước lành, điều may mắn|The rain was a blessing.|Cơn mưa đúng là điều may.
-rage|n=cơn thịnh nộ|His face was red with rage.|Mặt anh ấy đỏ bừng vì giận.
+rage|n=cơn thịnh nộ|v=hoành hành, diễn ra dữ dội|His face was red with rage.|Mặt anh ấy đỏ bừng vì giận.
 recover|v=hồi phục; lấy lại|She is recovering from surgery.|Cô ấy đang hồi phục sau phẫu thuật.
 twist|v=vặn, xoắn|n=bước ngoặt bất ngờ|The story has an unexpected twist.|Câu chuyện có một cú xoay bất ngờ.
 leak|v=rò rỉ|n=chỗ rò|The roof is leaking.|Mái nhà bị dột.
@@ -698,7 +698,7 @@ limited|a=có hạn|We have limited time.|Chúng ta có ít thời gian.
 needle|n=cây kim|I need a needle and thread.|Tôi cần kim và chỉ.
 delicate|a=mỏng manh, tinh tế|Be careful, it's very delicate.|Cẩn thận, nó rất mỏng manh.
 independent|a=độc lập|She is an independent woman.|Cô ấy là người phụ nữ độc lập.
-executive|n=giám đốc điều hành|a=điều hành|He is a senior executive.|Ông ấy là lãnh đạo cấp cao.
+executive|n=cán bộ quản lý cấp cao|a=điều hành|He is a senior executive.|Ông ấy là lãnh đạo cấp cao.
 weakness|n=điểm yếu|What is your biggest weakness?|Điểm yếu lớn nhất của bạn là gì?
 permit|n=giấy phép|v=cho phép|You need a work permit.|Bạn cần giấy phép lao động.
 northern|a=phía bắc|They live in northern Italy.|Họ sống ở miền bắc nước Ý.

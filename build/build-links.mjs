@@ -83,7 +83,11 @@ for (const line of [...lines('phrasal.vi.txt'), ...lines('phrasal-them.vi.txt')]
     outside.add(verb)
     continue
   }
-  for (const [rest, vi] of pairs(body, `phrasal ${verb}`)) if (!addPhrase(verb, 'p', `${verb} ${rest}`, vi)) problems.push(`phrasal: lặp "${verb} ${rest}"`)
+  for (const [text, vi] of pairs(body, `phrasal ${verb}`)) {
+    // Tệp phrasal.vi.txt chỉ ghi tiểu từ ("out"), phrasal-them.vi.txt ghi cả cụm ("breathe out").
+    const phrase = text.startsWith(`${verb} `) ? text : `${verb} ${text}`
+    if (!addPhrase(verb, 'p', phrase, vi)) problems.push(`phrasal: lặp "${phrase}"`)
+  }
 }
 const LIGHT = new Set('be not all more most other same such own very too just now then here there up down out off on in over away back'.split(' '))
 const cross = [], own = new Set()

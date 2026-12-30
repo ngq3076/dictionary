@@ -699,3 +699,4 @@ internship: do an ~ = đi thực tập; summer ~ = thực tập hè; paid ~ = th
 freelance: ~ work = việc tự do; ~ designer = nhà thiết kế tự do; work ~ = làm tự do
 researcher: medical ~ = nhà nghiên cứu y học; researchers found that = các nhà nghiên cứu phát hiện rằng
 lifeguard: ~ on duty = nhân viên cứu hộ đang trực
+doze: have a ~ = chợp mắt một lát

@@ -54,14 +54,14 @@ canteen|n=căng tin|We have lunch in the school canteen.|Chúng tôi ăn trưa �
 ration|n=khẩu phần|Each soldier got a daily ration of food.|Mỗi người lính nhận một khẩu phần ăn hằng ngày.|k:daily ration = khẩu phần hằng ngày; food ration = khẩu phần ăn
 sex|n=giới tính; tình dục|The form asks for your age and sex.|Mẫu đơn hỏi tuổi và giới tính của bạn.|k:the opposite sex = người khác giới; sex education = giáo dục giới tính
 rolling|a=nhấp nhô thoai thoải|The house looks over rolling hills.|Ngôi nhà nhìn ra những ngọn đồi thoai thoải.|k:rolling hills = đồi thoai thoải
-fifth|n=một phần năm|A fifth of the students were absent.|Một phần năm số học sinh vắng mặt.|k:a fifth of = một phần năm của; two fifths = hai phần năm
+fifth|n=một phần năm|a=thứ năm|A fifth of the students were absent.|Một phần năm số học sinh vắng mặt.|k:a fifth of = một phần năm của; two fifths = hai phần năm
 bust|v=làm hỏng, làm vỡ (thân mật)|He busted his phone yesterday.|Hôm qua anh ấy làm hỏng điện thoại.|k:go bust = phá sản
 vice|n=thói xấu, tật xấu|Smoking is his only vice.|Hút thuốc là thói xấu duy nhất của anh ấy.|k:vice president = phó chủ tịch; vice versa = và ngược lại
 forth|r=ra phía trước (trang trọng)|He walked back and forth in the room.|Anh ấy đi đi lại lại trong phòng.|k:back and forth = qua lại, tới lui; and so forth = vân vân
 fetch|v=đi lấy về, đi đón về|Could you fetch my glasses, please?|Bạn đi lấy giúp tôi cái kính nhé?|k:fetch water = đi lấy nước; go and fetch = đi lấy
 strip|n=dải, mảnh dài hẹp|v=lột bỏ, cởi đồ|Cut the paper into strips.|Cắt giấy thành các dải.|k:a strip of paper = một dải giấy; comic strip = truyện tranh ngắn
 threatening|a=đe dọa, đáng sợ|She received a threatening letter.|Cô ấy nhận được một lá thư đe dọa.|k:threatening letter = thư đe dọa; threatening behaviour = hành vi đe dọa
-hop|n=cú nhảy lò cò; chuyến bay ngắn|It is just a short hop by plane.|Chỉ là một chặng bay ngắn.|k:hip hop = nhạc hip hop; short hop = chặng ngắn
+hop|n=cú nhảy lò cò; chuyến bay ngắn|v=nhảy lò cò, nhảy|It is just a short hop by plane.|Chỉ là một chặng bay ngắn.|k:hip hop = nhạc hip hop; short hop = chặng ngắn
 divine|a=thuộc thần thánh, thiêng liêng|They believed the king had divine power.|Họ tin rằng nhà vua có quyền năng thần thánh.|k:divine power = quyền năng thần thánh
 pound|n=bảng Anh; cân Anh (0,45 kg)|The book costs ten pounds.|Quyển sách giá mười bảng.|k:a pound of = một cân Anh; ten-pound note = tờ mười bảng
 closely|r=chặt chẽ; kỹ lưỡng|The two problems are closely related.|Hai vấn đề liên quan chặt chẽ với nhau.|k:closely related = liên quan chặt chẽ; look closely at = nhìn kỹ; work closely with = làm việc sát với
@@ -100,7 +100,7 @@ swell|v=sưng lên, phồng lên|My ankle began to swell.|Mắt cá chân tôi b
 aggressive|a=hung hăng; quyết liệt|Some dogs are aggressive to strangers.|Một số con chó hung hăng với người lạ.|k:aggressive behaviour = hành vi hung hăng; become aggressive = trở nên hung hăng
 pale|a=xanh xao; nhạt màu|You look pale. Are you ill?|Trông bạn xanh xao. Bạn ốm à?|k:turn pale = tái mặt; pale blue = xanh nhạt; pale skin = da nhợt nhạt
 visual|a=thuộc thị giác, hình ảnh|Teachers use visual aids in class.|Giáo viên dùng đồ dùng trực quan trên lớp.|k:visual aids = đồ dùng trực quan; visual effects = hiệu ứng hình ảnh; visual arts = nghệ thuật thị giác
-fuss|n=sự làm ầm lên|Don't make a fuss about nothing.|Đừng làm ầm lên vì chuyện không đâu.|k:make a fuss = làm ầm lên; make a fuss of = chăm chút
+fuss|n=sự làm ầm lên|v=làm ầm lên, lo lắng thái quá|Don't make a fuss about nothing.|Đừng làm ầm lên vì chuyện không đâu.|k:make a fuss = làm ầm lên; make a fuss of = chăm chút
 tin|n=thiếc; hộp thiếc, lon|Open a tin of tomatoes.|Mở một hộp cà chua đi.|k:a tin of = một hộp; tin opener = đồ khui hộp
 mere|a=chỉ là, vẻn vẹn|He won by a mere two points.|Anh ấy thắng vẻn vẹn hai điểm.|k:a mere = chỉ vẻn vẹn; the mere fact that = chỉ riêng việc
 storage|n=việc lưu trữ; chỗ chứa|My phone has no storage left.|Điện thoại của tôi hết bộ nhớ.|k:storage space = chỗ chứa; data storage = lưu trữ dữ liệu; cloud storage = lưu trữ đám mây
@@ -296,7 +296,7 @@ artistic|a=thuộc nghệ thuật; có khiếu nghệ thuật|My brother is very
 atomic|a=thuộc nguyên tử|The atomic bomb killed thousands of people.|Bom nguyên tử đã giết hàng nghìn người.|k:atomic bomb = bom nguyên tử; atomic energy = năng lượng nguyên tử
 sensation|n=cảm giác; sự náo động|I had a burning sensation in my throat.|Tôi có cảm giác bỏng rát ở họng.|k:burning sensation = cảm giác bỏng rát; cause a sensation = gây xôn xao
 delight|n=sự vui sướng|v=làm vui thích|The children laughed with delight.|Bọn trẻ cười vui sướng.|k:to my delight = tôi rất vui là; take delight in = lấy làm thích thú
-caution|n=sự thận trọng|Drive with caution in the rain.|Lái xe thận trọng khi trời mưa.|k:with caution = một cách thận trọng; exercise caution = cẩn trọng
+caution|n=sự thận trọng|v=cảnh báo|Drive with caution in the rain.|Lái xe thận trọng khi trời mưa.|k:with caution = một cách thận trọng; exercise caution = cẩn trọng
 thorough|a=kỹ lưỡng, triệt để|The doctor gave me a thorough check.|Bác sĩ kiểm tra tôi kỹ lưỡng.|k:thorough investigation = điều tra kỹ; thorough understanding = hiểu thấu đáo
 realistic|a=thực tế; giống thật|Set realistic goals for yourself.|Hãy đặt mục tiêu thực tế cho mình.|k:realistic goal = mục tiêu thực tế; be realistic about = thực tế về
 sufficient|a=đủ|We have sufficient time to finish.|Chúng ta có đủ thời gian để hoàn thành.|k:sufficient time = đủ thời gian; sufficient evidence = đủ bằng chứng
@@ -337,7 +337,7 @@ curly|a=xoăn|She has long curly hair.|Cô ấy có mái tóc dài xoăn.|k:curl
 relatively|r=tương đối, khá|The hotel is relatively cheap.|Khách sạn này tương đối rẻ.|k:relatively easy = tương đối dễ; relatively small = tương đối nhỏ
 numerous|a=nhiều, đông đảo|I've been there on numerous occasions.|Tôi đã đến đó nhiều lần.|k:numerous times = nhiều lần; too numerous to mention = nhiều không kể hết
 flock|n=đàn (chim, cừu)|A flock of birds flew over the house.|Một đàn chim bay qua nhà.|k:a flock of birds = một đàn chim; a flock of sheep = một đàn cừu
-glimpse|n=cái nhìn thoáng qua|I caught a glimpse of her in the crowd.|Tôi thoáng thấy cô ấy trong đám đông.|k:catch a glimpse of = thoáng thấy; brief glimpse = cái nhìn thoáng
+glimpse|n=cái nhìn thoáng qua|v=thoáng thấy|I caught a glimpse of her in the crowd.|Tôi thoáng thấy cô ấy trong đám đông.|k:catch a glimpse of = thoáng thấy; brief glimpse = cái nhìn thoáng
 newly|r=mới, vừa mới|They live in a newly built house.|Họ sống trong ngôi nhà mới xây.|k:newly married = mới cưới; newly built = mới xây
 distribution|n=sự phân phối, phân bố|The distribution of food was slow.|Việc phân phát thức ăn diễn ra chậm.|k:distribution of wealth = phân phối của cải; distribution channel = kênh phân phối
 apparent|a=rõ ràng; có vẻ như|It was apparent that he was tired.|Rõ ràng là anh ấy mệt.|k:for no apparent reason = không rõ lý do; become apparent = trở nên rõ ràng
@@ -392,14 +392,14 @@ disturbance|n=sự làm phiền; vụ náo động|I need to work without distur
 motivation|n=động lực|What is your motivation for learning English?|Động lực học tiếng Anh của bạn là gì?|k:lack motivation = thiếu động lực; motivation for = động lực để; strong motivation = động lực mạnh
 stressful|a=căng thẳng, gây áp lực|Moving house is stressful.|Chuyển nhà rất căng thẳng.|k:stressful job = công việc áp lực; stressful situation = tình huống căng thẳng
 bathe|v=tắm; rửa (vết thương)|Bathe the wound with clean water.|Rửa vết thương bằng nước sạch.|k:bathe a baby = tắm cho em bé
-stem|v=bắt nguồn (từ)|Many problems stem from a lack of money.|Nhiều vấn đề bắt nguồn từ thiếu tiền.|k:stem from = bắt nguồn từ
+stem|v=bắt nguồn (từ)|n=thân cây, cuống|Many problems stem from a lack of money.|Nhiều vấn đề bắt nguồn từ thiếu tiền.|k:stem from = bắt nguồn từ
 nod|v=gật đầu|n=cái gật đầu|She nodded and smiled.|Cô ấy gật đầu và mỉm cười.|k:nod your head = gật đầu; nod off = ngủ gật; give a nod = gật đầu
 combine|v=kết hợp|The course combines theory with practice.|Khóa học kết hợp lý thuyết với thực hành.|k:combine with = kết hợp với; combine work and pleasure = vừa làm vừa chơi
 limp|v=đi khập khiễng|He limped off the field.|Anh ấy khập khiễng rời sân.|k:walk with a limp = đi khập khiễng
 hazard|n=mối nguy hiểm|Smoking is a health hazard.|Hút thuốc là mối nguy cho sức khỏe.|k:health hazard = mối nguy sức khỏe; fire hazard = nguy cơ cháy
 significance|n=tầm quan trọng, ý nghĩa|Few people understood the significance of the event.|Ít người hiểu ý nghĩa của sự kiện.|k:great significance = ý nghĩa lớn; cultural significance = ý nghĩa văn hóa
 illegally|r=bất hợp pháp|The car was illegally parked.|Chiếc xe bị đỗ sai luật.|k:illegally parked = đỗ sai chỗ; illegally download = tải lậu
-trim|n=việc cắt tỉa cho gọn|I just need a trim, please.|Tôi chỉ cần tỉa gọn thôi.|k:have a trim = tỉa tóc; in good trim = trong tình trạng tốt
+trim|n=việc cắt tỉa cho gọn|v=cắt tỉa|I just need a trim, please.|Tôi chỉ cần tỉa gọn thôi.|k:have a trim = tỉa tóc; in good trim = trong tình trạng tốt
 substantial|a=đáng kể, lớn|They won a substantial amount of money.|Họ thắng một khoản tiền lớn.|k:substantial amount = lượng lớn; substantial increase = tăng đáng kể
 emerge|v=xuất hiện, nổi lên|The sun emerged from behind the clouds.|Mặt trời ló ra sau đám mây.|k:emerge from = xuất hiện từ; emerge as = nổi lên như
 occasional|a=thỉnh thoảng|He enjoys an occasional cup of coffee.|Thỉnh thoảng anh ấy thích uống một tách cà phê.|k:occasional rain = thỉnh thoảng có mưa
@@ -430,7 +430,7 @@ occupy|v=chiếm; ở|The bed occupies most of the room.|Cái giường chiếm 
 prejudice|n=định kiến|We must fight against racial prejudice.|Ta phải chống lại định kiến chủng tộc.|k:racial prejudice = định kiến chủng tộc; prejudice against = định kiến với
 attach|v=đính kèm, gắn vào|I attached a photo to the email.|Tôi đính kèm một tấm ảnh vào thư.|k:attach a file = đính kèm tệp; attach to = gắn vào; attach importance to = coi trọng
 typically|r=thường thì, điển hình|The course typically lasts three months.|Khóa học thường kéo dài ba tháng.|k:typically Vietnamese = đặc trưng Việt Nam
-spiral|a=hình xoắn ốc|They climbed the spiral stairs.|Họ leo cầu thang xoắn ốc.|k:spiral staircase = cầu thang xoắn ốc
+spiral|a=hình xoắn ốc|n=hình xoắn ốc|They climbed the spiral stairs.|Họ leo cầu thang xoắn ốc.|k:spiral staircase = cầu thang xoắn ốc
 correction|n=sự sửa lỗi|The teacher made some corrections to my essay.|Giáo viên sửa vài chỗ trong bài của tôi.|k:make a correction = sửa lỗi; error correction = việc sửa lỗi
 frequent|a=thường xuyên|He is a frequent visitor here.|Anh ấy là khách quen ở đây.|k:frequent visitor = khách hay lui tới; frequent use = sử dụng thường xuyên
 negotiation|n=cuộc đàm phán|The negotiations lasted for months.|Các cuộc đàm phán kéo dài nhiều tháng.|k:open to negotiation = có thể thương lượng; enter into negotiations = bắt đầu đàm phán
@@ -493,7 +493,7 @@ inhale|v=hít vào|Inhale slowly through your nose.|Hít vào chậm rãi bằng
 resemble|v=giống với|She resembles her mother.|Cô ấy giống mẹ.|k:closely resemble = rất giống
 fragment|n=mảnh vỡ, mảnh|They found fragments of glass on the floor.|Họ tìm thấy mảnh kính vỡ trên sàn.|k:a fragment of = một mảnh; sentence fragment = câu thiếu thành phần
 differ|v=khác nhau|Our opinions differ on this.|Ý kiến chúng tôi khác nhau về chuyện này.|k:differ from = khác với; differ in = khác nhau về; opinions differ = ý kiến khác nhau
-forecast|n=dự báo|The weather forecast says it will rain.|Dự báo thời tiết nói trời sẽ mưa.|k:weather forecast = dự báo thời tiết; sales forecast = dự báo doanh số
+forecast|n=dự báo|v=dự báo|The weather forecast says it will rain.|Dự báo thời tiết nói trời sẽ mưa.|k:weather forecast = dự báo thời tiết; sales forecast = dự báo doanh số
 retail|n=bán lẻ|He works in retail.|Anh ấy làm trong ngành bán lẻ.|k:retail price = giá bán lẻ; retail store = cửa hàng bán lẻ
 genetically|r=về mặt di truyền|Some crops are genetically modified.|Một số cây trồng được biến đổi gen.|k:genetically modified = biến đổi gen
 unwell|a=không khỏe|I'm feeling unwell today.|Hôm nay tôi thấy không khỏe.|k:feel unwell = thấy không khỏe
@@ -547,7 +547,7 @@ knit|v=đan len|My grandmother knitted this scarf.|Bà tôi đan cái khăn này
 unfit|a=không phù hợp; không đủ sức khỏe|The water is unfit to drink.|Nước này không uống được.|k:unfit for = không phù hợp với; unfit to drink = không uống được
 prosperous|a=thịnh vượng|It is a prosperous city.|Đó là một thành phố thịnh vượng.|k:prosperous country = đất nước thịnh vượng; prosperous New Year = năm mới phát tài
 disagreement|n=sự bất đồng|We had a disagreement about money.|Chúng tôi bất đồng về chuyện tiền bạc.|k:have a disagreement = có bất đồng; disagreement over = bất đồng về
-swarm|n=đàn, bầy (côn trùng)|A swarm of bees flew past.|Một đàn ong bay ngang qua.|k:a swarm of bees = một đàn ong
+swarm|n=đàn, bầy (côn trùng)|v=tràn vào, bu đầy|A swarm of bees flew past.|Một đàn ong bay ngang qua.|k:a swarm of bees = một đàn ong
 imitate|v=bắt chước|Children often imitate their parents.|Trẻ con thường bắt chước bố mẹ.|k:imitate a voice = bắt chước giọng
 disable|v=vô hiệu hóa, tắt|Disable the alarm before you enter.|Tắt báo động trước khi vào.|k:disable notifications = tắt thông báo
 reproduce|v=sao chép, tái tạo; sinh sản|The machine can reproduce the sound exactly.|Máy có thể tái tạo chính xác âm thanh.|k:reproduce a bug = tái hiện lỗi (phần mềm)
@@ -555,7 +555,7 @@ evident|a=hiển nhiên, rõ ràng|It was evident that she was happy.|Rõ ràng 
 coastal|a=ven biển|Da Nang is a coastal city.|Đà Nẵng là thành phố ven biển.|k:coastal city = thành phố ven biển; coastal area = vùng ven biển
 outline|n=dàn ý; đường viền|v=phác thảo, nêu ý chính|Write an outline before your essay.|Hãy viết dàn ý trước khi viết bài.|k:write an outline = viết dàn ý; a rough outline = dàn ý sơ lược
 residential|a=thuộc khu dân cư|They live in a quiet residential area.|Họ sống ở khu dân cư yên tĩnh.|k:residential area = khu dân cư
-boast|n=lời khoe khoang|His boast turned out to be false.|Lời khoe của anh ta hóa ra là sai.|k:boast about = khoe về
+boast|n=lời khoe khoang|v=khoe khoang|His boast turned out to be false.|Lời khoe của anh ta hóa ra là sai.|k:boast about = khoe về
 likeness|n=sự giống nhau|There is a strong likeness between the sisters.|Hai chị em rất giống nhau.|k:family likeness = nét giống nhau trong nhà
 auxiliary|a=phụ trợ|"Have" can be an auxiliary verb.|"Have" có thể là trợ động từ.|k:auxiliary verb = trợ động từ
 abundance|n=sự dồi dào|There is an abundance of fruit in summer.|Mùa hè có dồi dào trái cây.|k:in abundance = dồi dào; an abundance of = rất nhiều
@@ -583,7 +583,7 @@ animated|a=sôi nổi; hoạt hình|They had an animated discussion.|Họ thảo
 continually|r=liên tục, cứ mãi|She continually asks questions.|Cô ấy cứ hỏi liên tục.|k:continually change = thay đổi liên tục
 unfold|v=mở ra; diễn ra dần|He unfolded the map.|Anh ấy mở tấm bản đồ ra.|k:unfold a map = mở bản đồ; the story unfolds = câu chuyện dần diễn ra
 accessible|a=dễ tiếp cận, vào được|The museum is accessible to wheelchairs.|Bảo tàng có lối cho xe lăn.|k:accessible to = dễ tiếp cận với; easily accessible = dễ tiếp cận
-upward|a=hướng lên trên|Prices show an upward trend.|Giá có xu hướng tăng.|k:upward trend = xu hướng tăng
+upward|a=hướng lên trên|r=lên phía trên|Prices show an upward trend.|Giá có xu hướng tăng.|k:upward trend = xu hướng tăng
 meditate|v=ngồi thiền|She meditates for ten minutes a day.|Cô ấy ngồi thiền mười phút mỗi ngày.|k:meditate on = suy ngẫm về
 improper|a=không đúng, không phù hợp|Improper use of the machine is dangerous.|Dùng máy sai cách rất nguy hiểm.|k:improper use = sử dụng sai cách
 widespread|a=lan rộng, phổ biến|There is widespread support for the idea.|Ý tưởng này được ủng hộ rộng rãi.|k:widespread support = ủng hộ rộng rãi; widespread damage = thiệt hại trên diện rộng
@@ -596,7 +596,7 @@ owing|a=còn nợ; do, vì|The flight was late owing to bad weather.|Chuyến ba
 specialize|v=chuyên về|She specializes in web design.|Cô ấy chuyên về thiết kế web.|k:specialize in = chuyên về
 outward|a=bên ngoài|There was no outward sign of pain.|Bề ngoài không có dấu hiệu đau đớn.|k:outward appearance = vẻ bề ngoài
 similarly|r=tương tự|Similarly, plants also need water.|Tương tự, cây cũng cần nước.|k:similarly priced = có giá tương tự
-decrease|n=sự giảm|There was a decrease in sales.|Doanh số đã giảm.|k:decrease in = sự giảm về; on the decrease = đang giảm
+decrease|n=sự giảm|v=giảm|There was a decrease in sales.|Doanh số đã giảm.|k:decrease in = sự giảm về; on the decrease = đang giảm
 abundant|a=dồi dào|Fish are abundant in this river.|Sông này rất nhiều cá.|k:abundant supply = nguồn cung dồi dào
 cultivate|v=trồng trọt; trau dồi|Farmers cultivate rice here.|Nông dân trồng lúa ở đây.|k:cultivate the land = canh tác; cultivate a habit = rèn thói quen
 evenly|r=đều|Spread the butter evenly.|Phết bơ cho đều.|k:spread evenly = phết đều; evenly divided = chia đều
@@ -721,7 +721,7 @@ curtain|n=rèm, màn|Please close the curtains.|Làm ơn kéo rèm lại.|k:draw
 journal|n=tạp chí chuyên ngành; nhật ký|She keeps a journal in English.|Cô ấy viết nhật ký bằng tiếng Anh.|k:keep a journal = viết nhật ký; medical journal = tạp chí y khoa
 pond|n=ao|There are fish in the pond.|Trong ao có cá.|k:fish pond = ao cá; garden pond = ao vườn
 jar|n=lọ, hũ|I opened a jar of jam.|Tôi mở một lọ mứt.|k:a jar of = một lọ; glass jar = lọ thủy tinh
-lodge|n=nhà nghỉ nhỏ (vùng núi, rừng)|We stayed in a mountain lodge.|Chúng tôi ở một nhà nghỉ trên núi.|k:lodge a complaint = nộp đơn khiếu nại; ski lodge = nhà nghỉ trượt tuyết
+lodge|n=nhà nghỉ nhỏ (vùng núi, rừng)|v=nộp (đơn khiếu nại)|We stayed in a mountain lodge.|Chúng tôi ở một nhà nghỉ trên núi.|k:lodge a complaint = nộp đơn khiếu nại; ski lodge = nhà nghỉ trượt tuyết
 antique|n=đồ cổ|a=cổ|He collects antique clocks.|Ông ấy sưu tầm đồng hồ cổ.|k:antique shop = tiệm đồ cổ; antique furniture = đồ gỗ cổ
 haunt|v=ám ảnh; (ma) ám|The memory still haunts her.|Ký ức đó vẫn ám ảnh cô ấy.|k:haunted house = nhà ma ám
 slope|n=dốc, sườn dốc|The house stands on a steep slope.|Ngôi nhà nằm trên sườn dốc.|k:steep slope = dốc đứng; ski slope = dốc trượt tuyết
@@ -783,9 +783,9 @@ newcomer|n=người mới đến|She is a newcomer to the city.|Cô ấy là ng�
 supporter|n=người ủng hộ, cổ động viên|Football supporters filled the streets.|Cổ động viên bóng đá đổ ra kín đường.|k:football supporter = cổ động viên bóng đá; strong supporter = người ủng hộ mạnh mẽ
 enthusiast|n=người say mê|He is a chess enthusiast.|Anh ấy mê cờ vua.|k:football enthusiast = người mê bóng đá
 register|v=đăng ký|n=sổ đăng ký, sổ điểm danh|You can register for the course online.|Bạn có thể đăng ký khóa học trên mạng.|k:register for = đăng ký; cash register = máy tính tiền; register with = đăng ký tại
-lecture|n=bài giảng (đại học)|I have a lecture at nine.|Tôi có tiết học lúc chín giờ.|k:attend a lecture = dự giảng; give a lecture = giảng bài; lecture hall = giảng đường
+lecture|n=bài giảng (đại học)|v=giảng bài|I have a lecture at nine.|Tôi có tiết học lúc chín giờ.|k:attend a lecture = dự giảng; give a lecture = giảng bài; lecture hall = giảng đường
 era|n=thời đại, kỷ nguyên|We live in the digital era.|Chúng ta sống trong kỷ nguyên số.|k:the end of an era = kết thúc một thời; modern era = thời hiện đại
-institute|n=viện, học viện|He works at a research institute.|Anh ấy làm ở một viện nghiên cứu.|k:research institute = viện nghiên cứu
+institute|n=viện, học viện|v=thiết lập, đặt ra|He works at a research institute.|Anh ấy làm ở một viện nghiên cứu.|k:research institute = viện nghiên cứu
 organ|n=cơ quan nội tạng; đàn organ|The heart is a vital organ.|Tim là cơ quan sống còn.|k:vital organ = cơ quan sống còn; organ donor = người hiến tạng; internal organs = nội tạng
 engineering|n=ngành kỹ thuật|My brother studies engineering.|Anh tôi học ngành kỹ thuật.|k:software engineering = kỹ thuật phần mềm; civil engineering = kỹ thuật xây dựng; engineering student = sinh viên kỹ thuật
 philosophy|n=triết học; triết lý|She teaches philosophy at a university.|Cô ấy dạy triết học ở đại học.|k:philosophy of life = triết lý sống
@@ -794,7 +794,7 @@ civilization|n=nền văn minh|Egypt had an ancient civilization.|Ai Cập từn
 phrase|n=cụm từ|Learn the whole phrase, not just the word.|Hãy học cả cụm, đừng chỉ học từ lẻ.|k:useful phrase = cụm từ hữu ích; set phrase = cụm từ cố định
 chemistry|n=hóa học; sự hợp nhau|We did an experiment in chemistry class.|Chúng tôi làm thí nghiệm trong giờ hóa.|k:chemistry lesson = tiết hóa; chemistry between = sự ăn ý giữa
 logic|n=logic, lý lẽ|I don't understand the logic of his plan.|Tôi không hiểu logic trong kế hoạch của anh ấy.|k:follow the logic = hiểu lập luận; business logic = logic nghiệp vụ
-compound|n=hợp chất; từ ghép|Water is a compound of hydrogen and oxygen.|Nước là hợp chất của hydro và oxy.|k:chemical compound = hợp chất hóa học; compound noun = danh từ ghép
+compound|n=hợp chất; từ ghép|v=làm trầm trọng thêm|Water is a compound of hydrogen and oxygen.|Nước là hợp chất của hydro và oxy.|k:chemical compound = hợp chất hóa học; compound noun = danh từ ghép
 literature|n=văn học|She loves English literature.|Cô ấy yêu văn học Anh.|k:English literature = văn học Anh; a work of literature = tác phẩm văn học
 scholarship|n=học bổng|He won a scholarship to study abroad.|Anh ấy giành được học bổng du học.|k:win a scholarship = giành học bổng; apply for a scholarship = xin học bổng; full scholarship = học bổng toàn phần
 initial|a=ban đầu|n=chữ cái đầu tên|My initial reaction was surprise.|Phản ứng ban đầu của tôi là ngạc nhiên.|k:initial stage = giai đoạn đầu; initial reaction = phản ứng ban đầu
@@ -841,7 +841,7 @@ democracy|n=nền dân chủ|People fought for democracy.|Người dân đấu t
 invasion|n=cuộc xâm lược|The country was ready for an invasion.|Đất nước đã sẵn sàng đối phó xâm lược.|k:invasion of privacy = xâm phạm đời tư; foreign invasion = ngoại xâm
 celebrity|n=người nổi tiếng|She became a celebrity overnight.|Cô ấy nổi tiếng chỉ sau một đêm.|k:celebrity gossip = chuyện hậu trường người nổi tiếng; local celebrity = người nổi tiếng trong vùng
 suspicion|n=sự nghi ngờ|He was arrested on suspicion of murder.|Anh ta bị bắt vì nghi giết người.|k:on suspicion of = vì bị nghi; arouse suspicion = gây nghi ngờ; under suspicion = bị nghi ngờ
-collapse|v=sụp đổ; ngã quỵ|The roof collapsed under the snow.|Mái nhà sập vì tuyết.|k:collapse from exhaustion = ngã quỵ vì kiệt sức
+collapse|v=sụp đổ; ngã quỵ|n=sự sụp đổ|The roof collapsed under the snow.|Mái nhà sập vì tuyết.|k:collapse from exhaustion = ngã quỵ vì kiệt sức
 survivor|n=người sống sót|There were only two survivors.|Chỉ có hai người sống sót.|k:sole survivor = người sống sót duy nhất; cancer survivor = người chiến thắng ung thư
 poverty|n=sự nghèo đói|Many people still live in poverty.|Nhiều người vẫn sống trong nghèo đói.|k:live in poverty = sống trong nghèo đói; poverty line = chuẩn nghèo; reduce poverty = giảm nghèo
 medium|a=cỡ vừa, trung bình|n=phương tiện truyền đạt|I'd like a medium coffee, please.|Cho tôi một cà phê cỡ vừa.|k:medium size = cỡ vừa; medium heat = lửa vừa; social media = mạng xã hội

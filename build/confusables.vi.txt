@@ -861,3 +861,4 @@ volume = âm lượng; column = cột; volunteer = tình nguyện viên; volunta
 wage = tiền lương; wedge = cái nêm; edge = cạnh; badge = huy hiệu | Minimum wage là lương tối thiểu.
 witness = nhân chứng; fitness = thể lực; wilderness = vùng hoang dã; business = kinh doanh | Eye witness là người tận mắt thấy.
 worthy = xứng đáng; worth = đáng giá; worthwhile = đáng công; wealthy = giàu | Be worth + V-ing.
+chauffeur = tài xế riêng; chauffer = lò than nhỏ (từ hiếm) | Tài xế viết đủ -eur, đuôi chỉ người trong tiếng Pháp như entrepreneur.

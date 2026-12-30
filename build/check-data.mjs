@@ -124,6 +124,11 @@ for (const e of byWord.values()) if (!e.d && e.ipa && !/[ -]/.test(e.w)) {
   if (/(er|or)$/.test(e.w) && !/(ə|ɜː|ɔː|eə|ɪə|eɪ|r)$/.test(e.ipa)) fail(`"${e.w}": phiên âm "${e.ipa}" mất âm cuối`)
   if (!e.ipa.includes('ˈ') && e.ipa.match(VOWEL)?.length > 1) fail(`"${e.w}": phiên âm "${e.ipa}" thiếu dấu nhấn`)
 }
+// Cụm nhiều từ cũng phải có dấu nhấn; dấu nhấn đứng trước cả cụm phụ âm (secure /sɪˈkjʊr/, không phải /sɪkˈjʊr/). Soát 30/12/2026.
+for (const e of byWord.values()) if (!e.d) for (const ipa of [e.ipa, e.us]) if (ipa) {
+  if (/[ -]/.test(e.w) && !ipa.includes('ˈ')) fail(`"${e.w}": phiên âm "${ipa}" thiếu dấu nhấn`)
+  if (/[pbfvmkgtdhszʃʒθð]ˈj/.test(ipa)) fail(`"${e.w}": phiên âm "${ipa}" đặt sai chỗ dấu nhấn`)
+}
 // Từ chức năng, dạng biến đổi.
 const small = new Map(extra['chuc-nang'].map((e) => [e.w, e]))
 for (const e of small.values()) if (!isText(e.ipa) || !e.m.length || !e.x.every((pair) => pair.length === 2 && pair.every(isText))) fail(`"${e.w}": mục phụ thiếu phần`)
@@ -164,6 +169,7 @@ for (const item of linkIndex.files) {
       const list = link[kind] ?? []
       if (list.length && !(link[count] >= 0 && link[count] <= list.length)) fail(`${name}: "${count}" sai`)
       if (new Set(list.map(([phrase]) => phrase)).size !== list.length) fail(`${name}: cụm lặp`)
+      for (const [phrase] of list) if (phrase.startsWith(`${word} ${word} `)) fail(`${name}: cụm lặp chữ "${phrase}"`)
       for (const [phrase, vi, en] of list) if (!isText(phrase) || !(isText(vi) || (vi === '' && isText(en))) || /[~=;]$/.test(phrase)) fail(`${name}: cụm lỗi "${phrase}"`)
     }
   }

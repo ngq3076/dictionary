@@ -381,3 +381,7 @@ attach: to = gắn vào
 restrict: to = giới hạn ở
 surround: with = bao quanh bằng
 retire: from = nghỉ hưu khỏi
+fuss: over = chăm chút, lo lắng quá mức cho
+swarm: with = nhung nhúc, đầy nhóc
+trail: off = (giọng nói) nhỏ dần rồi tắt; behind = tụt lại phía sau
+rage: against = nổi giận chống lại

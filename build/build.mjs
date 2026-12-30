@@ -464,6 +464,12 @@ const examplesFor = (word, entry, posList) => {
 const seeds = Object.entries(curated('topics.seed.json')).filter(([id]) => !id.startsWith('_'))
 const seedTopic = new Map()
 for (const [topic, list] of seeds) for (const word of list.split(/\s+/)) if (word && !seedTopic.has(word)) seedTopic.set(word, topic)
+// Chủ đề xếp tay (chu-de.vi.txt) thắng mọi cách đoán bên dưới. Từ ở nhiều nhóm thì nhóm sau thắng.
+const handTopic = new Map(readFileSync(join(HERE, 'chu-de.vi.txt'), 'utf8').split('\n').filter((l) => l && l[0] !== '#').flatMap((l) => {
+  const [topic, list] = l.split(/:(.*)/s)
+  if (!TOPICS[topic]) throw new Error(`chu-de.vi.txt: chủ đề "${topic}" không có`)
+  return list.split(',').map((w) => [w.trim().toLowerCase(), topic])
+}))
 const LABEL_TOPIC = {
   'Work and Jobs': 'work', 'Work and jobs': 'work', Education: 'school', Language: 'school', 'Objects and rooms': 'home',
   'House and home, environment': 'home', 'News, lifestyles and current affairs': 'society', Media: 'society',
@@ -492,6 +498,7 @@ const wideTopic = (word, pos) => {
   return roots.some((w) => synsets.get(senseIndex.get(`n:${w}`)?.[0])?.lex === 12) ? 'feelings' : pos === 'r' ? 'manner' : 'quality'
 }
 const topicOf = (word, item, firstPos) => {
+  if (handTopic.has(word.toLowerCase())) return handTopic.get(word.toLowerCase())
   if (extraTopic.has(word.toLowerCase())) return extraTopic.get(word.toLowerCase())
   const seeded = seedTopic.get(word) ?? seedTopic.get(word.toLowerCase())
   if (seeded) return seeded

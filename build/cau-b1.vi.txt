@@ -21,7 +21,7 @@ trigger|n0|He put his finger on the trigger but didn't fire.|Anh ta đặt ngón
 gain|n0|The deal brought gains to both sides.|Thỏa thuận mang lại lợi ích cho cả hai bên.
 routine|a0|It was just a routine check, so don't worry.|Chỉ là kiểm tra định kỳ thôi, đừng lo.
 flow|n0|Turn this handle to stop the flow of water.|Vặn tay cầm này để chặn dòng nước.
-hop|n0|The bird crossed the path in three small hops.|Con chim nhảy ba bước nhỏ qua lối đi.
+hop|n0|The bird crossed the path in three small hops.|Con chim nhảy ba bước nhỏ qua lối đi.|v0|He hopped across the room on one foot.|Anh ấy nhảy lò cò một chân qua phòng.
 possession|n0|The house is now in the possession of the bank.|Ngôi nhà hiện thuộc sở hữu của ngân hàng.
 mount|v0|She mounted her horse and rode away.|Cô ấy leo lên ngựa rồi phóng đi.|v1|He mounted the TV on the living room wall.|Anh ấy gắn tivi lên tường phòng khách.|n0|Mount Everest is the highest mountain in the world.|Núi Everest là ngọn núi cao nhất thế giới.
 abandon|v1|Someone abandoned a puppy outside our gate.|Ai đó bỏ rơi một chú chó con trước cổng nhà tôi.|n0|They danced with wild abandon all night.|Họ nhảy múa hết mình suốt đêm.
@@ -176,7 +176,7 @@ surface|v0|New problems surfaced after the meeting.|Sau cuộc họp, nhiều v�
 pot|n1|She grows herbs in pots on the balcony.|Cô ấy trồng rau thơm trong chậu ngoài ban công.
 tank|n1|Tanks rolled through the streets.|Xe tăng chạy qua các con phố.
 exit|v0|Save your work before you exit the program.|Lưu bài trước khi thoát chương trình.
-nail|n1|He hit the nail with a hammer.|Anh ấy dùng búa đóng cái đinh.
+nail|n1|He hit the nail with a hammer.|Anh ấy dùng búa đóng cái đinh.|v0|He nailed the sign to the door.|Anh ấy đóng đinh tấm biển lên cửa.
 pipe|n1|My grandfather used to smoke a pipe.|Ngày trước ông tôi hút tẩu.
 shelter|v0|A big tree sheltered us from the rain.|Một cây to che mưa cho chúng tôi.
 hammer|v0|He hammered the sign to the wall.|Anh ấy đóng tấm biển lên tường.
@@ -328,7 +328,7 @@ competitor|n1|Over a thousand competitors ran in the race.|Hơn một nghìn ng�
 waste|n0|Watching that film was a waste of time.|Xem bộ phim đó thật phí thời gian.|n1|The factory puts its waste into the river.|Nhà máy xả rác thải ra sông.
 opening|n1|There is an opening for a sales assistant.|Đang có một chỗ tuyển nhân viên bán hàng.|a0|The opening scene of the film is beautiful.|Cảnh mở đầu của bộ phim rất đẹp.
 season|n1|The football season starts in August.|Mùa giải bóng đá bắt đầu vào tháng Tám.|n2|I watched the whole first season in two days.|Tôi xem hết phần một trong hai ngày.|v0|Season the fish with salt and pepper.|Nêm cá bằng muối và tiêu.
-trail|n1|The dog left a trail of mud across the floor.|Con chó để lại vệt bùn trên sàn.
+trail|n1|The dog left a trail of mud across the floor.|Con chó để lại vệt bùn trên sàn.|v0|Her long dress trailed on the floor.|Chiếc váy dài của cô ấy kéo lê trên sàn.
 bond|n1|He put his money into government bonds.|Ông ấy bỏ tiền vào trái phiếu chính phủ.|v0|The new students bonded over food.|Các sinh viên mới thân nhau nhờ chuyện ăn uống.
 atmosphere|n1|Gases from cars harm the atmosphere.|Khí thải ô tô gây hại cho khí quyển.
 strip|v0|He stripped off his wet shirt.|Anh ấy cởi phăng chiếc áo ướt.
@@ -472,7 +472,7 @@ register|n0|The teacher takes the register every morning.|Sáng nào cô giáo c
 organ|n1|She plays the organ in church.|Cô ấy chơi đàn organ ở nhà thờ.
 philosophy|n1|His philosophy is simple: help others.|Triết lý của ông rất đơn giản: giúp người khác.
 chemistry|n1|There is great chemistry between the two actors.|Hai diễn viên diễn với nhau rất ăn ý.
-compound|n1|"Bedroom" is a compound of two short words.|"Bedroom" là từ ghép của hai từ ngắn.
+compound|n1|"Bedroom" is a compound of two short words.|"Bedroom" là từ ghép của hai từ ngắn.|v0|The rain compounded the traffic problem.|Mưa làm nạn kẹt xe thêm trầm trọng.
 initial|n0|Write your initials at the bottom of the page.|Ghi chữ cái đầu tên bạn ở cuối trang.
 examination|n1|A careful examination showed no broken bones.|Khám kỹ cho thấy không gãy xương nào.
 ape|v0|The boy apes everything his brother does.|Cậu bé bắt chước mọi thứ anh trai làm.
@@ -516,7 +516,7 @@ protest|n0|The student protest was peaceful.|Cuộc biểu tình của sinh viê
 content|a0|He is content with his simple life.|Anh ấy hài lòng với cuộc sống giản dị.
 volunteer|v0|She volunteered to clean the kitchen.|Cô ấy tình nguyện dọn bếp.
 broadcast|n0|Millions listened to the president's broadcast.|Hàng triệu người nghe bài phát sóng của tổng thống.
-collapse|v1|The runner collapsed after the race.|Vận động viên ngã quỵ sau cuộc đua.
+collapse|v1|The runner collapsed after the race.|Vận động viên ngã quỵ sau cuộc đua.|n0|The collapse of the bridge shocked the town.|Vụ sập cầu làm cả thị trấn bàng hoàng.
 engage|v0|He engages in many school activities.|Cậu ấy tham gia nhiều hoạt động của trường.
 medium|n0|Television is still a powerful medium.|Truyền hình vẫn là phương tiện có sức ảnh hưởng.
 alcoholic|n0|His uncle is an alcoholic and needs help.|Chú anh ấy nghiện rượu và cần được giúp đỡ.
@@ -605,3 +605,20 @@ specialist|n0|He is a specialist in Vietnamese history.|Ông là chuyên gia v�
 workshop|n0|The chairs are made in a small workshop.|Những chiếc ghế được làm trong một xưởng nhỏ.
 sponsor|n0|The team is looking for a new sponsor.|Đội đang tìm nhà tài trợ mới.
 chemist|n0|The chemist discovered a new kind of plastic.|Nhà hóa học tìm ra một loại nhựa mới.
+glimpse|v0|We glimpsed the sea through the trees.|Chúng tôi thoáng thấy biển qua hàng cây.
+fuss|v0|Stop fussing. I'm fine.|Đừng lo quá lên nữa. Tôi ổn mà.
+stem|n0|Cut the stems before you put the flowers in water.|Cắt bớt cuống trước khi cắm hoa vào nước.
+trim|v0|He trims his beard every week.|Tuần nào anh ấy cũng tỉa râu.
+decrease|v0|The number of students decreased last year.|Năm ngoái số học sinh giảm.
+rage|v0|The storm raged all night.|Cơn bão hoành hành suốt đêm.
+lodge|v0|She lodged a complaint with the hotel.|Cô ấy nộp đơn khiếu nại lên khách sạn.
+yell|n0|We heard a loud yell from the kitchen.|Chúng tôi nghe một tiếng hét to từ trong bếp.
+forecast|v0|They forecast rain for tomorrow.|Họ dự báo ngày mai có mưa.
+boast|v0|He is always boasting about his car.|Anh ta lúc nào cũng khoe chiếc xe của mình.
+caution|v0|The doctor cautioned him against driving.|Bác sĩ cảnh báo anh ấy không nên lái xe.
+spiral|n0|The smoke rose in a spiral.|Khói bốc lên thành hình xoắn ốc.
+upward|r0|The bird flew upward.|Con chim bay lên phía trên.
+lecture|v0|She lectures on Asian history.|Cô ấy giảng về lịch sử châu Á.
+institute|v0|The school instituted a new rule.|Nhà trường đặt ra một quy định mới.
+swarm|v0|Fans swarmed onto the field.|Người hâm mộ tràn xuống sân.
+fifth|a0|This is my fifth visit to Japan.|Đây là lần thứ năm tôi đến Nhật.

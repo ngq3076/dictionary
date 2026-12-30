@@ -141,7 +141,7 @@
   "speak|talk": "speak dùng cho khả năng nói ngôn ngữ và ngữ cảnh trang trọng (speak English). talk là trò chuyện qua lại (talk to a friend).",
   "do": "do cho công việc, hoạt động (do homework, do exercise). make cho việc tạo ra (make a cake, make a mistake).",
   "take": "It takes + người + thời gian + to V: It takes me 10 minutes to get there. Uống thuốc là take medicine, không phải drink.",
-  "home|house": "house là toà nhà; home là tổ ấm. Đi về nhà: go home (không có to, không có the).",
+  "home|house": "house là tòa nhà; home là tổ ấm. Đi về nhà: go home (không có to, không có the).",
   "sick|ill": "Ở Mỹ sick là ốm; ở Anh be sick còn có nghĩa là nôn. ill thường đứng sau be: He is ill.",
   "large|big": "big dùng thoải mái hằng ngày; large trang trọng hơn, hay đi với số lượng, cỡ (a large number, size large).",
   "tall": "tall cho người và vật cao mà hẹp (tall man, tall tree); high cho độ cao so với mặt đất (high mountain, high shelf).",
@@ -171,7 +171,7 @@
   "dairy|diary": "dairy: sản phẩm sữa; diary: nhật ký.",
   "then": "then: sau đó. than: hơn (bigger than). Hai từ khác nhau một chữ cái.",
   "brake|break": "brake: phanh; break: làm vỡ, hoặc giờ nghỉ. Đọc giống nhau.",
-  "peace|piece": "peace: hoà bình; piece: mảnh, miếng. Đọc giống nhau.",
+  "peace|piece": "peace: hòa bình; piece: mảnh, miếng. Đọc giống nhau.",
   "hole|whole": "hole: cái lỗ; whole: toàn bộ. Đọc giống nhau.",
   "write": "write (viết) đọc giống right (đúng, bên phải); chữ w câm.",
   "flour|flower": "flour: bột mì; flower: hoa. Đọc giống nhau.",
@@ -245,5 +245,7 @@
   "recipe|receipt": "recipe: công thức nấu ăn; receipt (p câm): biên lai.",
   "chef|chief": "chef: đầu bếp; chief: người đứng đầu, chính yếu.",
   "cook|cooker": "Người nấu ăn là cook; cooker là cái bếp hoặc nồi.",
-  "housework": "housework: việc nhà; homework: bài tập về nhà. Cả hai không đếm được."
+  "housework": "housework: việc nhà; homework: bài tập về nhà. Cả hai không đếm được.",
+  "gypsy": "Nhiều người coi từ này là miệt thị. Nên nói Roma, Romani.",
+  "chauffer": "Từ hiếm. Tài xế riêng là chauffeur, không phải chauffer."
 }
