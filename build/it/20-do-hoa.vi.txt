@@ -17,7 +17,7 @@ codec|n=bộ mã hóa và giải mã âm thanh, hình ảnh|Your player does not
 texture|n=ảnh phủ bề mặt vật thể|The texture makes the wall look like stone.|k:load a texture = nạp ảnh phủ; high-resolution texture = ảnh phủ chi tiết cao
 sprite|n=hình 2D di chuyển trong game|Each character is a sprite.|k:draw a sprite = vẽ hình nhân vật; sprite sheet = tấm gom nhiều hình
 three-dimensional|a=ba chiều|The app shows a three-dimensional model of the house.|k:three-dimensional model = mô hình ba chiều|f:dimension n chiều|g:Viết tắt là 3D.
-virtual reality|n=thực tế ảo|Doctors use virtual reality to practise operations.|k:virtual reality headset = kính thực tế ảo; virtual reality game = game thực tế ảo|d:augmented reality = thực tế tăng cường, thêm hình ảo vào cảnh thật|g:Viết tắt là VR.
+virtual reality|n=thực tế ảo|Doctors use virtual reality to practice operations.|k:virtual reality headset = kính thực tế ảo; virtual reality game = game thực tế ảo|d:augmented reality = thực tế tăng cường, thêm hình ảo vào cảnh thật|g:Viết tắt là VR.
 augmented reality|n=thực tế tăng cường|Augmented reality shows how the sofa looks in your room.|k:augmented reality app = ứng dụng thực tế tăng cường|d:virtual reality = thay cả cảnh thật bằng cảnh ảo|g:Viết tắt là AR.
 transparent|a=trong suốt|Use a transparent background for the logo.|k:transparent background = nền trong suốt|f:transparency n độ trong suốt|d:opaque = không nhìn xuyên qua được
 @3

@@ -22,7 +22,7 @@ standard deviation|n=độ lệch chuẩn|A small standard deviation shows stabl
 modulo|p=chia lấy dư|n=phép chia lấy dư|Seven modulo three is one.|Use modulo to check whether a number is even.|k:modulo operator = toán tử chia lấy dư; modulo operation = phép chia lấy dư|d:module = mô-đun; remainder = số dư
 remainder|n=số dư|The remainder of 7 divided by 3 is 1.|k:remainder of a division = số dư của phép chia|f:remain v còn lại, remaining a còn lại
 approximate|a=xấp xỉ|v=tính xấp xỉ|The answer is only approximate.|The method approximates the area under the curve.|k:approximate value = giá trị xấp xỉ; approximate solution = lời giải gần đúng|f:approximately r xấp xỉ, approximation n sự xấp xỉ|d:exact = chính xác
-inequality|n=bất đẳng thức|The inequality holds for every positive number.|k:solve an inequality = giải bất phương trình|f:equal a bằng|d:equation = đẳng thức, có dấu bằng
+inequality|n=bất đẳng thức, bất phương trình|The inequality holds for every positive number.|k:solve an inequality = giải bất phương trình|f:equal a bằng|d:equation = đẳng thức, có dấu bằng
 proof|n=chứng minh|The proof has only three steps.|k:formal proof = chứng minh chặt chẽ; proof by contradiction = chứng minh phản chứng; proof of concept = bản thử ý tưởng|f:prove v chứng minh|g:Động từ là prove, không phải "proof".
 logic gate|n=cổng logic|An AND logic gate outputs 1 only when both inputs are 1.|k:build a logic gate = dựng cổng logic|f:logical a hợp lô-gic, logically r một cách lô-gic
 truth table|n=bảng chân trị|Fill in the truth table for this expression.|k:draw a truth table = lập bảng chân trị

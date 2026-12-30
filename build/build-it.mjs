@@ -1,5 +1,6 @@
 // Dựng bộ từ chuyên ngành CNTT từ it/*.vi.txt. Bộ này đứng riêng, không trộn vào bộ thường.
 //   node build-it.mjs        ra data/it.json (xuat-kho.mjs đọc tiếp)
+// it/cau-cum.txt: câu cho cụm chưa có câu nào chứa.
 // Cách ghi một dòng: xem README.md, mục "Bộ chuyên ngành CNTT".
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -70,13 +71,20 @@ for (const file of readdirSync(DIR).filter((f) => f.endsWith('.vi.txt')).sort())
 }
 // Câu cho cụm: lấy câu có nguyên văn cụm trong cả bộ.
 const all = entries.flatMap((e) => e.x.map(([s]) => s))
+// Câu soạn riêng cho cụm (cau-cum.txt), chỉ dùng khi không câu ví dụ nào chứa cụm.
+const extra = readFileSync(join(DIR, 'cau-cum.txt'), 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && l[0] !== '#')
+for (const s of extra) if (!/^["A-Z0-9].*[.?!]$/.test(s) || /[à-ỹđ]/i.test(s)) fail(`cau-cum.txt: câu lỗi "${s}"`)
+if (new Set(extra).size !== extra.length) fail('cau-cum.txt: có câu lặp')
+const used = new Set()
 let said = 0, phrases = 0
 for (const e of entries) for (const p of e.k ?? []) {
   phrases++
   const re = new RegExp(`(^|[^a-z-])${p[0].replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![a-z-])`, 'i')
-  const s = all.find((s) => re.test(s))
+  const s = all.find((s) => re.test(s)) ?? extra.find((s) => re.test(s))
+  if (s) used.add(s)
   if (s) p.push(s), said++
 }
+for (const s of extra) if (!used.has(s)) console.log(`Câu thừa, không cụm nào dùng: ${s}`)
 if (process.argv.includes('--thieu-ipa')) { console.log(JSON.stringify(entries.filter((e) => !e.ipa).map((e) => e.w))); process.exit(0) }
 if (process.argv.includes('--tu')) { console.log(JSON.stringify(entries.map((e) => e.w))); process.exit(0) }
 if (problems.length) { console.error(problems.map((p) => `LỖI ${p}`).join('\n')); process.exit(1) }

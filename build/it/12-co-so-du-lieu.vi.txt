@@ -11,7 +11,7 @@ delete|v=xóa|Delete the old records first.|k:delete a file = xóa tệp; perman
 save|v=lưu|The app saves your changes automatically.|k:save a file = lưu tệp; save changes = lưu thay đổi|d:safe = an toàn
 backup|n=bản sao lưu|Restore the data from last night's backup.|k:create a backup = tạo bản sao lưu; daily backup = sao lưu hằng ngày; restore from a backup = khôi phục từ bản sao lưu|f:back up v sao lưu|g:Danh từ viết liền; động từ viết rời: back up your files.
 @2
-query|n=truy vấn|v=truy vấn|This query returns all active users.|Query the table by email address.|k:run a query = chạy truy vấn; slow query = truy vấn chậm; SQL query = truy vấn SQL; optimize a query = tối ưu truy vấn|d:inquiry = lời hỏi thăm thông tin
+query|n=truy vấn|v=truy vấn|This query returns all active users.|Query the table by email address.|k:run a query = chạy truy vấn; slow query = truy vấn chậm; SQL query = truy vấn SQL; optimize a query = tối ưu truy vấn|d:inquiry = lời hỏi thông tin, cuộc điều tra
 primary key|n=khóa chính|The student ID is the primary key.|k:define a primary key = đặt khóa chính; composite primary key = khóa chính gồm nhiều cột|d:foreign key = khóa ngoại, trỏ sang bảng khác
 foreign key|n=khóa ngoại|The foreign key links each order to a customer.|k:foreign key constraint = ràng buộc khóa ngoại; add a foreign key = thêm khóa ngoại|d:primary key = khóa chính của bảng
 join|v=nối (bảng)|n=phép nối|Join the two tables on the customer ID.|The join returns too many rows.|k:inner join = nối trong; left join = nối trái; join two tables = nối hai bảng|g:join A with B on a column

@@ -11,7 +11,7 @@ account|n=tài khoản|Your account has been locked.|k:create an account = tạo
 spam|n=thư rác|v=gửi thư rác|Most of these emails are spam.|Do not spam your customers.|k:spam filter = bộ lọc thư rác; spam folder = mục thư rác|f:spammer n kẻ gửi thư rác|g:Không đếm được: a spam email, không nói "a spam".
 privacy|n=sự riêng tư|The app respects your privacy.|k:privacy policy = chính sách riêng tư; privacy settings = cài đặt riêng tư; protect your privacy = bảo vệ sự riêng tư|f:private a riêng tư|g:Không đếm được.
 @2
-authentication|n=xác thực (kiểm tra bạn là ai)|Authentication checks who you are.|k:two-factor authentication = xác thực hai bước; authentication failed = xác thực thất bại; authentication token = mã xác thực|f:authenticate v xác thực, authentic a đích thực, authenticator n ứng dụng xác thực|d:authorization = kiểm tra bạn được làm gì
+authentication|n=xác thực (kiểm tra bạn là ai)|Authentication checks who you are.|k:two-factor authentication = xác thực hai yếu tố; authentication failed = xác thực thất bại; authentication token = mã xác thực|f:authenticate v xác thực, authentic a đích thực, authenticator n ứng dụng xác thực|d:authorization = kiểm tra bạn được làm gì
 authorization|n=phân quyền (kiểm tra bạn được làm gì)|Authorization decides which pages you can open.|k:require authorization = cần được cấp quyền; authorization header = tiêu đề cấp quyền|f:authorize v cấp quyền, authorized a được phép, unauthorized a không được phép|d:authentication = kiểm tra bạn là ai
 encryption|n=mã hóa|Encryption keeps the message private.|k:end-to-end encryption = mã hóa đầu cuối; encryption key = khóa mã hóa; strong encryption = mã hóa mạnh|f:encrypt v mã hóa, encrypted a đã mã hóa, decrypt v giải mã|d:encoding = đổi cách ghi, ai cũng đổi lại được; hashing = không giải ngược được|g:Không đếm được.
 encrypt|v=mã hóa|The app encrypts your messages.|k:encrypt data = mã hóa dữ liệu; encrypted file = tệp đã mã hóa|f:encryption n mã hóa|d:decrypt = giải mã
@@ -30,7 +30,7 @@ certificate|n=chứng chỉ|The site's certificate has expired.|k:digital certif
 block|v=chặn|n=khối|The system blocked ten login attempts.|The code block runs twice.|k:block a user = chặn người dùng; code block = khối mã; block an attack = chặn tấn công|f:blocked a bị chặn|d:lock = khóa
 scan|v=quét|n=lần quét|Scan every file before you open it.|The scan found no threats.|k:scan for viruses = quét vi-rút; full scan = quét toàn bộ; scan a QR code = quét mã QR|f:scanner n máy quét, chương trình quét
 suspicious|a=đáng ngờ|Report any suspicious email.|k:suspicious activity = hoạt động đáng ngờ; suspicious link = liên kết đáng ngờ|f:suspect v nghi ngờ, suspicion n sự nghi ngờ
-two-factor authentication|n=xác thực hai bước|Turn on two-factor authentication for your email.|k:enable two-factor authentication = bật xác thực hai bước|g:Viết tắt là 2FA.
+two-factor authentication|n=xác thực hai yếu tố|Turn on two-factor authentication for your email.|k:enable two-factor authentication = bật xác thực hai yếu tố|g:Viết tắt là 2FA.
 expire|v=hết hạn|The link expires after 24 hours.|k:expired session = phiên hết hạn; about to expire = sắp hết hạn|f:expiration n sự hết hạn, expired a đã hết hạn, expiry n ngày hết hạn
 @3
 ransomware|n=mã độc tống tiền|Ransomware locked all the hospital's files.|k:ransomware attack = tấn công mã độc tống tiền; protect against ransomware = chống mã độc tống tiền|f:ransom n tiền chuộc|g:Không đếm được.

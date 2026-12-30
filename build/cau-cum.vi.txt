@@ -640,3 +640,230 @@ The bakery is next door to the bank.|Tiệm bánh ở ngay cạnh ngân hàng.
 Tea is a good alternative to coffee.|Trà là thứ thay thế tốt cho cà phê.
 Can I have a taste of your soup?|Cho tôi nếm thử súp của bạn được không?
 They talked behind a closed door.|Họ nói chuyện sau cánh cửa đóng kín.
+# Câu cho cụm đầu của từ A1 chưa có câu nào, AI soạn 30/12/2026, chưa có người soát.
+We played cards to kill time at the airport.|Chúng tôi chơi bài để giết thời gian ở sân bay.
+They work two jobs to make ends meet.|Họ làm hai việc mới đủ sống.
+Don't sit at your desk all day.|Đừng ngồi ở bàn làm việc cả ngày.
+Our team doesn't stand a chance against them.|Đội mình không có cửa thắng họ.
+You will miss the bus unless you hurry.|Bạn sẽ lỡ xe buýt nếu không nhanh lên.
+The plane flew over the city to drop a bomb.|Chiếc máy bay bay qua thành phố để thả bom.
+Let's throw a party for Lan.|Mình tổ chức tiệc cho Lan đi.
+Scientists carry out research in this lab.|Các nhà khoa học làm nghiên cứu trong phòng thí nghiệm này.
+Don't jump to conclusions. Ask him first.|Đừng vội kết luận. Hỏi anh ấy trước đã.
+It is hard to kick a habit like smoking.|Bỏ một thói quen như hút thuốc rất khó.
+They had to dig a grave for the dog.|Họ phải đào mộ cho con chó.
+It takes time to break a habit.|Bỏ một thói quen cần có thời gian.
+Farmers grow crops all year round here.|Nông dân ở đây trồng trọt quanh năm.
+She is a best-selling author.|Cô ấy là tác giả có sách bán chạy.
+I wash clothes twice a week.|Tôi giặt đồ hai lần một tuần.
+He bought a pair of pants.|Anh ấy mua một cái quần.
+The old lady wore a fur coat.|Bà cụ mặc áo khoác lông.
+He has a black leather jacket.|Anh ấy có áo khoác da màu đen.
+How much is one US dollar in dong?|Một đô la Mỹ là bao nhiêu tiền Việt?
+I can't open this bottle cap.|Tôi không mở được cái nắp chai này.
+I need a pair of trousers for work.|Tôi cần một cái quần dài để đi làm.
+You can wear a T-shirt to the party.|Bạn mặc áo thun đi tiệc cũng được.
+We go to the supermarket on Sundays.|Chủ nhật chúng tôi đi siêu thị.
+I bought it from an online bookstore.|Tôi mua nó ở một hiệu sách trên mạng.
+My children mean the world to me.|Các con là tất cả đối với tôi.
+Thank you for your kind gesture.|Cảm ơn cử chỉ tử tế của bạn.
+After careful consideration, we said no.|Sau khi cân nhắc kỹ, chúng tôi đã từ chối.
+To my surprise, he said yes.|Tôi ngạc nhiên khi anh ấy đồng ý.
+Please don't get angry with me.|Xin đừng giận tôi.
+The same food every day can get boring.|Ngày nào cũng ăn một món thì phát chán.
+I'm too lazy to cook tonight.|Tối nay tôi lười nấu ăn quá.
+She wants to change her eating habits.|Cô ấy muốn thay đổi thói quen ăn uống.
+I had a sweet potato for breakfast.|Tôi ăn sáng bằng một củ khoai lang.
+No child should go hungry.|Không đứa trẻ nào đáng phải chịu đói.
+My dad can cook a meal in twenty minutes.|Bố tôi nấu được một bữa trong hai mươi phút.
+I don't eat much red meat.|Tôi không ăn nhiều thịt đỏ.
+Thank you for the delicious meal.|Cảm ơn bữa ăn ngon tuyệt này.
+Let's have a meal together soon.|Hôm nào mình đi ăn cùng nhau nhé.
+He ate a candy bar on the bus.|Cậu ấy ăn một thanh kẹo trên xe buýt.
+It's your turn to do the dishes.|Đến lượt bạn rửa bát.
+I like peanut butter on bread.|Tôi thích bánh mì phết bơ đậu phộng.
+We had roast turkey at Christmas.|Giáng sinh chúng tôi ăn gà tây quay.
+Roast beef is my favorite dish.|Thịt bò nướng là món tôi thích nhất.
+I'll make a salad for lunch.|Tôi sẽ làm món rau trộn cho bữa trưa.
+This soup has sweet corn in it.|Món súp này có bắp ngọt.
+Ask the waiter for the menu.|Hỏi anh phục vụ lấy thực đơn đi.
+The kids want burger and chips.|Bọn trẻ muốn ăn burger với khoai tây chiên.
+She bought a bunch of bananas.|Cô ấy mua một nải chuối.
+The children love jelly beans.|Bọn trẻ mê kẹo dẻo hạt đậu.
+Add some tomato sauce to the pasta.|Cho thêm sốt cà chua vào mì Ý.
+Eat more fruit and vegetables.|Hãy ăn nhiều rau quả hơn.
+Frozen yogurt is nice on a hot day.|Ngày nóng ăn sữa chua đông lạnh thật ngon.
+He opened a packet of biscuits.|Anh ấy mở một gói bánh quy.
+I bought a bunch of grapes at the market.|Tôi mua một chùm nho ở chợ.
+The king is the head of state.|Nhà vua là nguyên thủ quốc gia.
+I didn't mean to hurt someone's feelings.|Tôi không cố ý làm ai tổn thương.
+We found this place by word of mouth.|Chúng tôi biết chỗ này nhờ truyền miệng.
+Fold your arms and close your eyes.|Khoanh tay lại và nhắm mắt vào.
+Filling in these forms is a pain in the neck.|Điền mấy tờ đơn này thật phiền.
+My aunt is the head nurse here.|Dì tôi là y tá trưởng ở đây.
+I often lie awake at night.|Ban đêm tôi hay nằm thao thức.
+I have a sweet tooth.|Tôi hảo ngọt lắm.
+I need to have a haircut.|Tôi cần đi cắt tóc.
+We read a case study in class.|Chúng tôi đọc một nghiên cứu tình huống trong lớp.
+I clean the house every Saturday.|Thứ Bảy nào tôi cũng dọn nhà.
+My office is on the upper floor.|Văn phòng tôi ở tầng trên.
+Go to the boarding gate now.|Hãy ra cửa lên máy bay ngay.
+There was a bullet hole in the window.|Có một lỗ đạn trên cửa sổ.
+I need to go to the bathroom.|Tôi cần đi vệ sinh.
+Slow down when you turn a corner.|Đi chậm lại khi rẽ ở góc đường.
+Her flower garden is beautiful.|Vườn hoa của cô ấy rất đẹp.
+We live in a block of flats.|Chúng tôi sống trong một khu chung cư.
+Please close the bedroom door.|Làm ơn đóng cửa phòng ngủ.
+Can I have your telephone number?|Cho mình xin số điện thoại được không?
+You can send it by mail.|Bạn có thể gửi nó qua bưu điện.
+The kids are playing in the front yard.|Bọn trẻ đang chơi ở sân trước.
+He is a real couch potato.|Anh ấy đúng là người suốt ngày nằm xem ti vi.
+The baby sleeps with a soft toy.|Em bé ngủ cùng thú nhồi bông.
+Brush your hair before you go out.|Chải tóc trước khi ra ngoài.
+He carried a bucket of water.|Anh ấy xách một xô nước.
+Come and sit on the sofa.|Lại đây ngồi trên ghế sofa.
+There is a vase of flowers on the table.|Có một bình hoa trên bàn.
+What's your mobile phone number?|Số di động của bạn là gì?
+I can't remember the song lyrics.|Tôi không nhớ lời bài hát.
+Let's meet outside the movie theater.|Gặp nhau trước rạp chiếu phim nhé.
+The two sides found common ground.|Hai bên đã tìm được điểm chung.
+The golf ball fell into the water.|Quả bóng gôn rơi xuống nước.
+We watched a boxing match on TV.|Chúng tôi xem một trận quyền Anh trên ti vi.
+They go dancing every Friday.|Thứ Sáu nào họ cũng đi nhảy.
+The main character is a young doctor.|Nhân vật chính là một bác sĩ trẻ.
+The signs draw attention to the danger.|Các biển báo gây chú ý về mối nguy hiểm.
+This is a painting by a local artist.|Đây là bức tranh của một họa sĩ địa phương.
+She is a key player on the team.|Cô ấy là người chủ chốt trong đội.
+How do you celebrate a birthday in your country?|Ở nước bạn tổ chức sinh nhật thế nào?
+He is a famous pop singer.|Anh ấy là ca sĩ nhạc pop nổi tiếng.
+He got a baseball bat for his birthday.|Cậu ấy được tặng gậy bóng chày hôm sinh nhật.
+I have never won, but I want to win a contest.|Tôi chưa thắng bao giờ, nhưng tôi muốn thắng một cuộc thi.
+Do you play a sport?|Bạn có chơi môn thể thao nào không?
+The film festival starts next week.|Liên hoan phim bắt đầu tuần tới.
+The opera house is on this street.|Nhà hát lớn nằm trên phố này.
+We play basketball after school.|Tan học chúng tôi chơi bóng rổ.
+The class will go to the zoo tomorrow.|Mai cả lớp đi sở thú.
+Her birthday celebration was fun.|Buổi mừng sinh nhật cô ấy rất vui.
+My favorite hobby is taking photos.|Sở thích lớn nhất của tôi là chụp ảnh.
+My mother is a keen reader.|Mẹ tôi là người ham đọc sách.
+Come home as quickly as possible.|Về nhà nhanh nhất có thể nhé.
+As mentioned above, the class is free.|Như đã nói ở trên, lớp học này miễn phí.
+The film starts at nine o'clock.|Phim bắt đầu lúc chín giờ.
+This job needs creative thinking.|Công việc này cần tư duy sáng tạo.
+I'm sorry to hear that.|Tôi rất tiếc khi nghe vậy.
+I check email every morning.|Sáng nào tôi cũng xem thư điện tử.
+Say bye to your grandmother.|Chào tạm biệt bà đi con.
+Nobody came to pick up the phone.|Không ai ra nghe điện thoại.
+You don't have to hide your feelings.|Bạn không cần phải giấu cảm xúc.
+It takes weeks to form a habit.|Phải mất nhiều tuần mới tạo được một thói quen.
+It was love at first sight.|Đó là tình yêu sét đánh.
+I want to discuss with you the plan for next week.|Tôi muốn bàn với bạn kế hoạch tuần sau.
+They sat down to pray silently.|Họ ngồi xuống cầu nguyện trong im lặng.
+Let's focus attention on the main problem.|Hãy tập trung vào vấn đề chính.
+Try not to repeat a mistake.|Cố đừng lặp lại một lỗi.
+Read this section of the book first.|Đọc phần này của cuốn sách trước đi.
+Can you describe in detail what you saw?|Bạn tả chi tiết những gì bạn thấy được không?
+May I make a suggestion?|Tôi góp ý một chút được không?
+Let's change the topic.|Mình đổi chủ đề đi.
+Underline the words you don't know.|Gạch chân những từ bạn không biết.
+We had fine weather all week.|Cả tuần trời đẹp.
+Can I borrow money from you?|Mình vay tiền bạn được không?
+He wants to be a rock star.|Cậu ấy muốn làm ngôi sao nhạc rock.
+A black cat ran across the road.|Một con mèo đen chạy ngang qua đường.
+Our class is going on a field trip.|Lớp tôi sắp đi thực tế.
+They lived on a desert island for a year.|Họ sống trên hoang đảo suốt một năm.
+Bear in mind that the shop closes early.|Nhớ là cửa hàng đóng cửa sớm nhé.
+My son is at summer camp.|Con trai tôi đang ở trại hè.
+The gray sky means rain.|Trời xám là sắp mưa.
+Wear a hat to keep warm.|Đội mũ vào cho ấm.
+He gave her a red rose.|Anh ấy tặng cô ấy một bông hồng đỏ.
+Her pet is a guinea pig.|Thú cưng của cô ấy là một con chuột lang.
+His hair is white as snow.|Tóc ông ấy trắng như tuyết.
+Put some spring onion in the soup.|Cho ít hành lá vào súp.
+Keep rat poison away from children.|Để thuốc chuột xa tầm tay trẻ em.
+The boys are up to some monkey business.|Mấy cậu nhóc đang bày trò gì đó.
+The old rule is a sacred cow here.|Quy định cũ đó là thứ không ai dám đụng tới ở đây.
+A poisonous snake lives in this forest.|Có một loài rắn độc sống trong khu rừng này.
+A water lily opened on the pond.|Một bông hoa súng nở trên mặt ao.
+He is the black sheep of the family.|Anh ta là đứa con hư của gia đình.
+My pet rabbit loves carrots.|Con thỏ cưng của tôi rất thích cà rốt.
+We can't keep a pet in this flat.|Chúng tôi không được nuôi thú cưng trong căn hộ này.
+It was a warm and sunny day.|Đó là một ngày nắng ấm.
+Autumn leaves cover the path.|Lá mùa thu phủ kín lối đi.
+Bring a coat on a cloudy day.|Ngày nhiều mây thì mang theo áo khoác.
+"Yes sir," said the soldier.|"Rõ, thưa ngài," người lính đáp.
+He is a father of two.|Anh ấy có hai con.
+Their youngest son is five.|Con trai út của họ năm tuổi.
+I don't trust a dishonest person.|Tôi không tin người không trung thực.
+She is their only daughter.|Cô ấy là con gái duy nhất của họ.
+I'm staying with my uncle and aunt.|Tôi đang ở cùng chú và dì.
+Are you coming to my birthday party?|Bạn có đến tiệc sinh nhật mình không?
+Our study group meets on Mondays.|Nhóm học của tôi gặp nhau vào thứ Hai.
+Does he have a girlfriend?|Anh ấy có bạn gái chưa?
+The crown prince will be king one day.|Thái tử một ngày nào đó sẽ làm vua.
+You need self-control to save money.|Muốn tiết kiệm tiền phải biết tự chủ.
+My next-door neighbor has three dogs.|Hàng xóm sát vách nhà tôi nuôi ba con chó.
+What nationality are you?|Bạn là người nước nào?
+Goodbye, and have a nice weekend!|Tạm biệt, cuối tuần vui vẻ nhé!
+On second thoughts, I'll stay home.|Nghĩ lại thì tôi sẽ ở nhà.
+Start the letter with "Dear Sir or Madam".|Mở đầu thư bằng "Kính gửi ông/bà".
+I heard a strange noise last night.|Đêm qua tôi nghe một tiếng động lạ.
+I have made a terrible mistake.|Tôi đã phạm một sai lầm tệ hại.
+He lives somewhere near here.|Anh ấy sống đâu đó gần đây.
+The referee wants fair play.|Trọng tài muốn hai bên chơi đẹp.
+Don't share your personal information online.|Đừng chia sẻ thông tin cá nhân trên mạng.
+Be careful, there is broken glass on the floor.|Cẩn thận, có mảnh kính vỡ trên sàn.
+I drink green tea every day.|Ngày nào tôi cũng uống trà xanh.
+You look cute in that hat.|Bạn đội mũ đó trông dễ thương lắm.
+Learning a language is a slow process.|Học ngoại ngữ là một quá trình chậm.
+That's an excellent idea!|Ý kiến tuyệt vời!
+We cleaned the house from top to bottom.|Chúng tôi dọn nhà từ trên xuống dưới.
+The due date is next Friday.|Hạn chót là thứ Sáu tới.
+We are on a tight budget this month.|Tháng này chúng tôi phải chi tiêu eo hẹp.
+The test was super easy.|Bài kiểm tra siêu dễ.
+Add two spoons of brown sugar.|Cho thêm hai thìa đường nâu.
+I have some exciting news for you.|Tôi có tin hay cho bạn đây.
+It was only a false alarm.|Đó chỉ là báo động giả.
+She has had a successful career.|Cô ấy có một sự nghiệp thành công.
+The walls are pale pink.|Tường màu hồng nhạt.
+My father has gray hair.|Bố tôi tóc bạc.
+She wore a dark purple dress.|Cô ấy mặc váy tím đậm.
+The school has strict rules.|Trường có nội quy nghiêm.
+Losing the game will teach a lesson to all of us.|Thua trận này sẽ là bài học cho tất cả chúng tôi.
+Turn the page and read the next part.|Lật trang và đọc phần tiếp theo.
+I learn new words with a graded reader.|Tôi học từ mới bằng sách đọc theo trình độ.
+Do you have pen and paper?|Bạn có giấy bút không?
+The public library is free for everyone.|Thư viện công cộng miễn phí cho mọi người.
+Both countries support the peace process.|Cả hai nước ủng hộ tiến trình hòa bình.
+There is an old Christian church in the village.|Trong làng có một nhà thờ Thiên Chúa giáo cổ.
+The Olympics is a big sporting event.|Thế vận hội là một sự kiện thể thao lớn.
+We watch football on satellite television.|Chúng tôi xem bóng đá trên truyền hình vệ tinh.
+Music is part of popular culture.|Âm nhạc là một phần của văn hóa đại chúng.
+Every Monday they raise the flag at school.|Thứ Hai hằng tuần họ chào cờ ở trường.
+Can you make a copy of this letter?|Bạn sao giúp mình lá thư này được không?
+I need a new computer mouse.|Tôi cần chuột máy tính mới.
+There is a tool kit in the car.|Trong xe có bộ dụng cụ.
+These old shops still exist today.|Những cửa hàng cũ này đến nay vẫn còn.
+He is almost always late.|Anh ấy gần như lúc nào cũng trễ.
+I hate getting up on Monday morning.|Tôi ghét phải dậy vào sáng thứ Hai.
+Can we meet tomorrow afternoon?|Chiều mai mình gặp nhau được không?
+Call me back as soon as possible.|Gọi lại cho tôi sớm nhất có thể nhé.
+Now comes the moment of truth.|Giờ là thời khắc quyết định.
+I saw him yesterday morning.|Tôi thấy anh ấy sáng hôm qua.
+It usually rains in the afternoon.|Buổi chiều trời hay mưa.
+Please drive safely.|Nhớ lái xe an toàn nhé.
+Hanoi is famous for its street food.|Hà Nội nổi tiếng về đồ ăn đường phố.
+A cruise ship arrived this morning.|Sáng nay có một tàu du lịch cập bến.
+Our hotel room has a sea view.|Phòng khách sạn của chúng tôi nhìn ra biển.
+He goes out in a fishing boat every night.|Đêm nào ông ấy cũng ra khơi trên thuyền đánh cá.
+Let's take a trip to Da Lat.|Mình đi chơi Đà Lạt đi.
+Time flies when you're having fun.|Khi vui thì thời gian trôi nhanh.
+My uncle is a truck driver.|Chú tôi là tài xế xe tải.
+We stopped at a scenic spot to take photos.|Chúng tôi dừng ở một chỗ cảnh đẹp để chụp ảnh.
+A steel bridge crosses the river.|Một cây cầu thép bắc qua sông.
+He rides a mountain bike to work.|Anh ấy đi làm bằng xe đạp leo núi.
+The king lives in the royal palace.|Nhà vua sống trong hoàng cung.
+You can see the clock tower from here.|Từ đây bạn nhìn thấy tháp đồng hồ.
+I still have jet lag after the flight.|Tôi vẫn còn mệt vì lệch múi giờ sau chuyến bay.
+She learned to ride a bicycle last week.|Tuần trước con bé học đi xe đạp.
+He was born the son of a poor farmer.|Ông ấy sinh ra là con một nông dân nghèo.

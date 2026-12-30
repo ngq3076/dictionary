@@ -37,7 +37,7 @@ reinforcement learning|n=học tăng cường (học từ thưởng phạt)|The 
 overfitting|n=học vẹt, khớp quá mức với dữ liệu huấn luyện|Overfitting makes the model fail on new data.|k:prevent overfitting = chống khớp quá mức; cause overfitting = gây khớp quá mức|f:overfit v khớp quá mức|d:underfitting = mô hình quá đơn giản, học chưa tới|g:Không đếm được.
 fine-tune|v=tinh chỉnh|We fine-tuned the model on medical texts.|k:fine-tune a model = tinh chỉnh mô hình|f:fine-tuning n việc tinh chỉnh
 inference|n=chạy mô hình đã huấn luyện để ra kết quả|Inference is much cheaper than training.|k:run inference = chạy suy luận; inference time = thời gian suy luận|f:infer v suy ra|d:interference = sự nhiễu
-gradient descent|n=hạ độ dốc (cách giảm sai số từng bước)|Gradient descent adjusts the weights step by step.|k:stochastic gradient descent = hạ độ dốc ngẫu nhiên; run gradient descent = chạy hạ độ dốc
+gradient descent|n=hạ gradient, hạ độ dốc (cách giảm sai số từng bước)|Gradient descent adjusts the weights step by step.|k:stochastic gradient descent = hạ độ dốc ngẫu nhiên; run gradient descent = chạy hạ độ dốc
 weight|n=trọng số|The network updates its weights after each batch.|k:adjust the weights = chỉnh trọng số; model weights = trọng số mô hình|f:weighted a có trọng số|d:wait = chờ, đọc giống hệt
 epoch|n=một lượt học hết bộ dữ liệu|The model stopped improving after ten epochs.|k:number of epochs = số lượt học; train for ten epochs = huấn luyện mười lượt|d:epic = sử thi
 hyperparameter|n=siêu tham số (đặt trước khi huấn luyện)|The learning rate is an important hyperparameter.|k:tune a hyperparameter = chỉnh siêu tham số; hyperparameter tuning = việc chỉnh siêu tham số|d:parameter = giá trị mô hình tự học được

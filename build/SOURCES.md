@@ -13,6 +13,7 @@ Kho từ trong `../data/` được dựng từ các nguồn dưới đây bằng
 | [CMUdict](https://github.com/words/cmu-pronouncing-dictionary) (gói npm `cmu-pronouncing-dictionary`) | Phiên âm giọng Mỹ cho từ mà từ điển Anh - Việt ghi sai hoặc thiếu | Gói npm: ISC; dữ liệu CMUdict dùng tự do, giữ thông báo bản quyền |
 | [Britfone](https://github.com/JoseLlarena/Britfone) | Đối chiếu phiên âm giọng Anh | MIT |
 | [ipa-dict](https://github.com/open-dict-data/ipa-dict) | Đối chiếu phiên âm giọng Anh, lấy giọng Mỹ | MIT |
+| [Wiktionary Việt - Anh](https://github.com/Vuizur/Wiktionary-Dictionaries), [wikidict-en](https://github.com/open-dict-data/wikidict-en) | **Chỉ để kiểm nghĩa** (`doi-chieu-nghia.py`), không chép vào kho | CC BY-SA |
 | [wordfreq](https://github.com/rspeer/wordfreq) | Chỉ đối chiếu cấp độ với tần suất, không chép vào kho | mã Apache 2.0, dữ liệu CC BY-SA 4.0 |
 | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) `en_50k` | Xếp từ hay gặp lên trước | CC BY-SA 4.0 |
 | [nmt-en-vi](https://github.com/stefan-it/nmt-en-vi) (IWSLT'15, bài nói TED) | **Chỉ đếm** để xếp nghĩa hay dùng lên trước; không chép câu nào vào kho | README không ghi; nội dung TED thường là CC BY-NC-ND |

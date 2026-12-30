@@ -1,0 +1,161 @@
+# Câu cho cụm chưa có câu nào chứa, chỉ tiếng Anh. Mỗi dòng một câu; build-it.mjs tự nhận ra cụm nằm nguyên văn trong câu. AI soạn 30/12/2026, chưa có người soát.
+Install the security update as soon as you can.
+Every office laptop has antivirus software.
+The bank hired an ethical hacker to test its website.
+The cyber attack shut the site down for a day.
+The spam filter caught twenty messages this morning.
+Read the privacy policy before you create an account.
+First, create a table with three columns.
+You can insert a row at the end of the table.
+Click Edit to update a record.
+Email is a required field on this form.
+You cannot get it back after you delete a file.
+Press Ctrl and S to save a file.
+Always create a backup before you change the database.
+You need a portfolio when you apply for a job in design.
+Her technical skills are excellent.
+You do not need work experience for this position.
+He wore a suit to the job interview.
+I have to attend a meeting at three.
+Call customer support if the payment fails.
+The team worked all night to find a solution.
+She did a summer internship at a software company.
+We store our photos on a cloud service.
+The company moved its data to a new cloud platform.
+It takes a lot of money to launch a product.
+Double-click the icon to run a program.
+Press Ctrl and C to stop a process.
+The computer has only 200 MB of available memory.
+Turning off unused servers helps reduce costs.
+The mobile app works on both Android and iOS.
+I got a push notification about the sale.
+Just tap a button to order food.
+Open the settings to change your password.
+Your user profile shows your name and photo.
+Sign up for a free trial today.
+Always sign out of an account on a shared computer.
+Tap Share, then choose "Add to the home screen".
+You should compress an image file before you upload it.
+It takes ten minutes to upload a video.
+My brother spends hours on one video game.
+She studied computer graphics at university.
+Use two fingers to zoom in on the map.
+This tool lets you crop an image in the browser.
+Which sorting algorithm is the fastest?
+An array is a common data structure.
+The function returns an empty array if nothing matches.
+The first array index is zero.
+Click the header to sort in ascending order.
+New orders go into a message queue.
+Each node in a binary tree has at most two children.
+A tree has only one root node.
+Write a function to swap two values.
+Check the string length before you save it.
+You can build a website without writing code.
+It should take less than two seconds to load a web page.
+Which web browser do you use?
+I found a broken link on the contact page.
+The animation starts when you click a button.
+Visitors have to fill in a form to get the report.
+She works as a frontend developer.
+Choose your city from the drop-down menu.
+The app icon is a blue bird.
+The copyright notice is in the page footer.
+Press Ctrl and T to open a new tab.
+You need a USB drive to install an operating system.
+Put the slides in the shared folder.
+The file path is too long.
+You need admin rights to run a command like this.
+Use this command to install a package.
+You may need to restart a service after the update.
+Please shut down the computer before you leave.
+The hospital uses an artificial intelligence system to read X-rays.
+This machine learning model can spot fake reviews.
+You need a lot of data to train a model.
+Nobody can predict the outcome of this test.
+The model needs more data to make a prediction.
+An industrial robot paints the cars.
+Students learned how to build a chatbot in one afternoon.
+It takes practice to write a prompt that works well.
+Color is an object attribute.
+You can read an object property with a dot.
+Any class can call a public method.
+A private field cannot be read from outside the class.
+The code has to pass a test before we merge it.
+If you fail a test, read the error message first.
+It took him two days to fix a bug in the payment page.
+Check for errors before you submit the code.
+The test result was not what we expected.
+A yellow warning message appeared on the screen.
+It takes time to learn a programming language.
+Use capital letters when you define a constant.
+You can call a function as many times as you like.
+You can pass a parameter in the URL.
+You forgot to pass an argument to the function.
+The name field contains an empty string.
+Enter a positive integer.
+The program is stuck in an infinite loop.
+Use an if statement to check a condition.
+The double equals sign is a comparison operator.
+The error is just a missing semicolon.
+Put the code inside curly brackets.
+Open the browser console to see the error.
+Your password needs at least one special character.
+VS Code is a popular code editor.
+You can export data as a CSV file.
+My internet connection is very slow today.
+The app cannot connect to a server right now.
+Save your work in case you lose the connection.
+Put the wireless router in the middle of the house.
+The call dropped because of a weak signal.
+The data transfer took three hours.
+You must be connected to Wi-Fi to go online.
+This check runs on the client side.
+The browser has to send a request for every image.
+Enter a URL in the address bar.
+A backend developer works with servers and databases.
+Tap the name to send a message.
+The problem was caused by a hardware failure.
+You need permission to install software on this computer.
+The site is easy to use on a mobile device.
+Most phones now have a multi-core processor.
+The program is loaded into main memory.
+You get 15 GB of free cloud storage.
+What is the keyboard shortcut for "copy"?
+I use an external monitor at home.
+My laptop battery lasts six hours.
+Everyone in the office shares one network printer.
+A memory chip is smaller than a fingernail.
+Every student gets a personal computer.
+The new chip doubles the processing speed.
+We use Python to analyze data.
+Data analysis is a useful skill in any job.
+A bar chart makes it easy to compare numbers.
+The system can generate a report every week.
+Online sales show an upward trend.
+You can open a spreadsheet on your phone.
+The two teams met to compare results.
+Choose a clear goal before you start a project.
+The release notes list all the changes.
+The new feature lets you search by voice.
+You can assign a task to any team member.
+We worked late to meet a deadline.
+The development team has eight people.
+Click here to share a file with your class.
+It takes a team to develop software like this.
+Two people review the code before it goes live.
+He is taking a course in web design.
+Some languages, for example Python, are easy to read.
+Follow the instructions on the screen.
+You learn faster when you follow a tutorial.
+Click on the image to make it bigger.
+Choose an option from the list below.
+Contact technical support if the app does not open.
+The app will calculate the total for you.
+The computer can solve an equation in a second.
+Select the cell, then apply a formula.
+A set with no elements is called an empty set.
+On average, users spend five minutes on the site.
+Round the price to one decimal place.
+The program crashes when you divide by zero.
+To get the price in cents, multiply by 100.

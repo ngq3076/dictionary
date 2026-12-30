@@ -3,7 +3,7 @@ Hai bộ đứng riêng, cùng một repo:
 
 | Bộ | Có gì | Tệp soạn tay | Xuất ra |
 |---|---|---|---|
-| **Tiếng Anh** | 6.024 từ cấp A1 đến C2, 20 chủ đề đời sống | `build/*.vi.txt` | `kho/k/`, `kho/tra`, hai tệp phụ |
+| **Tiếng Anh** | 6.025 từ cấp A1 đến C2, 20 chủ đề đời sống | `build/*.vi.txt` | `kho/k/`, `kho/tra`, hai tệp phụ |
 | **Tiếng Anh chuyên ngành CNTT** | 917 từ, 20 chủ đề, 5 nhóm | `build/it/*.vi.txt` | `kho/it/` |
 
 Từ nào cũng có nghĩa tiếng Việt, phiên âm Anh và Mỹ, câu ví dụ. **Câu ví dụ chỉ xuất tiếng Anh**, không kèm bản dịch (chốt 30/12/2026).
@@ -34,7 +34,8 @@ Từ nào cũng có nghĩa tiếng Việt, phiên âm Anh và Mỹ, câu ví d�
 | Phiên âm | `ipa-tay.json` (thắng mọi nguồn), `homographs.json` |
 | Ngữ pháp, dạng bất quy tắc | `grammar.vi.txt`, `bien-doi.vi.txt` |
 | Từ chức năng | `chuc-nang.vi.txt` |
-| Từ chuyên ngành CNTT | `it/<số>-<chủ đề>.vi.txt`, phiên âm: `it/ipa-tay.json` |
+| Chủ đề của một từ | `chu-de.vi.txt` (thắng cách máy đoán) |
+| Từ chuyên ngành CNTT | `it/<số>-<chủ đề>.vi.txt`, phiên âm: `it/ipa-tay.json`, câu cho cụm: `it/cau-cum.txt` |
 
 ## App lấy kho ở đâu
 - Mục lục: `https://cdn.jsdelivr.net/gh/ngq3076/dictionary@main/kho/moi-nhat.json`. App đọc tệp này trước, rồi tải các gói ghi trong đó.
@@ -98,13 +99,13 @@ App truyền thêm từ loại (tham số `loai`) để luật đuôi không đo
 
 | Khóa | Là gì | Số lượng |
 |---|---|---|
-| `c` | từ dễ nhầm: mẹo, rồi từng từ kèm nghĩa | 1.995 từ |
+| `c` | từ dễ nhầm: mẹo, rồi từng từ kèm nghĩa | 1.999 từ |
 | `v`, `s`, `u` | động từ bất quy tắc, số nhiều bất quy tắc, danh từ không đếm được | 120, 30, 82 từ |
 | `g`, `e` | mẫu câu và giới từ đi kèm; lỗi người Việt hay mắc | 164, 69 mục |
 | `o` | từ trái nghĩa | 663 từ |
-| `p`, `pn` | phrasal verb; `pn` cụm đầu là hay gặp | 806 động từ |
-| `k`, `kn` | collocation; `kn` cụm đầu là soạn tay, xếp hay dùng trước | 4.267 từ |
-| `kx` | câu ví dụ của 5 cụm đầu | 3.317 trên 10.565 lượt cụm |
+| `p`, `pn` | phrasal verb; `pn` cụm đầu là hay gặp | 808 động từ |
+| `k`, `kn` | collocation; `kn` cụm đầu là soạn tay, xếp hay dùng trước | 4.193 từ |
+| `kx` | câu ví dụ của 5 cụm đầu | 3.670 trên 10.428 lượt cụm |
 
 ## Tiêu chí bắt buộc của kho từ
 Đặt ngày 29/12/2026: từ nào cũng phải đủ. `build/check-data.mjs` in số đo từng cấp và báo lỗi nếu cấp đã xong (hằng `DONE`) còn thiếu.
@@ -122,17 +123,18 @@ App truyền thêm từ loại (tham số `loai`) để luật đuôi không đo
 `da-xet.json` lập bằng cách xem lướt danh sách từ còn trống, chưa tra từng từ trong từ điển collocation.
 
 ## Chất lượng kho từ
-- Đã soạn tay 6.024 từ, từ nào cũng có câu ví dụ trọn vẹn kèm dịch: toàn bộ cấp A và B1, 1.074 từ B2, 735 từ C.
+- Đã soạn tay 6.025 từ, từ nào cũng có câu ví dụ trọn vẹn kèm dịch: toàn bộ cấp A và B1, 1.074 từ B2, 736 từ C.
 - Còn 2.206 từ (dấu `d`) dùng nghĩa từ điển cũ: ví dụ thường là mảnh câu, văn phong cổ. Nếu soạn tiếp thì làm B2 trước, theo mẫu `build/core-b1.vi.txt`.
-- 1.988 câu theo nghĩa (`cau-a1`, `cau-a2`, `cau-b1`) do AI soạn, máy kiểm đủ nghĩa và mẫu câu, chưa có người thứ hai soát.
-- Câu của cụm (`kx`) máy ghép từ các câu đã soạn; các câu khớp không nguyên văn và thành ngữ đã đọc lại, 47 câu sai nghĩa bị loại (`cau-cum-sai.txt`). Cấp A, B1 còn 5.085 cụm chưa có câu.
+- 2.014 câu theo nghĩa (`cau-a1`, `cau-a2`, `cau-b1`) do AI soạn, máy kiểm đủ nghĩa và mẫu câu, chưa có người thứ hai soát.
+- Câu của cụm (`kx`) máy ghép từ các câu đã soạn; các câu khớp không nguyên văn và thành ngữ đã đọc lại, 47 câu sai nghĩa bị loại (`cau-cum-sai.txt`). Cấp A, B1 còn 4.838 cụm chưa có câu.
 - Từ nào cũng có ví dụ. Bản dịch câu vẫn giữ trong tệp soạn tay để soát nghĩa, không xuất ra `kho/`.
 - Nghĩa còn cũ, lệch hoặc khó đọc (lấy mẫu ngẫu nhiên): cấp B khoảng 3 đến 5 trên 100 từ, cấp C khoảng 1 trên 20.
 - Họ từ: đã chặn hơn 180 cặp trông giống nhưng khác nghĩa (let/letter, take/mistake) ở `families.json`; 57% số từ có. Cấp A, B1 chỉ giữ thành viên có nghĩa soạn tay (`ho-tu.vi.txt`), đã bỏ cặp sai như mug/mugger, mistake/taker. Lưu ý riêng: 366 từ, phần lớn là cặp dễ nhầm.
 - Từ đọc khác nhau theo từ loại (desert, record, close...): 48 từ có phiên âm soạn tay trong `build/homographs.json`; trường `ip` giữ cách đọc từng từ loại.
 - Phiên âm: 100% số từ, giọng Anh là chính (`ipa`), giọng Mỹ kèm theo (`us`) khi khác. `build/doi-chieu.py` so bản cũ với Britfone và ipa-dict (Anh, Mỹ) rồi bỏ phiếu: 6.767 từ khớp, 817 từ đã sửa (vd. `model`, `silence`, `lab` trước đây sai hẳn), 327 từ chỉ có một nguồn. Danh sách: `build/doi-chieu.tsv` (tạo ra khi chạy, không đưa lên repo). Lần so đó bỏ qua độ dài nguyên âm nên để lọt khoảng 185 từ (see /si/, blue /blʊ/, un- /ən/); đã sửa 30/12, `check-data.mjs` nay chặn. Soạn tay: `build/ipa-tay.json`.
+- Từng nghĩa (8.448 nghĩa) đã đối chiếu ngày 30/12/2026 bằng `build/doi-chieu-nghia.py`: khoảng 6,8 nghìn nghĩa khớp ít nhất một trong Wiktionary, WordNet, từ điển Anh - Việt; phần còn lại và phần chỉ khớp từ điển cũ (khoảng 3,8 nghìn nghĩa) AI đọc lại từng nghĩa, sửa 7. Chưa có người soát.
 - Nghĩa tự soạn đã so với từ điển Anh - Việt: 91% trùng từ khóa; 635 nghĩa không trùng đã đọc lại, đều là cách nói hiện nay, không phải nghĩa sai. Cấp độ khớp chiều giảm dần của tần suất (`wordfreq`).
-- Liên kết: 855 nhóm dễ nhầm, 1.437 phrasal verb và 8.257 collocation soạn tay, chưa có người bản ngữ soát. Phần lấy từ từ điển (640 phrasal verb, 2.289 cụm) đã bỏ cụm không ai dùng, nhưng khoảng 1 trên 10 cụm nghĩa còn cũ hoặc gượng. 198 phrasal verb (cấp B2, C) chỉ có nghĩa tiếng Anh; ở cấp A, B1 loại hay gặp đã dịch, loại hiếm đã bỏ.
+- Liên kết: 856 nhóm dễ nhầm, 1.442 phrasal verb và 8.160 collocation soạn tay, chưa có người bản ngữ soát. Phần lấy từ từ điển (640 phrasal verb, 2.289 cụm) đã bỏ cụm không ai dùng, nhưng khoảng 1 trên 10 cụm nghĩa còn cũ hoặc gượng. 198 phrasal verb (cấp B2, C) chỉ có nghĩa tiếng Anh; ở cấp A, B1 loại hay gặp đã dịch, loại hiếm đã bỏ.
 - Không có danh sách nào là "đủ hết": từ chưa có collocation nghĩa là chưa có dữ liệu, không phải là không có.
 - Nghĩa tiếng Việt lấy một phần từ từ điển chưa rõ giấy phép: chỉ nằm ở `data/` trên máy, không có trong `kho/`. Chi tiết ở `build/SOURCES.md`.
 
@@ -155,3 +157,4 @@ App truyền thêm từ loại (tham số `loai`) để luật đuôi không đo
 - 30/12/2026: chuyển từ `src/modules/vocab/` sang đây, thành phần riêng `kho-tu`.
 - 30/12/2026: tách bộ chuyên ngành CNTT thành bộ riêng (917 từ, 20 chủ đề), thay chủ đề "Lập trình web"; câu ví dụ chỉ xuất tiếng Anh; sửa 58 phiên âm sai hoặc thiếu dấu nhấn (user, server, winter...) và thêm bước chặn.
 - 30/12/2026: chuyển sang repo `dictionary`, thành bản chính; thêm `dung.sh` và `kiem-nguon-goc.mjs`.
+- 30/12/2026: rà lại cả hai bộ. Sửa 238 cụm động từ bị lặp chữ ("have have down"), 7 nghĩa lệch, chủ đề của khoảng 780 từ, khoảng 150 phiên âm (thiếu hoặc sai chỗ dấu nhấn); thêm từ loại còn thiếu cho 29 từ (practice, slow, decrease...), từ chauffeur, câu cho cụm hay gặp nhất (bộ CNTT 179 lên 359 cụm có câu); thống nhất cách đặt dấu (hòa, không hoà). Thêm bước chặn cụm lặp và dấu nhấn, thêm `doi-chieu-nghia.py`, `chu-de.vi.txt`, `it/cau-cum.txt`.
